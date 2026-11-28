@@ -1,6 +1,54 @@
 {
   "incidents": [
     {
+      "title": "Drones attempted to swarm US base earlier this month: Report - NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52SGlxeTNrdEk3NGliQXI2dlJITTM3YXI1ZGN2eUFXS3V3WFJmbE9QaEE1ekFRZ1puUUJtam5TaVFMTTYya21FeGZzMjV2STlVQWtpQUIzdTJwOElrV2szU0hxSjNhdFBtZUdVZV8tc9IBdEFVX3lxTE43N1o5OTVocmxxbFpGQ0pUelBsaDZncFE1R3QxeTJBTEVsQTlxekpiZWxfcUF3OTF5NUt6YVdLRVkxN1NxUUtzTzZieUpCcElpUlRTZ2d5V0dMemp6WXF1SUUxWUNzcXBiRV8waTRnZGRWVHJE?oc=5",
+      "source": "NewsNation",
+      "date": "2026-11-28T21:31:01+00:00",
+      "description": "Drones attempted to swarm US base earlier this month: Report  NewsNation",
+      "query": "unauthorized drone",
+      "detected_at": "2026-11-28T23:31:07.539456+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "86b1df21c37a"
+    },
+    {
+      "title": "Militant Drone Attacks in Pakistan: Weekly Insight - PICSS",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aYTRkd3ZpNWEwb2lNWVJfYUV1NklVUlMxUlo4VGhLbXRHclByYzVSaFNhOEs5S2RHaVlfS1l1eTY2SFJYUTQzeTR2bURVY2xRd2ZLdnFPRjFzNzhrQ3FPVkhJcU95ZzZnNjNUVUtiaEVtMkgzcEdtTnI3MA?oc=5",
+      "source": "PICSS",
+      "date": "2026-11-27T11:39:04+00:00",
+      "description": "Militant Drone Attacks in Pakistan: Weekly Insight  PICSS",
+      "query": "drone terrorism",
+      "detected_at": "2026-11-28T23:31:07.162594+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "f160aecb32df"
+    },
+    {
+      "title": "U.S. repelled drone incursion at British air base - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ3RnSnlGM1lhRXp1eHlwSXFXQlNCbFhjVnRWLXF5Z0UxM1dOb3prU3B4dnFic0UyZVRmM1Nja3pDdldIUDhRdS1ZRVVzSUFZbDJ3SFlKTmt3aGpJSm83WHdwZFFlVjhiV1YydzJLaWMtLUhTa3hWZmNqcXhtcG9QWjVWYUpBNlJTbHNiZTdXdTFsSW93OElITnRQRlJ4bHcxVm15cA?oc=5",
+      "source": "The Washington Post",
+      "date": "2026-11-28T22:10:45+00:00",
+      "description": "U.S. repelled drone incursion at British air base  The Washington Post",
+      "query": "drone incident",
+      "detected_at": "2026-11-28T23:31:03.535807+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "500e54ad8804"
+    },
+    {
+      "title": "US military repelled drones at RAF base - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbnYwUE4zSDdyVl8tV1cwN0hhcEtWT0ExcGFCVTFDM0FSb20tYmpxRlctSHlHN3Y4YzFaNVZoMG1COVRMc0VsT3hkXzZaM1d2NElEaVRFb3hiOURaNlBNdC05T2ZJdGNxZzhzTzZDVTdkMHVVRWNaLVp6QWpLcFhSejBtN2w?oc=5",
+      "source": "Financial Times",
+      "date": "2026-11-28T10:50:14+00:00",
+      "description": "US military repelled drones at RAF base  Financial Times",
+      "query": "drone incident",
+      "detected_at": "2026-11-28T23:31:03.535807+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "f44f9e978433"
+    },
+    {
       "title": "US Military Repels Drones at RAF Lakenheath in Britain - cwibc.co.id",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qNXNReTN2R29vU0pLU3k0cF9zMU9EZ3dXYjRvSC1rN2Q3SlpRM0JrU0VmY19YLXFZZVdKYTVrR2VWVThrUnc1UDRoeXI3X1BmRHRBLWN4ZWtRYy05M1doNkE5Rmd0SzRIbTNF?oc=5",
       "source": "cwibc.co.id",
@@ -11951,56 +11999,8 @@
       "location": "Unknown",
       "category": "smuggling",
       "id": "16b56f0faf50"
-    },
-    {
-      "title": "China’s Type 08 Gets Anti-Drone Cage as Pakistan Drill Deepens Army Cooperation - Defence Security Asia",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTdIM1drYmdIb0Z2WWVpRFBEUWoxVlRIclBuZDFsMUU0cXJ2TUJSd2JzNE9XaEI0U3ZvM2wxVWNsX0o4YUNjNXlGZERueG95MnpzaHdqSnRDVl9YcGRBOUNZaHlZMkQ2UGc5LV9TVklUMTdjR3p0amZmT1F4REVrU0xvcUx5Rk1Kc04zQ0dqMG5DZ1E?oc=5",
-      "source": "Defence Security Asia",
-      "date": "2026-10-22T02:37:02+00:00",
-      "description": "China’s Type 08 Gets Anti-Drone Cage as Pakistan Drill Deepens Army Cooperation  Defence Security Asia",
-      "query": "drone terrorism",
-      "detected_at": "2026-10-22T13:29:53.188412+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "a94c4a10d5aa"
-    },
-    {
-      "title": "Europe weighs giving utilities, infrastructure companies more powers to bring down drones - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaVNCYXpqVkgtQlVQZm14SGYyV3g2X1RhVVY1U3UtYW1lT2E0bkM0aUFySmZTbFItNmZwOXpxTWZyR2lqMVZrMVhaaGNQN0M5Zk02ekJ1bzMwMG4zYnVFR2ljNzBXRzNhb1ZOdG5PalE5eHRPaWdhYWtfNzZJV2hpVEJZbEY0Ym9jSHFmR2Q0Uk5rNk5ST2YwZDY4SDRiaVVBVFFNR3FEZVd3UGdEaEVVVUJKMkExSlZvUEpRdi1tTjQ2NWk2U1ZqcTBrYm1YYU1qR1FkbXAzWWQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-10-21T06:06:55+00:00",
-      "description": "Europe weighs giving utilities, infrastructure companies more powers to bring down drones  Reuters",
-      "query": "drone incident",
-      "detected_at": "2026-10-22T13:29:48.478143+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "fe319597784f"
-    },
-    {
-      "title": "OWWA verifying Filipino’s reported death in Saudi drone incident - Inquirer.net",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjhYY3Itd1Nra2NhZWhScWZnSURxQmFXdDRPX3ZQV04xdjBVbXRzNkh6dVZVYjFhRlE2U1E1ZUJRaklMYVNlVXVZMVU1QnBTSGVCSzU3UVJoOWxWNnVydGRTemhFRnVWMFhrN3hZOTJ0QnA2bmVxZEJkVEZPYWxaYmtnVEZ4UEZ0dEd6QXNUTk1RN0M4U3M5Z3pHMUpiV0NkQ09EaXNLa9IBrAFBVV95cUxON25mWURBVmdTRzFTamdQclR1b2ZXbG9aYVQtMzF6RUVqM0VEcTk1RGRuZm1VUnY0ZVF2WGlvV001ai1mWEhFQndLdzU2bGlKYklmV2VkcFo0WjlVVFlSUFdWdUQ2WnVSdUVDcGtRam1SQjlxQzlScjFDNEdSRjhuWkpJNjcycFV3ZzNCUDI1TTdhcFFqaDgyTktmUXgzYUVBcWI2emR6V2dVOVVE?oc=5",
-      "source": "Inquirer.net",
-      "date": "2026-10-22T06:45:00+00:00",
-      "description": "OWWA verifying Filipino’s reported death in Saudi drone incident  Inquirer.net",
-      "query": "drone incident",
-      "detected_at": "2026-10-22T13:29:48.478143+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "d0636048e6b3"
-    },
-    {
-      "title": "French Navy Reports Drone Incursion During Harbor-Protection Exercises - The Maritime Executive",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTDFSSjgxb0k1c1lrZHU4OThUTHcwVXZyZUxFNXFCUkcwOVhOMkotV3dtNTF2TW12UlFEamc1T3hlS08zaVMzNmgteVhXcGE3d1lBX1ljVE1SV1E3Sk1ndm9JWVNTZVk5RUx1OHVreTJIOUxsYUZsS2oyTU9DMjN4OGdROGQyRmNfUGZIc2lnc05zSGdCTE9lTWhZc3hra2VFcHV4X2tlZC14Vkh2S3c?oc=5",
-      "source": "The Maritime Executive",
-      "date": "2026-10-22T01:43:28+00:00",
-      "description": "French Navy Reports Drone Incursion During Harbor-Protection Exercises  The Maritime Executive",
-      "query": "unauthorized drone",
-      "detected_at": "2026-10-22T07:09:34.850308+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "52b44c5c3a1c"
     }
   ],
-  "last_updated": "2026-11-28T17:57:40.889916+00:00",
+  "last_updated": "2026-11-28T23:31:08.114268+00:00",
   "total_count": 1000
 }
