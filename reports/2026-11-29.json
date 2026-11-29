@@ -1,0 +1,140 @@
+{
+  "narrative_summary": "In the last 48 hours, a significant focus on drone incidents has emerged, particularly relating to security threats in the UK and terrorist activities linked to Iran. Reports indicate ongoing drone incursions at RAF Lakenheath, where US military forces successfully repelled multiple attempts, suggesting heightened security concerns and the potential for further attacks. In a separate incident, drone activity was implicated in a deadly attack on Italian nationals in Kuwait, raising international alarms. Additionally, there were investigations into drone crashes involving Amazon in Michigan. The geographical spread of these incidents highlights a growing concern over drone use in both conflict zones and domestic scenarios, emphasizing the need for robust counter-drone measures and policy reviews worldwide.",
+  "totals": {
+    "terrorism": 2,
+    "other": 21,
+    "airport": 3,
+    "security": 2,
+    "total_incidents": 33,
+    "by_category": {
+      "airport": 3,
+      "other": 27,
+      "security": 2,
+      "terrorism": 1
+    },
+    "by_query": {
+      "drone arrest": 2,
+      "drone crash": 1,
+      "drone incident": 15,
+      "drone security breach": 1,
+      "drone smuggling": 1,
+      "drone terrorism": 3,
+      "unauthorized drone": 10
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Drone incursions at RAF Lakenheath",
+      "rationale": "Repeated reports of drone incursions at a British airbase signify a potential security threat requiring attentive measures.",
+      "incident_ids": [
+        "b84cf345968a",
+        "3254c38a07e8",
+        "75fae1e63134",
+        "b68c8dd32666",
+        "86f0f7c9426c",
+        "3b720cc4a403",
+        "df16f0e65ded",
+        "63fc93c1488e",
+        "d3d810c448d2",
+        "b25ff65481b6",
+        "f44f9e978433",
+        "b520967ce8e6",
+        "f1e71b774f9a",
+        "934f22f71301"
+      ]
+    },
+    {
+      "topic": "Drone terrorism",
+      "rationale": "Recent incidents of drone attacks connected to terrorism suggest an escalating security threat globally.",
+      "incident_ids": [
+        "ae68896d8230",
+        "0ce8883b05c0",
+        "a6ff0da8b987",
+        "f1e71b774f9a",
+        "58a1ee642b7b"
+      ]
+    },
+    {
+      "topic": "Drone incidents in the U.S.",
+      "rationale": "Multiple incidents concerning drones in U.S. airspace highlight the domestic implications of drone technology.",
+      "incident_ids": [
+        "df16f0e65ded",
+        "ab135aa5259c",
+        "f3039642310f",
+        "4624b312f540"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "ae68896d8230",
+      "headline": "Wave of Terrorism Tests De la Espriella’s Security Offensive in Colombia",
+      "one_sentence": "Recent terrorism reports challenge Colombia's security measures amidst rising threats.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "b84cf345968a",
+      "headline": "US forces reportedly repel suspected Iranian drone incursion at British air base",
+      "one_sentence": "US military successfully intercepted Iranian drones aiming at RAF Lakenheath.",
+      "risk_tags": [
+        "insecurity",
+        "unauthorized drone"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "0ce8883b05c0",
+      "headline": "Italy faces a reckoning with Iran after deadly drone attack on its nationals in Kuwait",
+      "one_sentence": "Italy responds critically following a drone strike that killed its citizens in Kuwait, linked to Iran.",
+      "risk_tags": [
+        "terrorism",
+        "international relations"
+      ],
+      "countries": [],
+      "priority_score": 0.85
+    },
+    {
+      "id": "3254c38a07e8",
+      "headline": "RAF Lakenheath drone swarm repelled by US military counter-drone systems",
+      "one_sentence": "US counter-drone systems thwart drone swarm attempts at RAF Lakenheath.",
+      "risk_tags": [
+        "unauthorized drone",
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.75
+    },
+    {
+      "id": "f1e71b774f9a",
+      "headline": "Drones attempted to swarm US base earlier this month: Report",
+      "one_sentence": "Reports indicate that prior to current incidents, there were attempts to swarm US military bases.",
+      "risk_tags": [
+        "unauthorized drone"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "df16f0e65ded",
+      "headline": "FAA investigating Amazon drone crash in Michigan",
+      "one_sentence": "The FAA is probing an incident where an Amazon delivery drone crashed into a garage.",
+      "risk_tags": [
+        "airport",
+        "safety"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    }
+  ],
+  "draft_social": {
+    "tweet": "Drone incidents surge in the UK's RAF Lakenheath with threats escalating from Iranian incursions and terrorism abroad.",
+    "linkedin": "In the past 48 hours, heightened drone activity particularly around military bases in the UK and incidents linked to Iran signal pressing security challenges."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-11-29"
+}
