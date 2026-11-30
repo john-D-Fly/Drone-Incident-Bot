@@ -1,6 +1,18 @@
 {
   "incidents": [
     {
+      "title": "US forces repelled drones in latest incident at a British base - Task & Purpose",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vaEZnOFhLRU0tamNNYjQtX01uTXVaWE91QXp3X1Z0Q2h6endpSmRNUmxwVDNERHNWNDFGenM2VnV2N1MxcUk4eF9FVGZKT002UnB0VkpXNVV6Smw3RnRmNlFhRkJfV0s4b3RlV3BJcC03WGRtNkRrTUVB?oc=5",
+      "source": "Task & Purpose",
+      "date": "2026-11-29T17:45:08+00:00",
+      "description": "US forces repelled drones in latest incident at a British base  Task & Purpose",
+      "query": "drone incident",
+      "detected_at": "2026-11-30T03:57:27.027843+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "f91e00fc7d68"
+    },
+    {
       "title": "Cologne Bonn airport drone sighting halts flights for 2.5 hours - Travelling for Business",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ3B1N0l0cU11MUl1bnZLbmQyM2pTbHdQSjRDXzdkWTdCSXIyd2pOMjRkNVVOZnVaWjJvb1ZGQmpTWGh2YVlfZmVMbHVCZnYwMEpnaXVmeXVBUVQ2Wmw5VmRERF9xNDNnT2RXRFFIa0haYlRHUkI1WG91bmpiZXFSV000aDU2Skx0MXlj?oc=5",
       "source": "Travelling for Business",
@@ -11987,20 +11999,8 @@
       "location": "Near Constanța",
       "category": "other",
       "id": "27e942cbca29"
-    },
-    {
-      "title": "Russia strikes Ukraine with 176 drones overnight - Air defense's work reported - RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVkyYlVweDY4VGU0TVV2MThwZXBmX2QtOHZvOE1oYk84WklqNU90eFgxME1iV1hNaUxTbXhlbm9oZjh4MjFyVGpQNmkyRVZRd01ncGl6UlFCdHlBa0JGeWRacDNNSDlENmFBU3RjNnRTWXNxVTFyZjBsTUVQN09CWDlwaUdmYU45NnA2SWExbHgySG12TEpKWWc5WGM?oc=5",
-      "source": "RBC-Ukraine",
-      "date": "2026-10-23T06:25:00+00:00",
-      "description": "Russia strikes Ukraine with 176 drones overnight - Air defense's work reported  RBC-Ukraine",
-      "query": "drone terrorism",
-      "detected_at": "2026-10-23T07:01:11.296462+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "ce338b557ef3"
     }
   ],
-  "last_updated": "2026-11-29T22:29:24.422051+00:00",
+  "last_updated": "2026-11-30T03:57:32.274621+00:00",
   "total_count": 1000
 }
