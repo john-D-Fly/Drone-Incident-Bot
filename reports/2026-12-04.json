@@ -1,0 +1,139 @@
+{
+  "narrative_summary": "Over the past 48 hours, multiple drone incidents have occurred, highlighting significant concerns around drone use in various contexts, particularly in relation to public safety and international security. Notably, Germany has summoned the Russian ambassador following incidents involving drone strikes near its embassy in Kyiv, emphasizing ongoing geopolitical tensions. In addition, police in the US have successfully employed drone technology to aid in arrests related to criminal activities such as drug offenses and theft. The country continues to grapple with illegal drone use, illustrated by incidents disrupting traffic and emergency responses. Lastly, policy discussions regarding drone regulations, including a new law in Westchester County, signify an increased focus on managing and mitigating risks associated with drone operations.",
+  "totals": {
+    "terrorism": 4,
+    "smuggling": 1,
+    "interference": 2,
+    "arrest": 8,
+    "crash": 4,
+    "other": 12,
+    "total_incidents": 41,
+    "by_category": {
+      "airport": 2,
+      "arrest": 6,
+      "crash": 7,
+      "interference": 1,
+      "other": 22,
+      "smuggling": 1,
+      "terrorism": 2
+    },
+    "by_query": {
+      "drone airport disruption": 2,
+      "drone arrest": 11,
+      "drone crash": 2,
+      "drone illegal": 3,
+      "drone incident": 12,
+      "drone terrorism": 7,
+      "unauthorized drone": 4
+    }
+  },
+  "clusters": [
+    {
+      "topic": "international tensions",
+      "rationale": "Drone incidents highlighting geopolitical conflicts, especially between Russia and Germany.",
+      "incident_ids": [
+        "01a730eeb02b",
+        "9bd86ead52eb",
+        "8b8ba5a2dc47",
+        "afc08def4c3f",
+        "bfc08def4c3f"
+      ]
+    },
+    {
+      "topic": "law enforcement applications",
+      "rationale": "Successful arrests aided by drone technology highlighting its utility in policing.",
+      "incident_ids": [
+        "c4829feada97",
+        "a8f9d6756a18",
+        "d0672d1510ed",
+        "b38779dff316"
+      ]
+    },
+    {
+      "topic": "public safety concerns",
+      "rationale": "Incidents involving illegal drone use affecting public safety and emergency responses.",
+      "incident_ids": [
+        "3ac29e5b462b",
+        "c27ce211a027",
+        "f1e44374e5ae",
+        "189e363b6a96"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "01a730eeb02b",
+      "headline": "Germany summons Russian envoy after drone damages embassy in Kiev",
+      "one_sentence": "Germany has summoned the Russian ambassador following drone incidents damaging its embassy in Kyiv.",
+      "risk_tags": [
+        "international tensions",
+        "diplomatic conflict"
+      ],
+      "countries": [
+        "Germany",
+        "Russia"
+      ],
+      "priority_score": 0.95
+    },
+    {
+      "id": "b38779dff316",
+      "headline": "Watch: Drone helps police arrest man trying to steal copper from Louisville church",
+      "one_sentence": "Police used drone technology to apprehend a suspect attempting to steal copper from a church in Louisville.",
+      "risk_tags": [
+        "theft",
+        "public safety"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "priority_score": 0.8
+    },
+    {
+      "id": "9bd86ead52eb",
+      "headline": "Russian drone strikes kill 17 across Ukraine, damage German embassy in Kyiv",
+      "one_sentence": "Drone strikes by Russia have resulted in 17 fatalities across Ukraine and damage to the German embassy in Kyiv.",
+      "risk_tags": [
+        "terrorism",
+        "international conflict"
+      ],
+      "countries": [
+        "Russia",
+        "Ukraine",
+        "Germany"
+      ],
+      "priority_score": 0.9
+    },
+    {
+      "id": "f1e44374e5ae",
+      "headline": "Pilot cited for flying drone over fiery two-vehicle crash in Lane County",
+      "one_sentence": "A drone pilot was cited for interfering with emergency responders at a crash scene in Lane County.",
+      "risk_tags": [
+        "public safety",
+        "crash"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "priority_score": 0.75
+    },
+    {
+      "id": "c4829feada97",
+      "headline": "Police arrest border-crossing suspect with help of drone technology",
+      "one_sentence": "A suspect attempting to cross the border was apprehended with assistance from drone technology.",
+      "risk_tags": [
+        "arrest",
+        "illegal activity"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "priority_score": 0.85
+    }
+  ],
+  "draft_social": {
+    "tweet": "Drone incidents rise as tensions escalate and law enforcement expands their use of technology for arrests.",
+    "linkedin": "The past 48 hours have seen a spike in drone-related incidents, reflecting both growing security concerns and advancements in policing technology."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-04"
+}
