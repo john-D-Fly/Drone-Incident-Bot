@@ -1,0 +1,134 @@
+{
+  "narrative_summary": "In the past 48 hours, drone-related incidents have spanned globally with significant developments in the realms of smuggling, terrorism, and inter-state tensions. There have been reports of unauthorized drone deliveries of drugs, with several arrests made, including cartels utilizing drones for smuggling heroin. The FBI has issued alerts concerning potential drone attacks by Iranian operatives targeting California. In Ukraine, the ongoing conflict with Russia has intensified with airstrikes using drones, resulting in casualties. A notable incident involved the downing of a U.S. F-16 near the Strait of Hormuz, which was rescued by a drone boat. Additionally, Germany has summoned the Russian ambassador following drone crashes near its embassy in Kyiv, citing rising geopolitical tensions. The evolving narrative showcases a troubling trend of integrating drones in both criminal enterprises and military conflicts, raising concerns over public safety and international security policies.",
+  "totals": {
+    "other": 24,
+    "smuggling": 6,
+    "terrorism": 8,
+    "airport": 2,
+    "interference": 2,
+    "arrest": 14,
+    "crash": 4,
+    "total_incidents": 61,
+    "by_category": {
+      "airport": 1,
+      "arrest": 5,
+      "crash": 5,
+      "interference": 2,
+      "other": 27,
+      "security": 1,
+      "smuggling": 13,
+      "terrorism": 7
+    },
+    "by_query": {
+      "drone airport disruption": 3,
+      "drone arrest": 9,
+      "drone crash": 2,
+      "drone illegal": 4,
+      "drone incident": 18,
+      "drone prison": 11,
+      "drone smuggling": 3,
+      "drone terrorism": 10,
+      "unauthorized drone": 1
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Drone-related terrorism",
+      "rationale": "Multiple incidents showcase the connection between drones and terrorism, with rising alerts and incidents linked to organizations and potential state actors.",
+      "incident_ids": [
+        "6c47c6b53a66",
+        "f7b65a3ff90",
+        "34c4bc2c29a3",
+        "d0513f4417c6"
+      ]
+    },
+    {
+      "topic": "Drone smuggling incidents",
+      "rationale": "Arrests related to heroin smuggling via drones indicate a concerning trend in the use of drones for illicit activities.",
+      "incident_ids": [
+        "a06b1dca8d34",
+        "8f94258994bf",
+        "8afd950c4822",
+        "ef72614c9993"
+      ]
+    },
+    {
+      "topic": "Drone-related arrests",
+      "rationale": "A significant number of arrests have been made using drone technologies, indicating a growing reliance on drones by law enforcement.",
+      "incident_ids": [
+        "8f94258994bf",
+        "a0bdc81f1cd5",
+        "70cacb3ad5b6",
+        "c8f6f6d56482"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "6c47c6b53a66",
+      "headline": "FBI warns Iran aspired to attack California with drones in retaliation for war.",
+      "one_sentence": "The FBI alerts against potential Iranian drone attacks in California.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "a06b1dca8d34",
+      "headline": "4 held with 38.6kg heroin in Ferozepur; drone smuggling link probed.",
+      "one_sentence": "A drone smuggling link is being investigated after a significant heroin bust.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "8f94258994bf",
+      "headline": "Sirens: K9, drone help capture assault suspect; DUI and drugs.",
+      "one_sentence": "A drone-assisted operation led to the capture of an assault suspect.",
+      "risk_tags": [
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "7484d63d154d",
+      "headline": "FAA Issues Ground Stop at Houston Hobby Airport as Storms Cause Delays.",
+      "one_sentence": "Weather-related delays prompted a ground stop at Houston Hobby Airport.",
+      "risk_tags": [
+        "airport"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    },
+    {
+      "id": "b1e786335b97",
+      "headline": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat.",
+      "one_sentence": "A U.S. F-16 was rescued by a drone boat following a crash in strategic waters.",
+      "risk_tags": [
+        "incident"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "c0ed9391680a",
+      "headline": "Around the Commercial Drone Industry: AED Delivery, Drone Racing, Delivery Crash.",
+      "one_sentence": "Recent commercial drone incidents include a delivery crash and new industry developments.",
+      "risk_tags": [
+        "other"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    }
+  ],
+  "draft_social": {
+    "tweet": "Over the last 48 hours, drone incidents have highlighted growing concerns about smuggling, illegal activities, and military conflicts globally.",
+    "linkedin": "The past two days have seen a rise in drone-related incidents worldwide, ranging from smuggling operations to military applications in conflict zones, raising critical safety and policy concerns."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-05"
+}
