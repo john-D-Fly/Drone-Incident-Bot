@@ -1,6 +1,54 @@
 {
   "incidents": [
     {
+      "title": "South Korea cuts ex-president Yoon’s jail term for drone flights to North - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW5zTGFTUjN0bHFfNXNIZk1VUUJwMnRnZGdXTUQydDh0OGRMSnlIbHNrZmtoR296OTVSYWNjcUJweHJlSjlDdU1uU0ZqT2pCU3ZXUlJQOVlQY0ZISkF6aTBFT2ZiS3NIMXpQTms1WVB0djl2dHJzeGZvVjhyNVA3dmtzZWtqb2VjeDFsVXpqeVBaVExsb1FYZElTZUZfQ0FKcl91ZUxxdU1udDdpbm42VHoyMzJfczNZZ1pzNW1EUdIBvwFBVV95cUxNVFJ3Uk1qNTFxX0xENUFDa1oxWXRHUmJ5ZFlRNV9kR1FsRmt4TFRqSlY1MXZkSVJKRVZLUmg5NEpPaEVibFNVQmk2OWxlOC0wUG0xU2tfSGwxTDZJTUYtMk5mYjJOVVE1dnhWR2w3NS1DTk43VlVVRU9Hd0tnY3BWM2l4c1E3bFQ1NWM4bXFJMVhIbnRjVnFsYl85YVhoZFJOcVF4QUUwWnhVbC10R0ZvNFBqRVQ5U0RPcVJMMmRDSQ?oc=5",
+      "source": "South China Morning Post",
+      "date": "2026-12-04T09:45:06+00:00",
+      "description": "South Korea cuts ex-president Yoon’s jail term for drone flights to North  South China Morning Post",
+      "query": "drone prison",
+      "detected_at": "2026-12-05T04:04:42.273382+00:00",
+      "location": "Unknown",
+      "category": "smuggling",
+      "id": "c1cdc62a024d"
+    },
+    {
+      "title": "310 miles of vulnerability: Israel confronts a new threat along its borders - Israel Hayom",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWUUwdmtMMzUyd3JoNWVDTUQtSms5TEFYN3ViZnBCeHdnM3JDcHF3bkVybHAxTFpidDRXSzVCa3NKcy0zeFBEOUh6ODZENTlCX1VDX3BMalhwSGhGYTdQOGNBZ1JIb1FkY3NYN1h6RzlUbnJRVXdPc2tCZnRLVlFXM3dkd2ZhbUZQX3EzOEZiZjlNNzNoTVd3UllkWHNNaVhlUWs0UlhfWkJpS1puR2VZZkFhOWc?oc=5",
+      "source": "Israel Hayom",
+      "date": "2026-12-04T22:07:36+00:00",
+      "description": "310 miles of vulnerability: Israel confronts a new threat along its borders  Israel Hayom",
+      "query": "drone smuggling",
+      "detected_at": "2026-12-05T04:04:41.736650+00:00",
+      "location": "Unknown",
+      "category": "terrorism",
+      "id": "a0bdc81f1cd5"
+    },
+    {
+      "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat - Axios",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WaFAzdFhZbElrSkhLSE9rck5FZnRmRE9XeURCVW5OWkhTWVVUd2FodFNfVzYzYTJBOTlDcDBEd1IzUk4weFlzYnJrdmI4YkNjbjMyQjBranF6a25fRmZ6ZlJyM2pLSWdYOUY4dw?oc=5",
+      "source": "Axios",
+      "date": "2026-12-05T03:03:58+00:00",
+      "description": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat  Axios",
+      "query": "drone incident",
+      "detected_at": "2026-12-05T04:04:40.738608+00:00",
+      "location": "near Hormuz",
+      "category": "other",
+      "id": "c2c236f5a9fd"
+    },
+    {
+      "title": "F-16 went down in Strait of Hormuz, pilot rescued by drone boat: Sources - ABC7 Bay Area",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHJYUVlXTnJiWTdXVEJkYWJMYWZkb2N3QkpCZ05HNW5Gck94ME53dmFialZUZ1p6ZVltX0ZSOWoyNmoxNUxWdlRWb1BkRHRkT2VFd0pUWWdDQjdvcXRmWHZnb1RkazNUajdSamhMWW1FQ3laYm42ZHZpcGtEMWkwR2ZKWlFsUGFDenY3TlBRQVR0bUowemkwQW95N1g?oc=5",
+      "source": "ABC7 Bay Area",
+      "date": "2026-12-04T23:39:19+00:00",
+      "description": "F-16 went down in Strait of Hormuz, pilot rescued by drone boat: Sources  ABC7 Bay Area",
+      "query": "drone incident",
+      "detected_at": "2026-12-05T04:04:40.738608+00:00",
+      "location": "in Strait of Hormuz, pi",
+      "category": "other",
+      "id": "b1e786335b97"
+    },
+    {
       "title": "AFWERX moves to operationalize counter-drone analytics prototype as unauthorized incursions surge - DefenseScoop",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdUk3aDREMXhsR1B5emVIYS11Z05yMVVZTUhUNkR3TjBYVGtVZDVlZDJ1aHBRTWhuTy01dEVNYlhJNk1BMlExNkd4RFpNZThQR3dNQVZSeHBybWM4VXlsNXFiWXpZN2IxbnRyRG5sVjJyam1PeFcxSFY5M1dibW5UUGpua2VUbXVNdVZzM2s3YW9UbzM5X2pTRg?oc=5",
       "source": "DefenseScoop",
@@ -11951,56 +11999,8 @@
       "location": "Unknown",
       "category": "other",
       "id": "a3d0aeec7357"
-    },
-    {
-      "title": "US Sends Over 300 Troops to Colombia for Training Against Drug Trafficking, Illegal Mining and Drones - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc0xvVFYxS1VQaFVvcUxQeW5qdGF1cS1oSHF1OXphMGlGTlhsYU45aFpHM0QxYlBud2hWTThaaUZLWXVkcFRGSy13NGx3X0pIeElDRWU1aTJua0dzQVVNLVVuUlc3UGlCemtUWUNsanVnRnNpS2k1aUI4QUxEOHdVREFlS3lSVjl6ZUpCWFNWejdJSXNmOUg4?oc=5",
-      "source": "Latin Times",
-      "date": "2026-10-27T18:51:40+00:00",
-      "description": "US Sends Over 300 Troops to Colombia for Training Against Drug Trafficking, Illegal Mining and Drones  Latin Times",
-      "query": "drone illegal",
-      "detected_at": "2026-10-28T04:16:51.428969+00:00",
-      "location": "in Times US Sends Over 300 Troops to Colombia for Training Against Drug Trafficking, Il",
-      "category": "smuggling",
-      "id": "f29028d117c6"
-    },
-    {
-      "title": "Richmond police arrest man in $300,000 fiber cable damage case - Grandview Independent",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWEkyQXdVc21zTHl2N3lpQWhmZ0c1cmFiN3EtM2pEZG13SWc5MHFtYmRIQU84SHV6SlphbGZSWFlPRk9SY3pFOUl5dlNVN19nV2hNeHR5SmF4T3hYN2F3U1llM1l3Um1Ka2JqZTg4enVxQ0l6WXk4T05pdWdLMHM0UTJzb1VfVmFQSjVUUXRTOU5NWm1zOFNianRScFZEZWti?oc=5",
-      "source": "Grandview Independent",
-      "date": "2026-10-28T00:15:33+00:00",
-      "description": "Richmond police arrest man in $300,000 fiber cable damage case  Grandview Independent",
-      "query": "drone arrest",
-      "detected_at": "2026-10-28T04:16:48.561628+00:00",
-      "location": "Unknown",
-      "category": "arrest",
-      "id": "282f5df82a2d"
-    },
-    {
-      "title": "Drone stops play in bizarre incident in Fleetwood-Arsenal match in English League Cup - Newsday",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4ySzEtOWpWMlFEaldfNm81RDJiR3pIT01sYjdiOTFtZkhRdWQyakdMOU5OYXAwdjdZOXZzN29TYlRqS2VfaFNfcUhMWVhJVW1JM1k0ODYwQnVuZTZoTG9Lc2I1WElaRUJ5NmFVc3VieGxCMDhNcUI0?oc=5",
-      "source": "Newsday",
-      "date": "2026-10-28T01:18:10+00:00",
-      "description": "Drone stops play in bizarre incident in Fleetwood-Arsenal match in English League Cup  Newsday",
-      "query": "drone incident",
-      "detected_at": "2026-10-28T04:16:47.862938+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "fd41c01b1556"
-    },
-    {
-      "title": "Fleetwood-Arsenal halted after a drone appears - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0UxX0k4Ml94RndYMVBYdmt6bVp3Vlg5Q2ZDVVFiTVlyZnltNEcteGVFY28xR3I2SzRDUVlEUFFjWFpmMVZzN3gtMVdlMEFuZEhKQ0JhRHNtV1NkVFgxVm9pZkFPSUlyZ2gyWmlfZllYTk9YeWxjLTlrZUdsWm5oaHlvLUx2MUN5ZUxxQzZlTnA?oc=5",
-      "source": "Yahoo Sports",
-      "date": "2026-10-27T20:35:00+00:00",
-      "description": "Fleetwood-Arsenal halted after a drone appears  Yahoo Sports",
-      "query": "unauthorized drone",
-      "detected_at": "2026-10-27T23:31:00.333751+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "d3cf45ee50e7"
     }
   ],
-  "last_updated": "2026-12-04T22:20:16.365430+00:00",
+  "last_updated": "2026-12-05T04:04:46.053666+00:00",
   "total_count": 1000
 }
