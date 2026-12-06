@@ -1,6 +1,66 @@
 {
   "incidents": [
     {
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHpfMmczcEtUdHMzMEdQWXUybGJWZXBHUy1NN091V0lwVl9hbU9nVlpwQi1KU01vM2JncUotcEFZdnc1ZEx4TGFGS2VteWxjSnhnY1VWUWw3VVpHbDYzY2JBYnhtVHJ4UGlha2EzZXVhXy1mVmRrcXgwWlJRNHF5T1dLTnNyOF84RWhyNEYtaHJnNF9OV0lEYjZHX1dibFVuRlNPWklSdjEyQXVELVJ4Vl9PaThwdjhTcjg1VS13?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-05T15:34:00+00:00",
+      "description": "Russian drones target people gathering round Christmas tree in Zaporizhzhia  The Guardian",
+      "query": "drone terrorism",
+      "detected_at": "2026-12-06T03:41:44.109734+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "59f6002d03be"
+    },
+    {
+      "title": "Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine - The National",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1dDcC1oT1hscGtUZFZhNGhOTTZfS2VjUXotV25OZk56NjBKM09XRk1kWk9zSnAySVE4aU54LVdiNzBSMkRGMU9jb1lEaXJKcVZjcWt6QnM1NUV4Q0REblhJWnJYMEJvRlZZSFUyX3dhekNNVjRaVEh3bk5KdGlxYzdyWjdZa3UzYnRweUc2Wnc3OEh2Zlo3NkFGbHJ1Y0hYSGxNS09BMjFWSDg3aDZ1WC1iTVI?oc=5",
+      "source": "The National",
+      "date": "2026-12-05T10:06:49+00:00",
+      "description": "Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine  The National",
+      "query": "drone airport disruption",
+      "detected_at": "2026-12-06T03:41:42.025106+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "fdd5eebb54ab"
+    },
+    {
+      "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat - Axios",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WaFAzdFhZbElrSkhLSE9rck5FZnRmRE9XeURCVW5OWkhTWVVUd2FodFNfVzYzYTJBOTlDcDBEd1IzUk4weFlzYnJrdmI4YkNjbjMyQjBranF6a25fRmZ6ZlJyM2pLSWdYOUY4dw?oc=5",
+      "source": "Axios",
+      "date": "2026-12-05T02:26:59+00:00",
+      "description": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat  Axios",
+      "query": "drone incident",
+      "detected_at": "2026-12-06T03:41:40.008742+00:00",
+      "location": "near Hormuz",
+      "category": "other",
+      "id": "dd51bea91849"
+    },
+    {
+      "title": "F-16 that crashed over Strait of Hormuz may have been downed by friendly fire, sources say - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkZ0WG50eHdlYkJtbE02WUllanpZaGg1VTgyTXJUeVRqMThGRDI1VDEyTlFYSldleUV1UnRKUWhxU2RqRVN6VHpLZVRNNnRaZzcteUNTSUt1YjU2QUF3dXB6blFUU1JVVEg4QUtzOEdheGJWeThtM290TXpaeE5UdmdUX0NaaXJOZkhZOW5ZajJIMDYzVlZXbEU3dU1YQXYx?oc=5",
+      "source": "NBC News",
+      "date": "2026-12-05T23:15:00+00:00",
+      "description": "F-16 that crashed over Strait of Hormuz may have been downed by friendly fire, sources say  NBC News",
+      "query": "drone incident",
+      "detected_at": "2026-12-06T03:41:40.008742+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "598c84752f3c"
+    },
+    {
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran - Air & Space Forces Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzE1RTMxUGNyWnJtRU1VZzlOR0l6SlJBY3pIbEgxSWZPV2pKRnFYaHc5WjVIZGJCWGdQTWpJWTVId3Fld2h6cHFyNHljVUxRckI0OWw4LTFLem0xZzBFZ2QzanJGUjg1NmlZM0tqM2ZaRWtqMm5LNjF0RnpETEFGWG1LNHFrWE9mSEFrRlUxVGNBT1ZfTTJibVln?oc=5",
+      "source": "Air & Space Forces Magazine",
+      "date": "2026-12-06T00:05:59+00:00",
+      "description": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran  Air & Space Forces Magazine",
+      "query": "drone incident",
+      "detected_at": "2026-12-06T03:41:40.008742+00:00",
+      "location": "Near Iran",
+      "category": "other",
+      "id": "4d998dce1d9e"
+    },
+    {
       "title": "AI, drone threats in focus at Quad's counterterror meet - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGRHSzJldDhwTXlabHhWWTNiNFZFeXlJZlZnYU9xYWdUQXB5WFAwaVpaczZwUWRwdGFIYm9RV2pxdl9IeF9EbmNSa1o3c3lCdVJsZ2ZHV1hYaUVaQVJwYnBLT3l5ZG9UT0tPX3FXQV94RmZPdy1QS0lNYUdCZXVqdmN2dVlULU9mR1kzNUFMZmhXSHZlWnkwWk83UzA2anV4WFZWNlcxemJvV0VVMWprRFRJVDNUTFFSNG9DQ9IBwgFBVV95cUxPTThReGRpYUgtUlh0MlFDTEFlQ1oxQldqZENOVUJBRkQ5RGp6Z21Ibmc0MjU5dHhocko1WU94UnM5eDBwdXBvSEdZbHZWajdmNG5WbXI2X2ZXSHFEQU5vUjNFMlU1bmpwcVBWUE03MHF1LTUwdktCUEtVNGc0MzYwV29wQUJmQV9lTDg0ZE1CRVJ1TTZTY3VCcGFMdmx0bC1RQ2Y2UFA3Tk0zZF9oMi1GTjR2a29OMEdqaUgyS3hXclNMdw?oc=5",
       "source": "The Economic Times",
@@ -11939,68 +11999,8 @@
       "location": "Unknown",
       "category": "other",
       "id": "b54e68597047"
-    },
-    {
-      "title": "Faster, deadlier Russian drones shift warfare into horrifying new phase - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjh2REhBYWJsd0RoWldjYjZfQ0daUlJuc3lwVjE2ZmFIekZ3VGpCdG9rT21XLUdVMnFZLVNMZVg1cTkxdzRmRDJBNFVTY1d1TkF0cnRfQlNzMXc5eGNwNmxvVHdPeG1IVW1ZR0dVZ0VkVXFyOHVUaGJiVXRrNWtuWTZKTDlKb01qeHdGdGhrc3pQS0JFMzlYaFQ4Y0lpdDFJamlWc3NUcVVzb0ZXUWRVLWhB?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "date": "2026-10-28T18:40:57+00:00",
-      "description": "Faster, deadlier Russian drones shift warfare into horrifying new phase  ABC News & Headlines – Australian Broadcasting Corporation",
-      "query": "drone terrorism",
-      "detected_at": "2026-10-28T22:14:58.916206+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "1168fb6c88b6"
-    },
-    {
-      "title": "New State Drone Laws Create Patchwork of Restrictions, Raising Concerns for Operators - Dronelife",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVN4c296Umt3SUotYzIwQzF6c3Q2MEhoYzFSTUFUcmNpLWdlT1lXczJYVENjNlhhN1N1YUF6NlJ2VmFjME92Tmx1c2NGSkJZRVRnRFZYY1pPWkpiREd6TmRnLXJwcVBYZmc3MHBTakQtbEdrSnpSVmtDcUxBNUt0YTA1TFI4Uk0?oc=5",
-      "source": "Dronelife",
-      "date": "2026-10-28T15:38:47+00:00",
-      "description": "New State Drone Laws Create Patchwork of Restrictions, Raising Concerns for Operators  Dronelife",
-      "query": "drone illegal",
-      "detected_at": "2026-10-28T22:14:57.931492+00:00",
-      "location": "Unknown",
-      "category": "security",
-      "id": "df8449317bf4"
-    },
-    {
-      "title": "WATCH: Drone footage of the high-speed train crash that left at least 68 people dead and dozens more injured showed derailed and destroyed coaches on both trains involved in the collision on Wednesday, Oct. 28, in Urda, 140 kilometers (87 miles) south of - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM09RVU9qWldGYjdzNkVSZG92dlVwVlhWMHNGUzZmeVVzUDRZaVI0NVdtY0RTekxPcTB1RFF4TlItbzdJSHo1TWNkUm1TamNfM3VOUG5udFZnN2pGdUJrUnJneWJCUElFR01IWTloR2NTZWJaUXd1NjdzcS1mWktRcTh6MHotRlp1SkM5OThTQnJrWTlfYy1qZk9fanpQdWJpUFM2anJfQng4cERvRFpxQWpQMVZUQk1tdFRVcDFLWnlJLTlOWHdoaW9mYldUcjV2WDJj?oc=5",
-      "source": "Facebook",
-      "date": "2026-10-28T17:53:16+00:00",
-      "description": "WATCH: Drone footage of the high-speed train crash that left at least 68 people dead and dozens more injured showed derailed and destroyed coaches on both trains involved in the collision on Wednesday, Oct. 28, in Urda, 140 kilometers (87 miles) south of  Facebook",
-      "query": "drone crash",
-      "detected_at": "2026-10-28T22:14:57.376725+00:00",
-      "location": "in crash that left at least 68 people dead and dozens more injured showed derailed and destroyed coaches on both trains involved in the collision on Wednesday, Oc",
-      "category": "crash",
-      "id": "2cbb31f2246a"
-    },
-    {
-      "title": "WATCH: Drone footage of the high-speed train crash that left at least 68 people dead and dozens more injured showed derailed and destroyed coaches on both trains involved in the collision on Wednesday, Oct. 28, in Urda, 140 kilometers (87 miles) south of - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY3R3RDJWSkxreHZtdWt2MUxFbXBURVhGUzBuUk9FRG1zRFFGNVFWYUlZQnItZkZFQ1ZGT2NZeWRWdWs3bnd6WEtIVzVRMHo1Tm9scUtNNmZ1cGo1T1ExYjFrSVQtNUh2N1VqdklEUXBwM01KcjRPRXJrZkE0WFUzbmFiZGdlcHQ4cVRST0lZeXczRGd6RVRvSjgxRmdYa25IZ2Jnd0o5VDM4RkoyTWc1S19HSUh6aTJaR3FlUTcyYXdmNXlSdlY1YUtUUGhiRHhMWEo1aA?oc=5",
-      "source": "Facebook",
-      "date": "2026-10-28T17:46:51+00:00",
-      "description": "WATCH: Drone footage of the high-speed train crash that left at least 68 people dead and dozens more injured showed derailed and destroyed coaches on both trains involved in the collision on Wednesday, Oct. 28, in Urda, 140 kilometers (87 miles) south of  Facebook",
-      "query": "drone crash",
-      "detected_at": "2026-10-28T22:14:57.376725+00:00",
-      "location": "in crash that left at least 68 people dead and dozens more injured showed derailed and destroyed coaches on both trains involved in the collision on Wednesday, Oc",
-      "category": "crash",
-      "id": "444fd1e3b0e5"
-    },
-    {
-      "title": "Drone locates driver trapped in ravine following 120 mph pursuit - Guthrie News Page",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVpzYjY5bXk1RDFLVEwtZE9DLU4wNm40TmRjNkE5d2tpZ20xSVlFNEdFc1ZXXzNfeFoxLXZKb3V6d2VjTHo0X2hxWk1aWE9xelpERDBvNzdKWnVPN3g4aHdONElEM2cyWmtvd0puM2ZMY1FqS0dJbURHMEtYZ05KWm5iQzhDUDZKQzBranRYN2pvZU9ZMnpuTg?oc=5",
-      "source": "Guthrie News Page",
-      "date": "2026-10-28T19:32:18+00:00",
-      "description": "Drone locates driver trapped in ravine following 120 mph pursuit  Guthrie News Page",
-      "query": "drone crash",
-      "detected_at": "2026-10-28T22:14:57.376725+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "cf8f29c6578d"
     }
   ],
-  "last_updated": "2026-12-05T22:09:22.048947+00:00",
+  "last_updated": "2026-12-06T03:41:45.224557+00:00",
   "total_count": 1000
 }
