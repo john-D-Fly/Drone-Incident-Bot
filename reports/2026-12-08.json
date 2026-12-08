@@ -1,0 +1,129 @@
+{
+  "narrative_summary": "In the past 48 hours, a series of drone incidents have been reported across various regions, with notable events including Houthi drone strikes targeting Riyadh's iconic Faisaliah Tower, raising concerns over drone terrorism in the Middle East. In Colombia, authorities are struggling to counter a surge in drone bomb attacks attributed to armed groups. The challenges of using drones have also been highlighted in the context of airport disruptions, such as in Vietnam where over 100 flights were halted due to drone activity. Additionally, incidents related to friendly fire and military engagements near the Strait of Hormuz have caused significant attention, underscoring issues with drone safety and military operations. Overall, the geographic spread of these incidents highlights ongoing security concerns related to drone usage in both civilian and military contexts.",
+  "totals": {
+    "drone terrorism": 6,
+    "drone illegal": 1,
+    "drone crash": 3,
+    "drone airport disruption": 4,
+    "drone smuggling": 3,
+    "drone arrest": 2,
+    "drone incident": 7,
+    "total_incidents": 32,
+    "by_category": {
+      "airport": 2,
+      "arrest": 1,
+      "crash": 2,
+      "other": 24,
+      "smuggling": 3
+    },
+    "by_query": {
+      "drone airport disruption": 6,
+      "drone arrest": 3,
+      "drone crash": 1,
+      "drone illegal": 1,
+      "drone incident": 11,
+      "drone smuggling": 3,
+      "drone terrorism": 7
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Houthi Drone Attacks",
+      "rationale": "Multiple incidents of Houthi drone strikes against civilian targets highlight the ongoing threat of drone terrorism in the region.",
+      "incident_ids": [
+        "35f8a7931fbb",
+        "72b5842e4a59",
+        "f8b969106cad",
+        "317adc8ef44e"
+      ]
+    },
+    {
+      "topic": "Airport Disruption",
+      "rationale": "Drones causing significant disruptions to air traffic, notably in Vietnam, indicate risks to aviation safety.",
+      "incident_ids": [
+        "024b292979e0",
+        "101ef838dc91",
+        "1151db61ff9b",
+        "4f5c27b2a702"
+      ]
+    },
+    {
+      "topic": "Friendly Fire Incidents",
+      "rationale": "Reports of friendly fire involving military aircraft raise serious safety concerns regarding drone operations in combat zones.",
+      "incident_ids": [
+        "07d2930930e3",
+        "d6cb45ccbc2f",
+        "59f6002d03be"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "35f8a7931fbb",
+      "headline": "Houthi drone strikes iconic Riyadh tower",
+      "one_sentence": "Houthi drones targeted Riyadh's Faisaliah Tower, raising security concerns.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [
+        "Saudi Arabia"
+      ],
+      "priority_score": 0.9
+    },
+    {
+      "id": "a4897fcd0175",
+      "headline": "Colombia races to counter drone bomb attacks",
+      "one_sentence": "Colombia is facing a surge in drone bomb attacks by armed groups.",
+      "risk_tags": [
+        "illegal",
+        "terrorism"
+      ],
+      "countries": [
+        "Colombia"
+      ],
+      "priority_score": 0.8
+    },
+    {
+      "id": "024b292979e0",
+      "headline": "More than 100 flights disrupted as drones shut Vietnam's busiest airport",
+      "one_sentence": "Drones caused significant disruption at Vietnam's busiest airport, halting over 100 flights.",
+      "risk_tags": [
+        "airport disruption"
+      ],
+      "countries": [
+        "Vietnam"
+      ],
+      "priority_score": 0.85
+    },
+    {
+      "id": "4f5c27b2a702",
+      "headline": "UK warship shoots down drone after Houthi attack",
+      "one_sentence": "A UK warship shot down a drone in response to a Houthi attack in the Red Sea.",
+      "risk_tags": [
+        "incident"
+      ],
+      "countries": [
+        "UK"
+      ],
+      "priority_score": 0.75
+    },
+    {
+      "id": "07d2930930e3",
+      "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident",
+      "one_sentence": "US military reports a downed fighter jet near Hormuz was due to friendly fire.",
+      "risk_tags": [
+        "incident"
+      ],
+      "countries": [
+        "US"
+      ],
+      "priority_score": 0.7
+    }
+  ],
+  "window_hours": 48,
+  "date_utc": "2026-12-08",
+  "draft_social": {
+    "tweet": "",
+    "linkedin": ""
+  }
+}
