@@ -1,0 +1,128 @@
+{
+  "narrative_summary": "In the past 48 hours, significant drone activity has been reported across various locations, with a notable focus on North America and Southeast Asia. In North Carolina, several arrests occurred involving illegal deer hunting with drones, leading to a 24-mile chase. Additionally, police drone technology was instrumental in capturing footage of arrests following a chase that ended in a car crash. Meanwhile, in Vietnam, disruptive drone sightings resulted in over 100 flight cancellations at Tan Son Nhat Airport. In Serbia, multiple indictments related to drone smuggling of explosives from Russia to the EU showcased ongoing security concerns. The evolving threat landscape emphasizes the need for enhanced policy measures and stricter regulations surrounding the use of drones, particularly in sensitive locations such as airports and borders.",
+  "totals": {
+    "crash": 5,
+    "arrest": 7,
+    "airport": 3,
+    "smuggling": 5,
+    "other": 4,
+    "total_incidents": 30,
+    "by_category": {
+      "airport": 3,
+      "arrest": 7,
+      "crash": 3,
+      "other": 7,
+      "smuggling": 9,
+      "terrorism": 1
+    },
+    "by_query": {
+      "drone airport disruption": 5,
+      "drone arrest": 6,
+      "drone crash": 3,
+      "drone illegal": 3,
+      "drone incident": 3,
+      "drone smuggling": 9,
+      "unauthorized drone": 1
+    }
+  },
+  "clusters": [
+    {
+      "topic": "illegal activities",
+      "rationale": "Incidents involving arrests tied to illegal activities including hunting and smuggling of drones and explosives.",
+      "incident_ids": [
+        "e1a18b5a5701",
+        "4 Murphy, N.C. men charged after illegal night deer hunt leads to 24-mile chase",
+        "d4212f902f61",
+        "d2539c0c5b37",
+        "8ad562fa8e2f"
+      ]
+    },
+    {
+      "topic": "airport disruptions",
+      "rationale": "Multiple incidents involving drones affecting flight operations at major airports.",
+      "incident_ids": [
+        "273b6e7007d8",
+        "1990955af058",
+        "eb7ff64e5a90"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "e1a18b5a5701",
+      "headline": "4 Murphy, N.C. men charged after illegal night deer hunt leads to 24-mile chase",
+      "one_sentence": "Four men from North Carolina have been charged following a nighttime deer hunt with a drone that resulted in a chase.",
+      "risk_tags": [
+        "illegal hunting"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "3ad624e481b7",
+      "headline": "Police drone captures moments 4 were arrested after chase ends in crash",
+      "one_sentence": "A police drone helped capture the arrest of four suspects after a high-speed chase concluded with a crash.",
+      "risk_tags": [
+        "police chase"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    },
+    {
+      "id": "273b6e7007d8",
+      "headline": "More than 100 flights disrupted as drones shut Vietnam's busiest airport for 2 hours",
+      "one_sentence": "Drone sightings caused significant flight disruptions at Vietnam's busiest airport, leading to the cancellation of over 100 flights.",
+      "risk_tags": [
+        "airport disruption"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "7adee30808fe",
+      "headline": "Amazon drones reach 52 Detroit-area ZIP codes. Cities have little say",
+      "one_sentence": "The expansion of Amazon drone services to cover 52 ZIP codes in Detroit has raised concerns about local oversight.",
+      "risk_tags": [
+        "commercial drones"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    },
+    {
+      "id": "eb7ff64e5a90",
+      "headline": "Detroit public safety official urges residents to opt out of Amazon air delivery service after drone crash",
+      "one_sentence": "Following a crash involving an Amazon drone, city officials are advising residents to reconsider their use of the delivery service.",
+      "risk_tags": [
+        "commercial drones"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "d2539c0c5b37",
+      "headline": "Serbia Charges Seven in Russian Drone and Explosives Smuggling Case",
+      "one_sentence": "Seven individuals were charged in Serbia as part of a case involving the smuggling of drones and explosives from Russia.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "c5d5604aa65c",
+      "headline": "Serbia indicts seven for smuggling Russian explosives and drones to EU",
+      "one_sentence": "Seven people were indicted in Serbia for allegedly smuggling Russian explosives and drones into the EU.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    }
+  ],
+  "draft_social": {
+    "tweet": "Significant drone incidents reported in the last 48 hours, highlighting challenges in law enforcement and airport security.",
+    "linkedin": "The past 48 hours saw various drone-related incidents across the globe, with notable cases involving illegal hunting, airport disruptions, and smuggling operations."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-10"
+}
