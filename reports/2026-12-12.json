@@ -1,0 +1,167 @@
+{
+  "narrative_summary": "Over the past 48 hours, several drone-related incidents have highlighted ongoing security challenges and enforcement actions, particularly around airports and prisons. In Syracuse, multiple arrests have been connected to unauthorized drone flights in restricted airspace, raising concerns about aviation safety. Concurrently, in London, authorities are addressing drone smuggling operations that deliver contraband into prisons, with recent convictions of involved gangs. On an international scale, a deadly drone-related explosion in Kyiv has intensified fears of drone terrorism, while Colombia has reported drone attacks affecting its officials and civilians. These events underscore a broader vulnerability to drone misuse across various sectors, from public safety to national security, prompting discussions about regulatory needs.",
+  "totals": {
+    "airport": 6,
+    "security": 1,
+    "arrest": 5,
+    "terrorism": 3,
+    "smuggling": 5,
+    "crash": 3,
+    "other": 12,
+    "total_incidents": 34,
+    "by_category": {
+      "airport": 6,
+      "arrest": 1,
+      "crash": 2,
+      "other": 17,
+      "security": 1,
+      "smuggling": 6,
+      "terrorism": 1
+    },
+    "by_query": {
+      "drone arrest": 6,
+      "drone crash": 2,
+      "drone illegal": 2,
+      "drone incident": 7,
+      "drone smuggling": 6,
+      "drone terrorism": 5,
+      "unauthorized drone": 6
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Syracuse Airport Incidents",
+      "rationale": "Multiple incidents involving drones in Syracuse airport airspace raise concerns about aviation safety and unauthorized operations.",
+      "incident_ids": [
+        "c6f63fe3ebcd",
+        "3a9012e4dd77",
+        "3934b8416b17",
+        "45cace229a2f",
+        "63c4b1b03156",
+        "d50a5bcc07f8"
+      ]
+    },
+    {
+      "topic": "London Prison Drone Smuggling",
+      "rationale": "Recent arrests and reports indicate organized crime using drones to smuggle contraband into UK prisons.",
+      "incident_ids": [
+        "09550c043a07",
+        "3a206e75b942",
+        "342ca93523da",
+        "6890aca9dd32",
+        "90ab554ba947",
+        "17f6006081b3"
+      ]
+    },
+    {
+      "topic": "Drone Terrorism Threats",
+      "rationale": "Several incidents involving drone attacks in conflict regions, including in Ukraine and Colombia, signify escalating risks of drone-related terrorism.",
+      "incident_ids": [
+        "2920fe8deb9b",
+        "95d5892581e0",
+        "526d2422935c"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "c6f63fe3ebcd",
+      "headline": "Mattydale Man Charged in Syracuse Airport Airspace Drone Case",
+      "one_sentence": "A man has been charged for unauthorized drone flights near Syracuse airport, highlighting aviation safety risks.",
+      "risk_tags": [
+        "airport",
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "e79bfa48c1a4",
+      "headline": "FBI Honolulu Announces Drone Flight Restriction Enforcement on Oahu",
+      "one_sentence": "The FBI has enforced drone flight restrictions during the Honolulu Marathon to ensure security.",
+      "risk_tags": [
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    },
+    {
+      "id": "3a9012e4dd77",
+      "headline": "Mattydale man accused of flying drone more than 50 times near Syracuse airport",
+      "one_sentence": "A man faces charges for repeatedly operating drones near a restricted airspace area in Syracuse.",
+      "risk_tags": [
+        "airport",
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    },
+    {
+      "id": "3934b8416b17",
+      "headline": "Mattydale man arrested after alleged drone flights over Syracuse airport no-fly zone",
+      "one_sentence": "Authorities arrested a man for drone operations in a no-fly zone around Syracuse airport.",
+      "risk_tags": [
+        "airport",
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    },
+    {
+      "id": "2920fe8deb9b",
+      "headline": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+      "one_sentence": "A drone-related car bomb explosion killed a senior military commander in Kyiv, raising alarms over security.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "95d5892581e0",
+      "headline": "Deadly Kyiv Blast Kills General, Officials Call Attack Terrorism",
+      "one_sentence": "Officials have classified a blast in Kyiv that killed key military figures as a terrorist attack linked to drone usage.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "09550c043a07",
+      "headline": "Met: London Prison Drone Gangs Sold Drops for Up to £3,000",
+      "one_sentence": "London's drone gangs are reportedly receiving high payments for smuggling contraband into prisons.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "3a206e75b942",
+      "headline": "Gangs sentenced for smuggling contraband into UK prisons by drone",
+      "one_sentence": "Law enforcement has sentenced multiple individuals involved in drone smuggling operations into UK prisons.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "dbfdcd71308a",
+      "headline": "America Is Not Ready for a Drone War at Home",
+      "one_sentence": "A report discusses the unpreparedness of US authorities for potential domestic drone conflicts.",
+      "risk_tags": [
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    }
+  ],
+  "draft_social": {
+    "tweet": "Recent drone incidents reveal significant security challenges, including unauthorized flights and smuggling operations in airports and prisons.",
+    "linkedin": "Numerous drone-related incidents over the past two days highlight a range of security issues, from unauthorized operation near airports to drone smuggling into prisons."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-12"
+}
