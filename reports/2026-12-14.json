@@ -1,0 +1,117 @@
+{
+  "narrative_summary": "In the past 48 hours, there has been a significant focus on drone-related incidents across various categories. Notably, incidents of unauthorized drones near airports, particularly in Syracuse, have led to multiple arrests and heightened security measures. The use of drones is also being actively addressed by law enforcement in countries like Papua New Guinea and New South Wales, where officials are employing drones to combat cross-border crimes and enhance prison airspace security. Additionally, there have been reports of drone smuggling and new regulations proposed in Pakistan to impose stricter penalties on unauthorized drone pilots. The geopolitical implications of drone usage were highlighted by deadly attacks in Ukraine, demonstrating the dual-edged nature of drone technology in both civil and military contexts.",
+  "totals": {
+    "airport": 7,
+    "arrest": 3,
+    "other": 9,
+    "smuggling": 4,
+    "terrorism": 2,
+    "total_incidents": 25,
+    "by_category": {
+      "airport": 6,
+      "arrest": 1,
+      "other": 11,
+      "security": 1,
+      "smuggling": 5,
+      "terrorism": 1
+    },
+    "by_query": {
+      "drone arrest": 5,
+      "drone crash": 1,
+      "drone illegal": 3,
+      "drone incident": 3,
+      "drone prison": 1,
+      "drone smuggling": 4,
+      "drone terrorism": 3,
+      "unauthorized drone": 5
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Unauthorized Drone Activity",
+      "rationale": "Multiple incidents reported regarding unauthorized drone flights affecting airspace.",
+      "incident_ids": [
+        "1c5140e40529",
+        "510b13d648aa",
+        "f738d2137922",
+        "93a206e75b942",
+        "3934b8416b17"
+      ]
+    },
+    {
+      "topic": "Drone-Related Arrests",
+      "rationale": "Arrests connected to illegal drone operations are increasing.",
+      "incident_ids": [
+        "f738d2137922",
+        "c6f63fe3ebcd",
+        "d50a5bcc07f8"
+      ]
+    },
+    {
+      "topic": "Combatting Drone Smuggling",
+      "rationale": "Several reports on drone smuggling and law enforcement responses.",
+      "incident_ids": [
+        "5e065c795b03",
+        "41fc5272e7de",
+        "g2e3bcf9a5ee",
+        "3a206e75b942"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "1c5140e40529",
+      "headline": "PNG Police embrace drone technology to tackle illegal firearms and cross-border crime",
+      "one_sentence": "PNG Police are implementing drone technology to combat illegal firearms and cross-border crime.",
+      "risk_tags": [],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "510b13d648aa",
+      "headline": "New Drone Detection Tech to Secure NSW Prison Airspace",
+      "one_sentence": "New technologies are being introduced in New South Wales to detect and secure prison airspace from unauthorized drone activity.",
+      "risk_tags": [
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "5e065c795b03",
+      "headline": "Dhule administration deploys drones to crack down on illegal sand stockpiles from Gujarat",
+      "one_sentence": "Drones are being used by the Dhule administration to oversee and control illegal sand stockpiling.",
+      "risk_tags": [],
+      "countries": [],
+      "priority_score": 0.6
+    },
+    {
+      "id": "f738d2137922",
+      "headline": "Mattydale man arrested after alleged drone flights over Syracuse airport no-fly zone",
+      "one_sentence": "A man was arrested in Mattydale for flying drones over a restricted no-fly zone near Syracuse airport.",
+      "risk_tags": [
+        "unauthorized"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "3a206e75b942",
+      "headline": "Gangs sentenced for smuggling contraband into UK prisons by drone",
+      "one_sentence": "Several gangs have been sentenced for using drones to smuggle contraband into prisons in the UK.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "priority_score": 0.8
+    }
+  ],
+  "draft_social": {
+    "tweet": "Recent drone incidents highlight growing security concerns around unauthorized flights and smuggling activities.",
+    "linkedin": "The latest developments in drone incidents emphasize the urgent need for stricter regulations and enhanced security measures in our airspaces."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-14"
+}
