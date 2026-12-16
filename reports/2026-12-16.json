@@ -1,0 +1,162 @@
+{
+  "narrative_summary": "Over the past 48 hours, drone-related incidents have been reported spanning multiple regions, notably involving drone strikes and military operations. Russia launched 131 drones during an attack on Ukraine, while Iran claimed a drone attack on a Kuwaiti airbase. In the U.S., law enforcement used drones to assist in various arrests related to drug smuggling and prison deliveries. Illegal crossings along borders have also been addressed with drones, emphasizing the importance of aerial surveillance in managing security threats. The operational capabilities of drones continue to evolve, prompting discussions around legislation and public safety considerations.",
+  "totals": {
+    "other": 7,
+    "smuggling": 3,
+    "crash": 1,
+    "arrest": 10,
+    "terrorism": 2,
+    "interference": 3,
+    "total_incidents": 31,
+    "by_category": {
+      "airport": 1,
+      "arrest": 6,
+      "crash": 1,
+      "interference": 1,
+      "other": 14,
+      "smuggling": 7,
+      "terrorism": 1
+    },
+    "by_query": {
+      "drone airport disruption": 2,
+      "drone arrest": 9,
+      "drone crash": 1,
+      "drone illegal": 4,
+      "drone incident": 4,
+      "drone prison": 3,
+      "drone smuggling": 4,
+      "drone terrorism": 4
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Military drone activity",
+      "rationale": "Increased military drone operations in conflict regions raise concerns about evolving warfare tactics.",
+      "incident_ids": [
+        "a95cc17c0813",
+        "edeb4615d95c",
+        "c49147d15609",
+        "ea650c52a108"
+      ]
+    },
+    {
+      "topic": "Drone-assisted law enforcement",
+      "rationale": "Law enforcement agencies are increasingly utilizing drones for surveillance and arrests related to drugs and other crimes.",
+      "incident_ids": [
+        "55e55a4d9eac",
+        "e556499c036c",
+        "d18b1a99bc81",
+        "18fe106f84b1",
+        "d42b0753a7f6"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "a95cc17c0813",
+      "headline": "Ukraine: Russia launched 131 drones overnight",
+      "one_sentence": "Russia executed a drone attack on Ukraine, involving 131 drones.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [],
+      "priority_score": 1.0
+    },
+    {
+      "id": "edeb4615d95c",
+      "headline": "Iran claims drone attack on Kuwaiti airbase",
+      "one_sentence": "Iran has asserted that it carried out an attack on a Kuwaiti airbase using drones.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "55e55a4d9eac",
+      "headline": "Washington man accused of using drone to deliver meth and fentanyl to jail inmates",
+      "one_sentence": "A man from Washington is facing charges for allegedly using a drone to deliver drugs to jail inmates.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.85
+    },
+    {
+      "id": "e556499c036c",
+      "headline": "Washington man arrested for delivering drugs to jail using drone, mail",
+      "one_sentence": "A suspect was arrested for delivering drugs via drone and mail to a correctional facility.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "d18b1a99bc81",
+      "headline": "Wanted kidnapping suspect arrested after police drone, K-9 chase",
+      "one_sentence": "Police used a drone and K-9 unit to capture a suspect wanted for kidnapping.",
+      "risk_tags": [
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.75
+    },
+    {
+      "id": "2056c8ab606e",
+      "headline": "Drones help BMA stop more than 1,000 illegal border crossings",
+      "one_sentence": "Drones were instrumental in preventing over 1,000 illegal border crossings.",
+      "risk_tags": [
+        "illegal"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "72c58c9813b7",
+      "headline": "Two injured after Russian drone crash in residential area in Volyn Oblast",
+      "one_sentence": "A Russian drone crash in a residential area has left two people injured.",
+      "risk_tags": [
+        "crash"
+      ],
+      "countries": [],
+      "priority_score": 0.65
+    },
+    {
+      "id": "b4ed003f9cf4",
+      "headline": "Fulton County Jail’s drone response system detects flight over housing unit",
+      "one_sentence": "A drone was detected over a housing unit, leading to a response from jail authorities.",
+      "risk_tags": [
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    },
+    {
+      "id": "6ae58fe6c67c",
+      "headline": "Neighbor's 911 call, police drone lead to arrests in Mesa copper wire theft",
+      "one_sentence": "A police drone helped secure arrests following a tip about a copper wire theft.",
+      "risk_tags": [
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.55
+    },
+    {
+      "id": "b85e52c242b1",
+      "headline": "Cons’ shopping list: What smokes, phones, drugs cost behind bars",
+      "one_sentence": "A report details the costs of illegal items, including drugs, smuggled into prisons using drones.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    }
+  ],
+  "draft_social": {
+    "tweet": "Drones are increasingly impacting security and law enforcement, from military operations to jail smuggling. Here's a look at the latest incidents.",
+    "linkedin": "In the last 48 hours, drone incidents have highlighted their role in military strategy, law enforcement, and border security, marking a trend in aerial surveillance applications."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-16"
+}
