@@ -1,0 +1,131 @@
+{
+  "narrative_summary": "Over the past 48 hours, multiple incidents have highlighted the growing concern regarding unauthorized drone activities across various locations, particularly around Trump’s Doral resort and G20 summit sites. The U.S. Secret Service has been actively investigating unauthorized drone flights, raising the alarm on security and airspace safety. Additionally, drone smuggling incidents persist in correctional facilities, with a few individuals facing charges for using drones to deliver contraband to prisons. In Iraq, increased drone seizure by the Counter-Terrorism Service underscores the nation's ongoing challenges with drone terrorism and militia activities. This period reflects a notable trend of drone use in criminal and security contexts, prompting discussions about regulatory responses.",
+  "totals": {
+    "security": 10,
+    "smuggling": 13,
+    "crash": 5,
+    "terrorism": 5,
+    "other": 17,
+    "airport": 3,
+    "surveillance": 2,
+    "arrest": 10,
+    "total_incidents": 79,
+    "by_category": {
+      "airport": 3,
+      "arrest": 4,
+      "crash": 7,
+      "interference": 1,
+      "other": 24,
+      "security": 16,
+      "smuggling": 20,
+      "surveillance": 1,
+      "terrorism": 3
+    },
+    "by_query": {
+      "drone airport disruption": 1,
+      "drone arrest": 7,
+      "drone crash": 7,
+      "drone illegal": 7,
+      "drone incident": 7,
+      "drone prison": 12,
+      "drone smuggling": 8,
+      "drone terrorism": 12,
+      "unauthorized drone": 18
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Unauthorized Drone Activities",
+      "rationale": "Multiple incidents of unauthorized drone flights, particularly around key security events.",
+      "incident_ids": [
+        "4819003a7df5",
+        "0c77440696e6",
+        "99a977cfc926",
+        "dfea30489471",
+        "f26ea23e60b0",
+        "9c8e273e7322",
+        "1a02792ecca8",
+        "574c4f9b15f2"
+      ]
+    },
+    {
+      "topic": "Drone Smuggling",
+      "rationale": "Multiple cases of drone smuggling incidents reported in various jurisdictions, particularly aimed at prisons.",
+      "incident_ids": [
+        "094188bc6301",
+        "1abbb9c49ed9",
+        "3 men charged",
+        "e6d1899cba48",
+        "4a9e900c0107"
+      ]
+    },
+    {
+      "topic": "Drone Seizures in Iraq",
+      "rationale": "Significant drone seizures linked to anti-terrorism efforts and militia disarmament.",
+      "incident_ids": [
+        "dfea30489471",
+        "ca240a599af6",
+        "58dd4bc40959"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "4819003a7df5",
+      "headline": "Secret Service Investigates Unauthorized Drone Flight Over Doral",
+      "one_sentence": "The Secret Service is probing unauthorized drone activity over Doral, raising significant security alarms.",
+      "risk_tags": [
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "0c77440696e6",
+      "headline": "Unauthorized Drone Reported Near Trump National Doral After G20",
+      "one_sentence": "Authorities are investigating a reported unauthorized drone sighting near Trump National Doral following the G20 summit.",
+      "risk_tags": [
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.85
+    },
+    {
+      "id": "99a977cfc926",
+      "headline": "Secret Service Probes Drone Activity Near G20 Summit",
+      "one_sentence": "An investigation is underway into unauthorized drone flights observed during the G20 summit, concerning security officials.",
+      "risk_tags": [
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "094188bc6301",
+      "headline": "Drone Used to Deliver Drugs to State Prison",
+      "one_sentence": "A drone has been implicated in delivering contraband to a state prison, highlighting ongoing smuggling issues.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.75
+    },
+    {
+      "id": "6e7476757081",
+      "headline": "Three Men Indicted for Prison Drone Smuggling",
+      "one_sentence": "Three suspects face federal charges for using drones to smuggle narcotics into a federal prison.",
+      "risk_tags": [
+        "smuggling",
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    }
+  ],
+  "window_hours": 48,
+  "date_utc": "2026-12-17",
+  "draft_social": {
+    "tweet": "",
+    "linkedin": ""
+  }
+}
