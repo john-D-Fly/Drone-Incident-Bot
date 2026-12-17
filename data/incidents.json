@@ -1,6 +1,78 @@
 {
   "incidents": [
     {
+      "title": "NYT and Reuters File Lawsuit Against FAA Challenging Drone Restrictions on US-Mexico Border - PetaPixel",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUFsbmZ4a0FuNE5DbWRBQUdVRWZsaWpKb1VjY0xnSTQ5blU2dEhGb0RSTEdRYUZZRFkzTURxTEpqYVFadC0wYmJ1NUt0NEFNa1Z5NXF1MHRGcHRsRGZaS2NmWVZuSUpnTlJjT0pyNFhwelBxVHpSWEpVQW1TX0lJclc4bnAzZzZUek5NdE5LYTl0ZV9BbTd3UWlYZTlVR3Q5X2M4YnAxYXNCbTBBQVRhS2FPcDI4Qi02R05sOTdXUUpJcDQ?oc=5",
+      "source": "PetaPixel",
+      "date": "2026-12-16T22:00:37+00:00",
+      "description": "NYT and Reuters File Lawsuit Against FAA Challenging Drone Restrictions on US-Mexico Border  PetaPixel",
+      "query": "unauthorized drone",
+      "detected_at": "2026-12-17T04:49:17.316879+00:00",
+      "location": "Unknown",
+      "category": "airport",
+      "id": "151b8bbc1f13"
+    },
+    {
+      "title": "Secret Service investigating unauthorized drone over G20 summit - NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uX2lOYUdGMVlsTWtSTFJ6YWl5OWF4VkZMWnRFZ0ZDU0VtSHVHN1plQXVMdTlabVdUZjdGbG1vMmxvYWViMFJBdWZKTDJhVWFjNUpvTklqX1BWN3owdGhoeVA3eklSYzdKZ1lJQXk1bG9DZE9QdGNDcktDRdIBgAFBVV95cUxQelpUYkVzVUFnRmVIYzF0TzgwSXAwVGl6NjFVQlI0bW1zZy15anZ0SGJwMU5mZHJtNXFPUDNsZThXbWdvaVVQRTFQUFJwZDdrMVZiNE1UNVZyclJWRDMyc3FTakh2TVFIUUlLSzM3UmR1ZEtHV05IMV9lRTFCNDU2bA?oc=5",
+      "source": "NewsNation",
+      "date": "2026-12-16T19:26:46+00:00",
+      "description": "Secret Service investigating unauthorized drone over G20 summit  NewsNation",
+      "query": "unauthorized drone",
+      "detected_at": "2026-12-17T04:49:17.316879+00:00",
+      "location": "Unknown",
+      "category": "security",
+      "id": "b236c7e2e8d3"
+    },
+    {
+      "title": "Simple formula shows which drone can handle propeller icing in winter and which will crash - Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVmQwOEcyVXlXN0V4RmZ1aVk5eGp2YzBabDhuVzQ5WDAwbTFROUpDcnhEaFNFRDY5UWprWkJvaWh4Z092WlRXNVM3TVdmZW1ybXFLYkNTb0NkTzZFMm9mTEluWHdFVlB6eF8tWG42MnZZN2lEZUpiNU5FVTNPWlB6X2pQTQ?oc=5",
+      "source": "Tech Xplore",
+      "date": "2026-12-16T12:20:06+00:00",
+      "description": "Simple formula shows which drone can handle propeller icing in winter and which will crash  Tech Xplore",
+      "query": "drone crash",
+      "detected_at": "2026-12-17T04:49:15.221130+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "8287f672c3cb"
+    },
+    {
+      "title": "Learjet turned to avoid bad weather before fatal Florida crash - Chicago Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQlJ3MzcxOVBlRXJsaHh3STRQejNxQ1hoWkpzaVZMcmpaamZ4d21jSDRZbk1GYmc3RXMzMEFPNDVTbHd2ZnpLVHpRV21RYzNEcU1xbTVzNUd3VUhMWVc0SmMyR3VNd0JLNmlBYno3RnNicmFFNVFTbWprbTIzSXE3MnBPSzlscXltamNaR0lPNDdPMFdHZl81YVRvTXlCbGFLRHFtY0VhZjVWdlk0RUZ2MXBOT1l4TE8wU05FcWNyblk2V21TeW9QeXNDbnpxNXBnRFJv?oc=5",
+      "source": "Chicago Tribune",
+      "date": "2026-12-17T00:23:28+00:00",
+      "description": "Learjet turned to avoid bad weather before fatal Florida crash  Chicago Tribune",
+      "query": "drone crash",
+      "detected_at": "2026-12-17T04:49:15.221130+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "fd906363ce58"
+    },
+    {
+      "title": "Three men indicted for Fort Worth prison drone smuggling drug scheme - WFAA",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUDRvZ0d4bjI3eGsyejhZaUpzcWtHc1B4UUYtaWs5S09ZaHNqeWZmcUdseVVPcnFiRXJfSXRmRGZLRGhnZ3R3ZzNxMFk0WFF6UTgxSzNSUnpTLU1wR3pQbHFicjdHbDNJc0gzQVhQbldRWnRYekRIZnV1djhkblVGQVlxUHZVS3Q2Q0lHUEdraFFIMnhndkU2RWloTnEwNmFyVzM1UW9fSXpfRVFLcGtJejhEQlZaODkydFU3aWk0akNSSzRFRHVUMXZWX0FRNGlkRXVZVFVUVWVEeWNRMXc?oc=5",
+      "source": "WFAA",
+      "date": "2026-12-17T01:34:13+00:00",
+      "description": "Three men indicted for Fort Worth prison drone smuggling drug scheme  WFAA",
+      "query": "drone smuggling",
+      "detected_at": "2026-12-17T04:49:13.552935+00:00",
+      "location": "Unknown",
+      "category": "smuggling",
+      "id": "1abbb9c49ed9"
+    },
+    {
+      "title": "Secret Service investigates unauthorized drone near Trump National Doral after G20 Summit - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmNldGwyaV80VjZscTQ0dmw5TFRmTTZSdHBXcEMwcllMNmRiNExOWXFsaUpxVm9KYXBxR2dOVTB4N2R1QnVNSjUtUUIwdGE1djFGY09ldVpxcmZpNDBrUWNvM1VUWDF5dHpfSDJkTEpmMkJqdk5NbVNPWmN0ZDhzUTFtLXdIMmF0N2JJT3ZVNDJLYjAyWl9EX3poTkVvclRfTVJFaGd3YmxnVVlQZEo1Z1hLeHloZw?oc=5",
+      "source": "CBS News",
+      "date": "2026-12-17T02:58:06+00:00",
+      "description": "Secret Service investigates unauthorized drone near Trump National Doral after G20 Summit  CBS News",
+      "query": "drone incident",
+      "detected_at": "2026-12-17T04:49:12.514902+00:00",
+      "location": "near Trump National Doral after G20 Summit",
+      "category": "security",
+      "id": "c88930dc0d7e"
+    },
+    {
       "title": "U.S. Secret Service investigates unauthorized drone in Doral - NBC 6 South Florida",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVhEOXNiUy1zT3AyMUVZYUhlcEI3VF9aYzJRb3ZBUHFranVOemlxYmw4TE93cDVndGVkTnd6VjlOOWp2akJMNm5KX0g0dThFQTdma2Y2VF90dWZyWjJFMWw4dzRQZUJlN1JLZzdQaUFfQkc1b2hKeXJCM05jSlREaGV6OW9lQ2dtNXExUTZVVmtrb1gyVWk1LWl6Sk1oZXdIMWNDdFZRS1UtOF9xdVJF0gG3AUFVX3lxTE4wb2cwaDF2dENIbExPazR2cnNRZldzU3dNalotUVdNakJPUTlJZDF5ZndLaWNzRmItblczbmViLUFLM25kR2FPNjFKcHppelpLWklvQlNxWmZNdDdoZ2kyY0JCMXZZbVZzTE5SOHZHV2RZazlidHdEMkZFYVJOV0ROXzZYSHNlcHRQMFdyWElMUE00NjRRUlh4OWJTOVIyanh2bEtWNVJDTXlRNlZxbWF2NUJlMHpNWQ?oc=5",
       "source": "NBC 6 South Florida",
@@ -11927,80 +11999,8 @@
       "location": "at DC airport",
       "category": "airport",
       "id": "5ba0133c328c"
-    },
-    {
-      "title": "ATTEMPT TO SMUGGLE ILLEGAL WEAPONS VIA DRONE FROM ACROSS THE BORDER FOILED - Face2News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ2kzS01JdGhEWTdOdVV1SmdUdGhmdm4wN3hWSGZuNW1BSEJIdXM5czdTTVRqcFlSVklhanlOVm9Jd0xXNVZ5dG5nRkJwQzAxaVVJbDNIMVlkVUZGVFI2Sm5xRGxFX3dVZ2lzaW9qb014VkpXSXBDSmNkY050MFFYUDlUVWpQWXh6RVBjYjBicDdpTmFlQzFNOXdJbzZTMU9WZ1hwVQ?oc=5",
-      "source": "Face2News",
-      "date": "2026-11-06T12:30:42+00:00",
-      "description": "ATTEMPT TO SMUGGLE ILLEGAL WEAPONS VIA DRONE FROM ACROSS THE BORDER FOILED  Face2News",
-      "query": "drone illegal",
-      "detected_at": "2026-11-06T21:17:19.008448+00:00",
-      "location": "Unknown",
-      "category": "smuggling",
-      "id": "2996d355511f"
-    },
-    {
-      "title": "Wreckage from Texas jet found on Florida rooftops as recovery continues - Chron",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWk1EcnVoZnN4LWZqQzZreVF6Wm52U0dRNk95SXRoYWFGUVBMM2pJZ1hHQVZFRGNOWWJ0VHdzNjZtUUNyQXNCckFqdjZKdWUtemtJM29fNUNtZ19EV2ppVTVrbkJHZDZZc2drUm5XdGFWOUV2WkFoUnJvdjVLZUJNWkx4d18?oc=5",
-      "source": "Chron",
-      "date": "2026-11-06T16:24:12+00:00",
-      "description": "Wreckage from Texas jet found on Florida rooftops as recovery continues  Chron",
-      "query": "drone crash",
-      "detected_at": "2026-11-06T21:17:18.496002+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "f541521392d8"
-    },
-    {
-      "title": "Dad of 20-year-old co-pilot in Florida Learjet crash says her final radio calls showed ‘she’s tough’ - mypanhandle.com",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdnR3NEhvREhrLXJQRmp3RTVvdUhERUw3TTVpbGhfb3FtZm4tc3lYTnNZUzJwa0RyME83cjZITWsycDF2em5zVGRSeEFhc2JqSENlb3RmeGNRWFg1Nk55Q2hWMURya1BINUN0OFJnb3VReHFwTkZwTE96eVVBS1JWWm90czJZMFU3UTE2M3FMQTl4M1lNR2JyUUp2MXNqNF85MzAxYV80bU5YREpHTHA1SHFiRDlLdE5nOUY2LV9HWEJGeDc0aEJOVGFHY0hwa0lIOVBXcGR3cUVKOHppNEt0NVljU3I0SElpSkpF0gHwAUFVX3lxTE5FUTE5azlmX05fV0dBZUpuNkZVWUtQZlN6SGgtc2RhMkcxNmRyTnlXU1Y4TldDUWI0NW9SOXg1VEJvME1lXzhtT2Y3MnlmZ3dzUTZWNjZmUmtyWEFDclNnZThGM29qUldsWUo1Z0p6aVVTU2k5cW5EVXUxRmJPTXIySFZWUkwwcWNGZ21MY3N4OTlJbzZMTFI4Y3BfQjZubjdzWDFBc1o0Y2NIbkhSQmFzOHdpMzRkU1RaN3BRb1RubmNFd1lhTlJyRDB2X3FZRXU0Q0ZpY19sRzhmMFdiaDgzMWNfLUVKWTlZYXhlbmVwdA?oc=5",
-      "source": "mypanhandle.com",
-      "date": "2026-11-06T17:52:28+00:00",
-      "description": "Dad of 20-year-old co-pilot in Florida Learjet crash says her final radio calls showed ‘she’s tough’  mypanhandle.com",
-      "query": "drone crash",
-      "detected_at": "2026-11-06T21:17:18.496002+00:00",
-      "location": "Unknown",
-      "category": "crash",
-      "id": "60ab7d278c4c"
-    },
-    {
-      "title": "Bomb threats affect at least 27 flights, leading to emergency landings at several European airports - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR1dkNjJoNGVJNVFVQVUybVdhcUxjc1Z3VTdyaVVwUF9iaDNRN241cHBJaXBoTGxjeGpYTnM4SkRGNV92bjhqYU9iUzNVS25tOVN2OVJVSEtUUVVtM05XTkxQOHd5dXpWUUhLbE1mdDQtM0J1V3dlY0JMRTlnNXdtRVptWnM1X1pJ?oc=5",
-      "source": "CBC",
-      "date": "2026-11-05T18:46:50+00:00",
-      "description": "Bomb threats affect at least 27 flights, leading to emergency landings at several European airports  CBC",
-      "query": "drone airport disruption",
-      "detected_at": "2026-11-06T21:17:17.844527+00:00",
-      "location": "at several European airport",
-      "category": "airport",
-      "id": "0b230bea7901"
-    },
-    {
-      "title": "POK like Gaza, Pak forces like IDF: Kashmiris fume as drone strike kills 7 - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3VFMmw2TnpIVXd0WlhkdkpnSGlHY2NmVFA3ZHVuNmo3OHlFZlhQNmI5d0lkdDRnQnoxcC13d1pCQzRtNXJaV2lSZm1XWTdpTFk4MEtIeGtERm1Vak4tNXYxbXB5SjFUMUxzeUhFNmdBNl9MampNcW5JbEFVaDBDV1o5eHNBLUM5SDZPTFl6VlRHMldhZzU5dmpjMlVEV1dXQVVZYWxiYi1QYWowSE42dFViNENmRHhxLVNVOVlvSFFtZ0lRTmxOSTJmUk9tS09IcDNXQXZMNGpYZ9IB3wFBVV95cUxQVW53cE91V3hQRU5CVDV0cVZaTjdrSnYtQ05NdDRlNEJQM18yWFZWNDF0TmtHemdkanB4NWR4VlJfRXhtR2Q1QXVVM3p0OTdWTXcwaHdMR2dLdnpxaVBVdE9uSXQtNF9FVkcyaGRYaHlsOUUyY1pJNW9nZ1RIX2JEU3NMamZ3X3dTNUhVMGVhLUdtdFFUalBEdjRzRE5fSUpZWDdOakpqeHZQaF9kQV8waWhkVG5KUzBXczFCWUx1MmNWOVhEcHBVWEpWTy03Ym5lLUNoS2c3WGZlX0xmcEJN?oc=5",
-      "source": "India Today",
-      "date": "2026-11-06T07:03:33+00:00",
-      "description": "POK like Gaza, Pak forces like IDF: Kashmiris fume as drone strike kills 7  India Today",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-06T15:41:31.136296+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "fa30d2b09c81"
-    },
-    {
-      "title": "Ukraine: Russia launched 227 drones overnight - Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR3M5S05ucHlNR3pycHhHLUlSVmpsb1VyN05QUmpiZDNaTklROWUzSmZhRUpuZEM0LVJhWUJHTGhoZ0ZCUzM3RjJ5RXB0WTNPWi1GWlA0WmxXdThYWHh6eS1EVDFUSmQ1X3Z3bkRHa1pmV1dHOG5ONjZkSlRyTXo4SFV1RGJ6LTBmR29GeDJzbDdlUFRN?oc=5",
-      "source": "Breakingthenews.net",
-      "date": "2026-11-06T06:37:00+00:00",
-      "description": "Ukraine: Russia launched 227 drones overnight  Breakingthenews.net",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-06T15:41:31.136296+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "8a0cf25ca606"
     }
   ],
-  "last_updated": "2026-12-16T23:46:52.157557+00:00",
+  "last_updated": "2026-12-17T04:49:17.846530+00:00",
   "total_count": 1000
 }
