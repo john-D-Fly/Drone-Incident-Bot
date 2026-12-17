@@ -1,6 +1,54 @@
 {
   "incidents": [
     {
+      "title": "US probes unauthorized drone near Trump's Doral resort - Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFFKYkZoZ3U0V1NqMlNEYWJXNmtfeFA0UjJldGh1SENDNVQ1UF9CSWVveDVVZllET1BfMk8tQVRIckdIRURqOVdhaVlVSng2ZzhhS0NXajIxZWp5S1dwcWhCUE41Q24zMktmTEo3RFZJeU45LWg3MXJycFJYUjJSYnc3dHJCajFtWndfYmJvZTNLTVpzNFZIQ2FweDgzVm9Q?oc=5",
+      "source": "Breakingthenews.net",
+      "date": "2026-12-16T18:01:00+00:00",
+      "description": "US probes unauthorized drone near Trump's Doral resort  Breakingthenews.net",
+      "query": "unauthorized drone",
+      "detected_at": "2026-12-17T11:27:27.377651+00:00",
+      "location": "near Trump",
+      "category": "security",
+      "id": "98253aef22b9"
+    },
+    {
+      "title": "Russia strikes Ukraine with 152 drones overnight - Air defense's work reported - RBC-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGx2RTJPWDczSEx2Z3FFdnAzZUhPVC1HYTZOSVRDcC1KRnFhWnZIVEttd0l2WXhzSDhZSVQ4LXl5Y29qeFg2bGV4S1dsTFlPUVJqcG5CSkJJUVo3aVN3cnM5alpYYU4yMzdUNmMzZlR3SW9mRF9jckJTVDhpTkFnSHpDd2FjUV9VTzZoTi1KY2ExOTdDNkxqNzE4b0I?oc=5",
+      "source": "RBC-Ukraine",
+      "date": "2026-12-17T07:30:53+00:00",
+      "description": "Russia strikes Ukraine with 152 drones overnight - Air defense's work reported  RBC-Ukraine",
+      "query": "drone terrorism",
+      "detected_at": "2026-12-17T11:27:26.776298+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "b7cc3be72105"
+    },
+    {
+      "title": "Delhi HC allows drones to detect illegal marriage venues - Awaz The Voice",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPal9mR1p3ZlhBTWE2MTRyWnlCcVkxd1dQbEJVUF9XaldodmdKN042ejM4QW1ZYi15aERqR2tBbXN3aW14SnBhcmZ0djVrdVRCZXZFSUR3T21lTlUzNE52Q2ZQRkxvbmY0dHBtWmtQNlNicDY5blFGdHozN0MzdVktbTViSWc4MmhnTVgwVFpFcFhmYmR4Wmt2Wkh1bFBLbXhrZ2tJOTUzUnRCUQ?oc=5",
+      "source": "Awaz The Voice",
+      "date": "2026-12-17T07:35:24+00:00",
+      "description": "Delhi HC allows drones to detect illegal marriage venues  Awaz The Voice",
+      "query": "drone illegal",
+      "detected_at": "2026-12-17T11:27:25.800753+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "802b47e2ad79"
+    },
+    {
+      "title": "Delhi High Court allows drone surveillance to crack down on illegal marriage venues - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHFfcGpRMTh1VlVEQlRkeXdFOGx2cDhxRWVSU21PQ0EtVlRVZVgzZFk4SnhYb3NMQVF2WFVmNXl3ZVdBbkR6dHA1YWFPZ3BCZVE4a0lucUZXWHlZYkdFTFNNTC11cGhCYUlhQTRfN1hwNXZiWEd0S21QYi1DUlJ5RHZDZnFMWnhEN2dDR09uUDRkNGZ6UEl5RE1fVVlTQUZiUFNhNUpGaXpDaTVwb0RSWHNVei1NNnhJZldJaWFTdlFxd9IBxgFBVV95cUxOc2d5S0Nyak5aMXdNVUNsdW9mMVVTeGFYaHlpX2VfVG9fanNsTm5qWUFHcHhOVnp5UDhJSklSWWFtNnRIeFdOUHQwWmIxN2NqRG5tSlRnMkNVM0ZaaUs1MGFmMjA2LS1NQzlKdjNIQUcxSzNSUjVWYlJmM3Y1ejRvc3VGQzN2NXZSa3BSWE5RbGxFZG1hX2U3eXhuNWdoUmhlUFZKV0tWRldQbHVBS0NBTmhBYWt4b1BPcng5azFyMW9Mb3JsYVE?oc=5",
+      "source": "The Tribune",
+      "date": "2026-12-17T08:02:27+00:00",
+      "description": "Delhi High Court allows drone surveillance to crack down on illegal marriage venues  The Tribune",
+      "query": "drone illegal",
+      "detected_at": "2026-12-17T11:27:25.800753+00:00",
+      "location": "Unknown",
+      "category": "surveillance",
+      "id": "15db73d95c33"
+    },
+    {
       "title": "NYT and Reuters File Lawsuit Against FAA Challenging Drone Restrictions on US-Mexico Border - PetaPixel",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUFsbmZ4a0FuNE5DbWRBQUdVRWZsaWpKb1VjY0xnSTQ5blU2dEhGb0RSTEdRYUZZRFkzTURxTEpqYVFadC0wYmJ1NUt0NEFNa1Z5NXF1MHRGcHRsRGZaS2NmWVZuSUpnTlJjT0pyNFhwelBxVHpSWEpVQW1TX0lJclc4bnAzZzZUek5NdE5LYTl0ZV9BbTd3UWlYZTlVR3Q5X2M4YnAxYXNCbTBBQVRhS2FPcDI4Qi02R05sOTdXUUpJcDQ?oc=5",
       "source": "PetaPixel",
@@ -11951,56 +11999,8 @@
       "location": "Unknown",
       "category": "other",
       "id": "129f8d582fa3"
-    },
-    {
-      "title": "Violence Erupts in POK as Drone Strikes Result in Seven Deaths - The CSR Journal",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlItZ0xDaXUzR0hqZFphT3NEOXQ2TXZzYXpOYmNPWWtsckt4NEt4LWZmS2FpWFNzMHIwUTM4TzVkcTlKM2x5a0ZqaWF5QmJ5Z2NpSVFyV1E0WkhEWXlxNm9qTjMxYzQ5WUNrZHlxb2dRMHdaaE9LVDFGTjhfNWRxNENoQ2FsOVl1UHpBRnpCRkg?oc=5",
-      "source": "The CSR Journal",
-      "date": "2026-11-06T12:27:24+00:00",
-      "description": "Violence Erupts in POK as Drone Strikes Result in Seven Deaths  The CSR Journal",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-07T01:38:30.661859+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "7edb06332d5a"
-    },
-    {
-      "title": "Dad of 20-year-old co-pilot in Florida Learjet crash says her final radio calls showed ‘she’s tough’ - InformNNY.com",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV0NkNXZ0OFcwcFNmZGxHZmVHNmpTbTZJMzVkamhvWHNoZDZRQk5GTlU2dVZjQ0xIdFBzNEdZNUFMWUtCbjJyczJyVzJaWmptZy1KRE9Hdmp6MURyakI5VU9ma1NsVk1nZEsxVEVHMDZtOWpNakJoSm1Gdjdtd1lNVk41aE5GcDBMampSMDlOejVhTHJtcDFyNkQ0cmh0aEMxNFF1VE9FMlZfSWZRM3I3WnpObnRmZVk0bTVYblBCSGtaNWJvc3NmMU1qNnZ3RmNUWHFDaS13eG44VmZMb1FJ0gHkAUFVX3lxTFBCNWR6cGJwQzlyQUg5Sko1UExhWURVMThjRGxhdWpBOUFsQ3ZRVEd2eUgwY18xNWZickY2RjlIblZ4ZlBNeW5ETlhaaktETURxc3E4YTNZM0hTUG1uNXlYTjNZTkpxeDdQRFJuYkdDTm41YjdWYW94QWJXaDRRZXVIWEJaSnVLdHVFdC13dV9kMmdiZW9VZjMwM1cyMWdzN3VhU2VVSkdYMlpyOWdyeVMxVzNvNEhzQV9ya09Tci1mMVBibmtvNkhQbDAyRmVnX2hDellqNHJOeC02cEpNSGxxUmRocA?oc=5",
-      "source": "InformNNY.com",
-      "date": "2026-11-06T22:27:56+00:00",
-      "description": "Dad of 20-year-old co-pilot in Florida Learjet crash says her final radio calls showed ‘she’s tough’  InformNNY.com",
-      "query": "drone crash",
-      "detected_at": "2026-11-07T01:38:29.045144+00:00",
-      "location": "Unknown",
-      "category": "crash",
-      "id": "978d62556de3"
-    },
-    {
-      "title": "Dad of 20-year-old co-pilot in Florida Learjet crash says her final radio calls showed ‘she’s tough’ - FOX21 News Colorado",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMldsQlRGejN5MzNQT2h2c3V0UHkxeG9NWWo0U21hTVlWdVdSTmVkaVZ0aTM5YlNwckVlLWFhbHZuRXhJamJrZ0ZqX2lBZTloUXowZS1MR0NGOVBzdjViLW5tQ3hXNDZKcERRdkRhNzVMVHlCbUhOU1MzVkFaWlJDdVJPWDdCSVp2NGNsTGlyclNFTDRvR2JJdkdqUENuMU1xZWpJWjdHMDIwX3YyZ0ltOXAtVmFnTjRHOGtSSVVWUExEck1YZkxpclBjMFpDUURoeGxfbV9hbjc?oc=5",
-      "source": "FOX21 News Colorado",
-      "date": "2026-11-06T19:29:53+00:00",
-      "description": "Dad of 20-year-old co-pilot in Florida Learjet crash says her final radio calls showed ‘she’s tough’  FOX21 News Colorado",
-      "query": "drone crash",
-      "detected_at": "2026-11-07T01:38:29.045144+00:00",
-      "location": "Unknown",
-      "category": "crash",
-      "id": "300db02660ca"
-    },
-    {
-      "title": "Reports of unauthorized drone briefly pause flights operations at DC airport in highly restricted airspace - ABC11 News",
-      "url": "https://news.google.com/rss/articles/CBMiuwtBVV95cUxPVmRSV1dhbmRndFk4ckxNNXBmNnVXQ3lKb3VVZ2YyOHMxQS1adkpBNVp3eDhETkFPOGdwdXpXNW50X0JJT1RoQUZCUXFzdXpiWHFrRFBtTFpBTTdURVFxZEEwcVNCV0FrcC02bmRxZ01iR3ZIcWgydXNZcUU3c1hJVnhhTFlyc2N4Y1hhV25jTjZkM3R4a056X0pDWTRVc2x2Z09LQnZrRWlMbVZ6S2Vodk5xNzdEcGVKSnhCellzaW9Qc0RwSU1feVNoalRhQnoza2g2SndVUTdQVklXWGJpRUV0Y3hMZHlkUVhGcGh2d1NWdmZUSVVKaEt2SjdPUjJGbWV2QWRYbjRxMV9ZUTdCN2U2NV9FUzQtZmpva2g4Mk5sSnZXYU9XcWJCbEFic05wbXhlV2d2OHk4aFdHdUxTdlhNUE9RSzFwVXhFQy0zOU5PcjJNaFRnU0g5NDRMUzlFS21mOF8zd3VsMkQyTFllSWVlcHFSZHM4UXVnXzRnejhwZjBjRmlQU1ByOFRsYVd4clVfMHd3MHdwdmlDZEs0TllaekhCNmY5Yk1NQ2o0WV8zZmpLQ0JubzVtb0ZOb3R5QTVrM3Bud0I0ZnRpalYtNXdhYi0wS0xkTnlieEpWWHNpbTNJNlBGM255Q1BobkgwbXZ6dUhnajlJTlZMMnFOSUFiRFg0YkNrdnRBcHFNdktqcUU2Ri1SUkVRZFAwMnJqbEwzNDkybXFkMUpNV29ZdF9XbzJ6R0FIQ1dpRmRHcVFQTUVZaWNCUERwbjlQaHo0eXRXdWRKamx6LVVPWWFER0dpYmVXVW5vbUFSM2IyRjk4empWdHhUeGlmZXV0bzB2Q1RuazdNNDVDUnNhN05qWk1rQ1I4Z25OTXpYTEZDTFA0V2UzbnFJTUtkRjRmN25OTV8yY2VKYVgxRDZZU1VhRW5IR3ZzWHRhV0lUZGluRlRCbjc2bktNWUFXenR5a1lWamFmRWthaVdGYy1DdFNxMXMyWGs5TF9RX1o4bkNNWk1rb3dNOGVucFRNLUFxNEtJc0MtSmduZm0tZVo2UzIxNkJKemR6bzVOTGVEMVUtLXc3UnRpWmloa0xFMTRSQXNQZUhBSnZ2c0Mwc003dE1VZnIzcjRQMXEtNHp3ODlPZEN2eVUtbkZxS2FMU1N0NGpaNjhhU1lHd0R4SDhkWHFqTXI3OFhMQXhQSHp2NHlFQkREWUN4RTYtZFdLUUEyMlFIb2xOOUZBN0lWQmdxR2RHS0N5aVcyN3VQRlRfbFhnNjUweDZYZ1BuTGJzbHE5c3l6OEt1bGJZLWtJNWVqbXdEdmcyclFEOVo4bHJXc3o0ZlYwS0M3NVlrbzk1X2FlRDljMHJyZ0dTOFNLdTN4QnIxRGxMSnZUYkdQNFdRRnlRd2JMOHBJRW1MZi0tb1lnS3ZmczNQbF82dnp1YjAzblRhUnp5TWJQNngwU19ieFVpNXBvd1pYTE16N0l4ejRCdUtIQ2taVk9LX3lZa09VR0lrWVhuY3VYZjhYZkhkejJIam1SaXQ5NXZBbUtOc3BpQzNZZTlqbzZyOHpVbUN0YjNLM1JoZkdkaVNETzBzLWtmZ1RhX1dNaGJYaVlwVzN0WTlHT0NpbnZRTmZRSFJ5TmJPZkRmbnFYTnNuM0hmak1RdXBTVVNHQlYtQTRaVm1zTWpjRGJOSzVsN3BYMktyeTlGa2trRDkweTRKTHVCWGQ3U3htZEFkck9DRlVQQWNpczBRd0x3c1dyY0MwT2VPYk1LWUVxWWxwYWFrMmszOGJYeXNTMWY1eFhZZUJ5MzMxSFc3dEc0U2tpdEtEQXA0RmJmOVlab0FfT1VQbzBVRDY0NTVDS01EWnBiZlBUMUtlQ252VzNCdVlsMEZiNWowejI0MWtXbk9kRlpLekoxVURkSWZMXzhzcGtvQmQxUGRhTzZDWG5wY3NscWhncm8?oc=5",
-      "source": "ABC11 News",
-      "date": "2026-11-06T15:34:10+00:00",
-      "description": "Reports of unauthorized drone briefly pause flights operations at DC airport in highly restricted airspace  ABC11 News",
-      "query": "unauthorized drone",
-      "detected_at": "2026-11-06T21:17:20.257738+00:00",
-      "location": "at DC airport",
-      "category": "airport",
-      "id": "5ba0133c328c"
     }
   ],
-  "last_updated": "2026-12-17T04:49:17.846530+00:00",
+  "last_updated": "2026-12-17T11:27:27.962172+00:00",
   "total_count": 1000
 }
