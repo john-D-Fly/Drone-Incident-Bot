@@ -1,6 +1,90 @@
 {
   "incidents": [
     {
+      "title": "Secret Service probes reported unauthorized drone near Trump National Doral after G20 - WRGB",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOeG43VDZudlcwY3pTaE40RGgxbHZtNE5BZGpscmwwVGo3bE5JRGk3N0Y2ckMxUE1CQ1FRN2FYZ0c5aC1zZjlqcHZTSjJ5ckhrQVlVamFKY2JMZ3FUY2tPcXNYcldrWDNCVllIT1ZSbVJqTlhyd0ZBV0dmaUFkRlJJMW0zMmoyaDlXRm9jQzdneTM4eWtFLXNHdGJtNWxObHV3RFFVZG5HZ0JEYW90UGZ3aENDelZfYW1tNjZJX3dTOVhVdHg5RjBvNUQ1MzZVV1Z2N1VaVE1KNWRzbWN1YjlxRmNDdFdpX1ZXS2h6elppQVZhWVo4WmM0SmZoQkNNNWRlWEttWENHMFdWZktEdHlzNjdmamNOTjdiVlhEQ0p4bzR3cVdXai1V?oc=5",
+      "source": "WRGB",
+      "date": "2026-12-18T00:45:00+00:00",
+      "description": "Secret Service probes reported unauthorized drone near Trump National Doral after G20  WRGB",
+      "query": "unauthorized drone",
+      "detected_at": "2026-12-18T01:14:16.088785+00:00",
+      "location": "near Trump National Doral after G20",
+      "category": "security",
+      "id": "799b7c950ab1"
+    },
+    {
+      "title": "Iraq's Counter-Terrorism Service seizes 181 drones from Baghdad warehouses - The National",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLVFSeDg2bEozOFhwZEtyQ0RwRnVNVmlIeEo1TWV2cWp3Q3NhVTdlTGdmRFQycFVyMEE4WDNhZXMxeThvWG9xOHZOazlKMmcxc0RPRTF0SmFmUVZJTzNqN0dkSnUzTFJGUlBjZTZ0NWZxVElSWWp3QU1BbU9vUzhmYzRIaEpDYkNqYUVDR3QyYmJ4cExNWVJNUnY3eEsxTVBocXBFQ3EyZmFMNEE4SGlrYmt3akJONTV6YWRKY0l5Ukl4Ung2bWc?oc=5",
+      "source": "The National",
+      "date": "2026-12-17T16:32:32+00:00",
+      "description": "Iraq's Counter-Terrorism Service seizes 181 drones from Baghdad warehouses  The National",
+      "query": "drone terrorism",
+      "detected_at": "2026-12-18T01:14:15.385837+00:00",
+      "location": "Unknown",
+      "category": "terrorism",
+      "id": "11a6e989c58f"
+    },
+    {
+      "title": "Two sentenced in plot to use drug-delivery drone at federal prison in Pa. - PennLive.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWZwdS1WTkg0bEJNeDNOY0UtWEhlZkFZc1RfdVExeXVrV2NnbHU5NDQtRTZfWFAzOE5HNnB0LVU5VjVTVUdUR2Rudk52d1E1WW5iMGtqQWttQ2hmZ0xLWi12WVhfVkJndEIxbWFGZGJ3b2JjYmFLZnJnRktwLVowY2o4el9XajA2VXlxR0dGcGVDbnQ4Y1ZPWWp1c3VHZTJRLXEtZng5eW5SSFJ1NWVzOFZOYktId9IBygFBVV95cUxPYllwdWhxMjhYZXk1MEczYTFtSFEzcmJWSDJtMHh1NXJTaTIyZXpRTE94TVEwZC1oVG1qSXhoenZuSmVlWmczTDlxZXF6bk8xY05XTTFJZEZEX3hpeHhFc3duZWhBNXRibTRwdnZJTzd5Rm56TG1fZ2h2U3h3Z3N1M0lOX21WQ2tjakdMZHdxdC1mMUc0a08xQTNQRWZzb3c3ZTNCa1Z3aUdEbEZsMTZNcUlhM3JGSTF5OWVuNjVNbi1LRW9zQ0U1X0NB?oc=5",
+      "source": "PennLive.com",
+      "date": "2026-12-17T22:03:00+00:00",
+      "description": "Two sentenced in plot to use drug-delivery drone at federal prison in Pa.  PennLive.com",
+      "query": "drone prison",
+      "detected_at": "2026-12-18T01:14:12.713157+00:00",
+      "location": "at federal prison",
+      "category": "smuggling",
+      "id": "e570c6547f98"
+    },
+    {
+      "title": "Pathankot cops bust drone-based arms smuggling network, 4 held - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQXRiVHBrcmpTaUpsZVVwZ0VONXA3VjNHLWJEZHYzLWJIWXpZUElFeU5RbC1vU1FGeGJKMzlxaHNUd3poU1RKWXNRMG9jMW96QWo5cVRZY2tVcVc1WUh3alZSUUs3N1JPb3pjWUdUQlZEOXBneU9Wci1BUkRXSC1pVVZITTVMVllkUjZnZTdzR1FwOURtWERHS1VYWnRvZ0dENG82bEFCOVF3YmpUSDAxcWpfY1RDcWpWN0VVV3ZvTkxrSFZoMERsdmZHUEdRVzdRUWNDT1NR0gHbAUFVX3lxTE5BQThSWFdLQk5wTG5aek1lYmZQeWt5MDBtc1lUS1JMWFY1X0xOaWMzT3RybHNiLXg5TFVrX1dHQmNZUGkya1BUSC1SMmxpQ0J3VVEwNXROS0JLcmlEZml4UFowZlNOVlJpMUx1VFVucktoNTg3UW1xRjRvVHRYQlBhRnI1ellsLUthejIzaUZLLUQybmlFT0RYVTJYa0VSNHFidTBDU0I3ZzE0WE1ONW42MFZrSklmRVUydkE3R0d2aXRMOGNFLUxVem4ybEp3T0t5akctdS1iZC03WQ?oc=5",
+      "source": "The Times of India",
+      "date": "2026-12-18T00:27:00+00:00",
+      "description": "Pathankot cops bust drone-based arms smuggling network, 4 held  The Times of India",
+      "query": "drone smuggling",
+      "detected_at": "2026-12-18T01:14:12.257065+00:00",
+      "location": "Unknown",
+      "category": "smuggling",
+      "id": "7dd6c0669f90"
+    },
+    {
+      "title": "Channel 2 Action News obtained aerial video of the traffic stop that led to the arrests, along with an animation showing how investigators used drone detection technology during the incident - The Fulton County Sheriff's Office is taking its fight against contraba - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11cE55Q2xJVVNxNFkyUGF3NnhaX1lHVkswdzFDRGtmUTZacWVlR2tUNkNHNGppZnNsN1lEZnpSR3g3V0RnUjV0bFA2TG5ncGxFWXc?oc=5",
+      "source": "Instagram",
+      "date": "2026-12-18T00:42:02+00:00",
+      "description": "Channel 2 Action News obtained aerial video of the traffic stop that led to the arrests, along with an animation showing how investigators used drone detection technology during the incident - The Fulton County Sheriff's Office is taking its fight against contraba  Instagram",
+      "query": "drone arrest",
+      "detected_at": "2026-12-18T01:14:11.725521+00:00",
+      "location": "Unknown",
+      "category": "arrest",
+      "id": "c55117df8c76"
+    },
+    {
+      "title": "Drones track down suspects trying to drop drugs off at metro Atlanta jail - WSB-TV",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeG1nRnJTS2prTkg5aWdvSWZDazJPWTZpNEhzeG9oSXVod2prWk9HV2g3UWY5VWsxWV9KaEl5dkE1SzlBbzZuZ1dNNE85cHp4X3Ria3F3TXZVVTdWX3pFdDFuLW1ZNFRkTE10WFVVQWRYc3JmcnZ0NXVGeDNwMXkxWTZJRTRfclF5SnBERDhyNE1yQVZpNEZBSWoxSE01N19qVDFMakwyUnQ3VUNKcjVwdmlDVlhMTzdHU0hqajhjdF9pLXczbzBV0gHbAUFVX3lxTFA0ZmhjSDY1U0RqRGpITnIxSG1odHFFSGJZcjUwelNEX3FzQjNWeS1NRmgxeWIyc3VCSG5QcEFNaVA0RDhhbF9qRWtzd0tCTWFoQVdHNHh4UDZMOFZ2VEd2ejVLSzQ2NUtPd2dpamxXWmpUQnlJZkpiLWs5RnRjMU1kRC15RkhlcG14ODQ5TlhONEhmZ2lYN0tGb3NaTXhFU2w4M3F0NWpYVm9rWndvRUdlT0FxSUUxRktxalBEMGxkc1kxS2JLRWxkaWZObWxUZlRQcEowdENjLVVRMA?oc=5",
+      "source": "WSB-TV",
+      "date": "2026-12-18T00:03:00+00:00",
+      "description": "Drones track down suspects trying to drop drugs off at metro Atlanta jail  WSB-TV",
+      "query": "drone arrest",
+      "detected_at": "2026-12-18T01:14:11.725521+00:00",
+      "location": "at metro Atlanta jail",
+      "category": "smuggling",
+      "id": "8eeaf6b8dcf0"
+    },
+    {
+      "title": "Drone helps police arrest suspect seen firing gun in Cincinnati neighborhood - WKEF",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPMmEwOWlpUHhQM2RfblpqSHk2X2FIN0syUUJKa3VIWjBGSnp4REFxNURMbXV5dFhjcHpRSnBQMm8xNTUtRjhfZzM2WmFtSmpoY1ZuNVJaS2EyaWRua2NpWDNlcy1FS21jYnF4TjBJdG84Q0JLb1E1UWl6NjZFbUVyTnVkVWUxWUh6ZF9HaS12eW16aXBTZjhRVUlmNjNNZFNsMEFlQXgzU2ZNb0ZMLW91S29xbDZDZ19FTUtFR0lpNmNMWjhaWnpKZFN6b0JGODZ6QnBaZXdZbm5zUVFJS2hWM3BaeGNoNzlYbWpKOTVqRTJuZWkxdXNJSEFJOWxoZXFBNU9RaXRQcXRJeE9ueDBTemdzRDg3UUVBZDYzLQ?oc=5",
+      "source": "WKEF",
+      "date": "2026-12-17T20:09:25+00:00",
+      "description": "Drone helps police arrest suspect seen firing gun in Cincinnati neighborhood  WKEF",
+      "query": "drone arrest",
+      "detected_at": "2026-12-18T01:14:11.725521+00:00",
+      "location": "Unknown",
+      "category": "arrest",
+      "id": "fd7683e2e4e6"
+    },
+    {
       "title": "Secret Service probes reported unauthorized drone near Trump National Doral after G20 - KMTR",
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxORTZwcUZvUDBIaldOV2VQTmxDWGZMM1ZLWHlsQlk3VzJjS3M4UmhRbE1vX2JfZVFscGJ1U3lWVXJkZHNHcF9JY0xBVTBoVFpaZkNGbnZNUURDU3pYVUxzUDc3OFRhd01vRVN2ekY2MXVrTDBVd2syamJVVzYtWDY2R2xNQjVyanBueWJPaHNNcUs3UG5lX1FrU01HYUQtY2poSkpaVkFkY3o1QklnOEtndGt1T1d2bHVxZndlc3M0eHV2Mzd1Rk95VDV6TjlNWTE2U202eXVndXRnekNNSWlXVkZmODV4YXZ2TW94ZG1scnFLVlVMR29rMm90SENpWkNidHNydHZ5VHBLdzVMR3M3ZjFGbHhxbXkyRVNfdGZFWjJad3JYckJKclpoWVNRb2RBSEdVdTZB?oc=5",
       "source": "KMTR",
@@ -11915,92 +11999,8 @@
       "location": "in Sumy, in",
       "category": "other",
       "id": "944df8c372f7"
-    },
-    {
-      "title": "Czech critical infrastructure operators could get new powers to counter drone breaches - Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS1FYUGo4cXN5b2R5dGdHNFRQNTZ0cU9pdm5OdmVFRG1pU251U1BhZjlDMHd5RWU5eE52UGI0RGNTUXNIc20xdDNYTjVEM0VsUDFqSVFTMk8zY1ZTbDd5VjNNZjExTFduOFNObHZnMVRUdmU5TkM4dUptbEtzbVNhN0VIWEZvajI4U2hCVzZ5SmpCN0NUOUNadUtZQQ?oc=5",
-      "source": "Global Banking & Finance Review",
-      "date": "2026-11-09T15:09:13+00:00",
-      "description": "Czech critical infrastructure operators could get new powers to counter drone breaches  Global Banking & Finance Review",
-      "query": "drone security breach",
-      "detected_at": "2026-11-09T20:26:42.682018+00:00",
-      "location": "Unknown",
-      "category": "security",
-      "id": "b0ac8dc77a33"
-    },
-    {
-      "title": "VIDEO: A drone, a rooftop and pepper balls: Inside Florida burglary suspect's arrest - WPEC",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ01kbGtNN0dzdzlEUUFOSWVEUURqcC1ZWDlJTGVzUnRoTzQ0blhXSTZ1blB5QWhqR3F6Z0VocDdHcHNsYXFnRUFnbEgyUkpSenJkckEyTldWU3hPZGwxWEFiMEhoTTlrZ0R4NGRaWEtZa3ZWVzAybEptWm8xR2hDZi1DSk13VDNQa0paSjN6NWpXYXc0UmZOZkc1blZHdHEwcEpDN2hNR0hXWDFaTGlBYjM2V2x1UG8xclVfLWpGbS1ONGlYOXV4RXBhS2I1d2xTcmdUNHhjc2E3SjlrLV95YWlpOW1OVlo0Q2lMRmRzZnFMTWNmY2YyMU9pbUJVM3N2dVFReDVuanNoWnJLa1c1M3RzQjJrUEVodjRpNGI4RnRHeUExOVE?oc=5",
-      "source": "WPEC",
-      "date": "2026-11-09T17:18:26+00:00",
-      "description": "VIDEO: A drone, a rooftop and pepper balls: Inside Florida burglary suspect's arrest  WPEC",
-      "query": "drone arrest",
-      "detected_at": "2026-11-09T20:26:39.881342+00:00",
-      "location": "Unknown",
-      "category": "arrest",
-      "id": "52c516f7bb65"
-    },
-    {
-      "title": "Parade Pauses Cross-State Chase Before Mich. Deputies Use K-9, Drone to Nab Pair - Officer",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUndaRE92WUlkYkNBRDJERnA5d3VrX2xWbWRVUC15a29POVhfUEY3RjRLdXZOTEV5c2o3TC1SenRiOHFtQnNOdUFPd0M5V1ROZVBsWXhQMldLX1MxaTZLcXluaGNJVDdqWEJIVEZlVjNaeTlsemhvMS11R2FzZTN0ZXNNR0ZXVmtQVVdMWGgzdGdWbHowdkpaeEhOa0Y0X0xwbU1XMkRHalpCd2E4U2JXbEx2OWlhMk9zT3JyMjQ4S1M1eHhnVXdwbENseUV4WWtud0pvZmxQWmM5bThhdWV1Uw?oc=5",
-      "source": "Officer",
-      "date": "2026-11-09T17:14:19+00:00",
-      "description": "Parade Pauses Cross-State Chase Before Mich. Deputies Use K-9, Drone to Nab Pair  Officer",
-      "query": "drone arrest",
-      "detected_at": "2026-11-09T20:26:39.881342+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "8aa42fda840f"
-    },
-    {
-      "title": "VIDEO: A drone, a rooftop and pepper balls: Inside Florida burglary suspect's arrest - WPEC",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVnVUcnlndHVBcGZvc0d1eFdSelJlU1VhZGI5YXh1T2tFRnBKSzdQVnk4VG56T08yMmNzZlNFZVA3aHFheUlwRVF3dTRhYUFkeVZCWExjZE85QWdoXzA3NkM0WDRwS0hPT1UtZ2tjbFJGcWk5MThMV09sUl9LalRPMnlPNVBhWHhPU2FodFY2UFhHM2hUbUtEeEJ5bWNSM0tPUDhNVjhXYUVsVjVQWlNNOWhFTlRQRGZLRDFmRGVEQS1hb25Ud1JZWGNMV1RkSzVpbVo5RWh1eV9yaUE0X05HWjBHQko4WklPNGl1RGgzRC1ZaFVfcjNybWloTHE4QV9yTkxnN0c0Uzh4VDVBOU9jelpGc0lsYmlGOWZF?oc=5",
-      "source": "WPEC",
-      "date": "2026-11-09T17:17:54+00:00",
-      "description": "VIDEO: A drone, a rooftop and pepper balls: Inside Florida burglary suspect's arrest  WPEC",
-      "query": "drone arrest",
-      "detected_at": "2026-11-09T20:26:39.881342+00:00",
-      "location": "Unknown",
-      "category": "arrest",
-      "id": "7359f860d5aa"
-    },
-    {
-      "title": "Russia strikes Ukraine's Khmelnytskyi, setting residential buildings ablaze - RBC-Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYXRzNWdhNG1GS3J3MzRTWXZxNl9WMVRfeThTZ19YZXFpUmZUOFJvNWtkb1g1eGxrdlpwNlhJWEJ3MDh4XzJlcTd3ZFpZanpaQlRWZGxUbzBjSno3elZFN013S0dtRXNXNnJOdkFBVmtCRFBFbXNwa1MzdWotWEZaMzZrNFk0NW5tbmp6a0c5X0c1MmVRN0I1Yw?oc=5",
-      "source": "RBC-Ukraine",
-      "date": "2026-11-09T07:29:13+00:00",
-      "description": "Russia strikes Ukraine's Khmelnytskyi, setting residential buildings ablaze  RBC-Ukraine",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-09T09:12:26.650615+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "69155bf482ac"
-    },
-    {
-      "title": "Basic facts so far about latest drone incidents in Latvia / Article - LSM",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnRvaUd6ZkMzaG5CUW80YllJaU51aXFCaUIxS0FyVjBoUWFHTElkMjBKblNDdDd2eFZzN1U1VXp6ZGFZbFRTZjcweHIxRXJoM0RSejZ2VGlpWnVDODBiVEIwZmgxVVhqTVJZbzd6UEJPLWZaWDFXU1BCalYwSjZ0Q0JMT0lWTm82TGstUGRGanF6N1VJTjZFODRLbjBOTENyUG1BUVVDMHVEakhvUTFCVFhSSlVZRUFCY2poYQ?oc=5",
-      "source": "LSM",
-      "date": "2026-11-07T12:11:03+00:00",
-      "description": "Basic facts so far about latest drone incidents in Latvia / Article  LSM",
-      "query": "drone incident",
-      "detected_at": "2026-11-08T17:39:46.574560+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "0f98e27e776a"
-    },
-    {
-      "title": "We're live now from the drone: 🔴 Live Broadcast - Crash peckfields, Garforth. Live broadcasts are for Yapp subscribers. Start a free 7 days on Yapp, cancel any time. - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMnBEWkZEMG85a3ZMWFFSSHdldHVsYm41ZFBmb2ZLcG5YbXZBVi1BNnZiZ0xrcF9fd3VOdHJBcUhobjZhcHI1RmcwX2lGN2hYVFFlbjNGd2RzREpicGhNX0pxTlhRRTFKRmdYNDZ2cDhnbkxUNTh4YWZRNHMySk1sZm5HWnExR0dOVlo5MWI5VnA0U3hpZHZOaDdDcnRVNlZLaUs1ZktQWWZ2aXlHZWtfeUNzcWxrNTJBYl9IaTRkM184R0ppNnF3NWNOOHlXNXVzMWVtd0xhMXVHZw?oc=5",
-      "source": "Facebook",
-      "date": "2026-11-08T11:31:13+00:00",
-      "description": "We're live now from the drone: 🔴 Live Broadcast - Crash peckfields, Garforth. Live broadcasts are for Yapp subscribers. Start a free 7 days on Yapp, cancel any time.  Facebook",
-      "query": "drone crash",
-      "detected_at": "2026-11-08T11:43:18.616114+00:00",
-      "location": "Unknown",
-      "category": "crash",
-      "id": "156f0a51033f"
     }
   ],
-  "last_updated": "2026-12-17T21:49:28.212199+00:00",
+  "last_updated": "2026-12-18T01:14:16.651951+00:00",
   "total_count": 1000
 }
