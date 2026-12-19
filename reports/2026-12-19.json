@@ -1,0 +1,137 @@
+{
+  "narrative_summary": "Over the past 48 hours, there has been a notable increase in drone-related incidents concerning both security and smuggling activities, predominantly in Romania and Iraq. Incidents include drone strikes reportedly attributed to Russia in the Black Sea, with arrests tied to arson at a drone warehouse in the Czech Republic. In the U.S., multiple cases emerged involving attempts to smuggle contraband into prisons using drones, leading to several arrests and sentencing for offenders. Additionally, Iraqi authorities have made significant seizures of drones and military equipment, indicating a heightened focus on counter-terrorism efforts. This period highlights ongoing national security concerns and the evolving role of drones in criminal and terrorist activities globally.",
+  "totals": {
+    "total_arrest": 13,
+    "total_smuggling": 6,
+    "total_terrorism": 8,
+    "total_other": 12,
+    "total_incidents": 59,
+    "by_category": {
+      "arrest": 10,
+      "crash": 1,
+      "other": 22,
+      "security": 9,
+      "smuggling": 12,
+      "terrorism": 5
+    },
+    "by_query": {
+      "drone airport disruption": 1,
+      "drone arrest": 17,
+      "drone crash": 4,
+      "drone illegal": 1,
+      "drone incident": 2,
+      "drone prison": 5,
+      "drone smuggling": 6,
+      "drone terrorism": 10,
+      "unauthorized drone": 13
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Drone Security Incidents",
+      "rationale": "Growing concerns over unauthorized drone activities and criminal use.",
+      "incident_ids": [
+        "b934a184eedd",
+        "c0f316acc2ad",
+        "33888d7845a9",
+        "6cee7a32301a",
+        "fd7683e2e4e6",
+        "fd7ca72e04e3"
+      ]
+    },
+    {
+      "topic": "Drone Smuggling Operations",
+      "rationale": "Increasing incidents of drones being used for contraband delivery into prisons.",
+      "incident_ids": [
+        "6a3393b5fe7b",
+        "fd7ca72e04e3",
+        "e570c6547f98",
+        "094188bc6301",
+        "ea9c2c085173"
+      ]
+    },
+    {
+      "topic": "Drone-Related Arrests",
+      "rationale": "Multiple arrests have been made related to drone surveillance and criminal activities.",
+      "incident_ids": [
+        "6cee7a32301a",
+        "73e73f599635",
+        "cba3d6599e0c"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "2067c8a00224",
+      "headline": "Romania blames Russia for Black Sea ship strikes",
+      "one_sentence": "Romania attributes recent Black Sea drone strikes to Russian aggression.",
+      "risk_tags": [
+        "terrorism",
+        "international relations"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "6cee7a32301a",
+      "headline": "Czech police arrest 3 over arson at drone warehouse supplying Ukraine",
+      "one_sentence": "The Czech police have arrested three suspects related to an arson attack on a drone supply warehouse.",
+      "risk_tags": [
+        "security",
+        "criminal activity"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "3147f852443d",
+      "headline": "Three ships hit by drones off Romania’s Black Sea coast",
+      "one_sentence": "Drones have reportedly struck three ships in an escalating conflict in the Black Sea.",
+      "risk_tags": [
+        "terrorism",
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.85
+    },
+    {
+      "id": "ef266bdba7c5",
+      "headline": "Iraq Seizes Dozens of Drones, Including Jet-Powered Hadid-110s",
+      "one_sentence": "The Iraqi government has reported the seizure of multiple drones, revealing a significant military capability.",
+      "risk_tags": [
+        "terrorism",
+        "national security"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "6a3393b5fe7b",
+      "headline": "Pair sentenced for attempting to use drone to drop items in federal prison",
+      "one_sentence": "Two individuals have been sentenced for attempting to smuggle items into a federal prison using a drone.",
+      "risk_tags": [
+        "smuggling",
+        "criminal activity"
+      ],
+      "countries": [],
+      "priority_score": 0.75
+    },
+    {
+      "id": "07a50cdc1dc7",
+      "headline": "Pathankot cops bust drone-based arms smuggling network, 4 held",
+      "one_sentence": "Indian authorities have dismantled an arms smuggling network using drones to transport weapons.",
+      "risk_tags": [
+        "smuggling",
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    }
+  ],
+  "draft_social": {
+    "tweet": "Increased drone incidents reported over the past 48 hours, with significant security concerns and smuggling activities surfacing.",
+    "linkedin": "Overview of the latest drone incidents reveals escalating security risks and ongoing smuggling operations throughout various regions."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-19"
+}
