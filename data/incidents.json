@@ -1,6 +1,30 @@
 {
   "incidents": [
     {
+      "title": "Colombia turns to Ukraine for help as rebel drone attacks intensify – Le Monde - RBC-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFFIS2wtcHhxWjBQZ1ZzNlBpMHhZbEZHVVViamg1em1nbUxFcG5lTUtkVzlQLXhUc1NITk4xYVlCc3JRcmpuWVoxSVBQOUtTdGZlZWsxWGpmSFpWU2pwWi1jLTZHMk5kV1h3ejR5QVBQQVg3VE1VWGxLOGtoUmhaNU4tbUFQMmMyc1Fvei10Y1JRdFRYblE?oc=5",
+      "source": "RBC-Ukraine",
+      "date": "2026-12-19T21:22:00+00:00",
+      "description": "Colombia turns to Ukraine for help as rebel drone attacks intensify – Le Monde  RBC-Ukraine",
+      "query": "drone illegal",
+      "detected_at": "2026-12-19T22:47:42.817841+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "3906ef81b89f"
+    },
+    {
+      "title": "Rain cancels new Hillsboro holiday drone show, sparking questions on event change - KATU",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0xMVUduZ0k5TTU5blJUOC1mS3RZWUdkR2dRM1RYNXRKVFlVVG5hMll3RGpVeEo1WE5tUGQ3ZkZwZWcwSUR1UTFXM2VScHNnV2JNdHMyZjRXWjZPb2E5bldsUXc1eGhyMHhZcFFzN25hcVhyZmt5S2NzNEluWW1KZGo3QXdhbDFqeDJPS25abGFIOF9YbUs4a3pWOXNkYVE2cEZKY3VCR3dHQnd3aUE?oc=5",
+      "source": "KATU",
+      "date": "2026-12-19T01:29:40+00:00",
+      "description": "Rain cancels new Hillsboro holiday drone show, sparking questions on event change  KATU",
+      "query": "drone incident",
+      "detected_at": "2026-12-19T22:47:39.644947+00:00",
+      "location": "in cancels new Hillsboro holiday drone show, sp",
+      "category": "other",
+      "id": "240d27e28225"
+    },
+    {
       "title": "Macron slams drone strikes near Romanian coast - Breakingthenews.net",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSEJYdWxTeFFLRHJ0bnBDZ0xIZ1FnSmt5TWNvVHZ1Z0tONXhXeThicnpDRndyNWNIZ3JEWHdhYnZtZUJkRVMzZHNBWGhqSW1CT2F6cm9qOU14U0NVN1ZndHVuNkwtR0JNWnNReVNvMWRXQ2gwdThlTmxoU05uMEdaeF8xWFhOd1FJWXF6X1NUc2xUSzRBS3c?oc=5",
       "source": "Breakingthenews.net",
@@ -11975,32 +11999,8 @@
       "location": "Unknown",
       "category": "airport",
       "id": "e2d9b41a609b"
-    },
-    {
-      "title": "AirSight Provides Software to See, Track, Identify Drones - Dronelife",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOURFZnhGY2xfcmZGM1RxTE5ZcUpSNE90bU5SOE1FbDVYVUF1aEpMNTEyaVlIT25mQnJPTk16M3c1QXUzRzloLUFmN28tRkUtaVpDdXl0WXVhZmI3Wms0T2hLQTJRd2hVWWt2bmZ4RHljV21XcVJzNS0td1Qwa1NjZUc0WGRzZ2pYMGF5bEpuRTV0ekU?oc=5",
-      "source": "Dronelife",
-      "date": "2026-11-10T15:35:06+00:00",
-      "description": "AirSight Provides Software to See, Track, Identify Drones  Dronelife",
-      "query": "drone prison",
-      "detected_at": "2026-11-11T01:01:21.088227+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "495eeb21cb54"
-    },
-    {
-      "title": "Charges laid for the first time in drone-related drug drop at Springhill Institution - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR1YzVGFRRmItYXhRVlFtcW01dUJweGJ1LUVhX2R3TWhIbEdKSUhOTDlUNWVRT3ZIV0VBN3k0Q1dWSTUySkRCczVZSEZxbEl4WUo2YzhSeDVzSzRFSU4wMDZMbXhOMEt2ZmFsWWN3eU4xbVNsR3c3S2gwOFNuTF9NczZVTXBqOE5NLXRLVUQzbHluRllhc01mRm9qUjBCZWxFMWVEQWs4WDh4ME10RGoyR3pGRXhySGR3ZXRlMWo4SGVyamJBelZrbnZucWE0UzRfcjFMM0VoUEpIb3NOMlZUcE53aw?oc=5",
-      "source": "CTV News",
-      "date": "2026-11-10T23:53:01+00:00",
-      "description": "Charges laid for the first time in drone-related drug drop at Springhill Institution  CTV News",
-      "query": "drone smuggling",
-      "detected_at": "2026-11-11T01:01:20.686697+00:00",
-      "location": "Unknown",
-      "category": "smuggling",
-      "id": "9ba4656fdf01"
     }
   ],
-  "last_updated": "2026-12-19T19:31:47.114032+00:00",
+  "last_updated": "2026-12-19T22:47:45.019090+00:00",
   "total_count": 1000
 }
