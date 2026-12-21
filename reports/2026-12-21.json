@@ -1,0 +1,140 @@
+{
+  "narrative_summary": "In the past 48 hours, multiple drone incidents have emerged globally, with a notable focus on unauthorized drone activities. In India, several incidents involved 'The Chainsmokers' frontman, Andrew Taggart, being struck by a drone during a performance, leading to two separate reports and widespread media coverage. Security concerns have also been highlighted with unauthorized drone operations near military installations. In contrast, there are alarming reports of drone strikes resulting in civilian casualties in conflict areas like Gaza and Sudan. Moreover, discussions surrounding drone regulations are gaining traction, especially in the U.S. due to significant policy changes and smuggling concerns. Overall, the intersection of celebration, security threats, and regulatory measures reflects a complex drone landscape.",
+  "totals": {
+    "other": 22,
+    "security": 3,
+    "crash": 7,
+    "smuggling": 5,
+    "interference": 1,
+    "terrorism": 5,
+    "total_incidents": 59,
+    "by_category": {
+      "crash": 9,
+      "interference": 1,
+      "other": 39,
+      "security": 2,
+      "smuggling": 6,
+      "surveillance": 1,
+      "terrorism": 1
+    },
+    "by_query": {
+      "drone airport disruption": 1,
+      "drone arrest": 3,
+      "drone crash": 9,
+      "drone illegal": 5,
+      "drone incident": 15,
+      "drone prison": 3,
+      "drone security breach": 1,
+      "drone smuggling": 6,
+      "drone terrorism": 11,
+      "unauthorized drone": 5
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Drone Incidents Involving Artists",
+      "rationale": "Recent incidents involve artists being struck by drones during performances, raising safety concerns.",
+      "incident_ids": [
+        "0f5b9d14565e",
+        "856d7acf7615",
+        "8403d754f59a",
+        "fa93d665c7df",
+        "f59cfee029e3",
+        "f296b0cd8aca",
+        "c0cbd088caf9",
+        "2b8bb766f7cb",
+        "d342db76baa7",
+        "1652d5e56d4b"
+      ]
+    },
+    {
+      "topic": "Unauthorized Drone Operations",
+      "rationale": "Recent reports of unauthorized drone flights near sensitive areas highlight a growing security threat.",
+      "incident_ids": [
+        "52f31272d8d5",
+        "e5c16953202c",
+        "d1abc9b0efa8"
+      ]
+    },
+    {
+      "topic": "Drone Strikes in Conflict Zones",
+      "rationale": "The occurrence of drone strikes in multiple conflict areas indicates a troubling global trend.",
+      "incident_ids": [
+        "e5c16953202c",
+        "d342db76baa7",
+        "fc52d474b29c"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "0f5b9d14565e",
+      "headline": "Drone Strikes Drew Taggart of The Chainsmokers During India Show",
+      "one_sentence": "Drew Taggart was hit by a drone while performing in India.",
+      "risk_tags": [
+        "incident",
+        "celebrity risk"
+      ],
+      "countries": [
+        "India"
+      ],
+      "priority_score": 0.9
+    },
+    {
+      "id": "52f31272d8d5",
+      "headline": "Operator of Unauthorized Drone Near San Javier Air Base Identified",
+      "one_sentence": "Authorities have identified the operator of a drone that flew near the San Javier Air Base.",
+      "risk_tags": [
+        "security",
+        "military risk"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "e5c16953202c",
+      "headline": "Israeli Drone Strikes Kill Three in Gaza",
+      "one_sentence": "Recent drone strikes by Israel have resulted in multiple civilian casualties in Gaza.",
+      "risk_tags": [
+        "terrorism",
+        "civilian risk"
+      ],
+      "countries": [
+        "Gaza"
+      ],
+      "priority_score": 1.0
+    },
+    {
+      "id": "d342db76baa7",
+      "headline": "UN: Drone Strikes on Sudan Displacement Camp Reportedly Kill Dozens",
+      "one_sentence": "UN reports indicate that drone strikes on a displacement camp in Sudan have killed numerous people.",
+      "risk_tags": [
+        "terrorism",
+        "humanitarian crisis"
+      ],
+      "countries": [
+        "Sudan"
+      ],
+      "priority_score": 1.0
+    },
+    {
+      "id": "ebaf6181dc9b",
+      "headline": "MHA Proposes Counter-Drone Units to Tackle Security Threats",
+      "one_sentence": "The Ministry of Home Affairs in India proposes units to counter emerging drone threats.",
+      "risk_tags": [
+        "policy",
+        "security"
+      ],
+      "countries": [
+        "India"
+      ],
+      "priority_score": 0.7
+    }
+  ],
+  "draft_social": {
+    "tweet": "Recent drone incidents highlight critical safety issues during performances and rising security concerns globally.",
+    "linkedin": "The recent surge in drone incidents, particularly involving unauthorized operations and strikes in conflict zones, underscores the pressing need for stronger regulations and safety measures."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-21"
+}
