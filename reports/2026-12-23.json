@@ -1,0 +1,131 @@
+{
+  "narrative_summary": "Over the past 48 hours, a significant number of incidents involving unauthorized drone activity have come to light, particularly surrounding the Starlink network in Ukraine, where SpaceX reported extensive use of unauthorized drones prompting speed restrictions. Additionally, Finland witnessed a serious incident involving the downing of suspicious drones amid heightened regional tensions. The United States also faced several smuggling-related drone incidents, including drug drops into prisons and apprehensions tied to gang warfare. Furthermore, several arrests were made related to drone activity threatening public safety, with a focus on stricter regulations in certain regions. A noteworthy event included multiple incidents related to unauthorized drone activities impacting performances and public events, underlining the security risks associated with drones.",
+  "totals": {
+    "security": 8,
+    "other": 29,
+    "smuggling": 12,
+    "arrest": 8,
+    "interference": 3,
+    "crash": 7,
+    "drone terrorism": 7,
+    "total_incidents": 98,
+    "by_category": {
+      "arrest": 6,
+      "crash": 6,
+      "interference": 2,
+      "other": 57,
+      "security": 12,
+      "smuggling": 14,
+      "surveillance": 1
+    },
+    "by_query": {
+      "drone airport disruption": 2,
+      "drone arrest": 17,
+      "drone crash": 5,
+      "drone illegal": 4,
+      "drone incident": 23,
+      "drone prison": 11,
+      "drone security breach": 2,
+      "drone smuggling": 8,
+      "drone terrorism": 13,
+      "unauthorized drone": 13
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Unauthorized Drone Use",
+      "rationale": "Multiple incidents involving unauthorized drones impacting various sectors, especially in Ukraine and public safety.",
+      "incident_ids": [
+        "358c68b35103",
+        "27a1b097db10",
+        "06212ffb8e86",
+        "af0be9c7e8cd",
+        "725033758582",
+        "ca2e40402d92",
+        "b3ffa8b051be",
+        "f03c116e5fd4",
+        "e5c16953202c"
+      ]
+    },
+    {
+      "topic": "Drone Incidents and Security",
+      "rationale": "Heightened security concerns due to various drone incidents, including downed drones in Finland and unauthorized flights over military installations.",
+      "incident_ids": [
+        "669f41364c5c",
+        "01593289c4fe",
+        "361a45f9faca",
+        "b1de65cfc80b",
+        "31b39b3c05ce",
+        "g61cf8a1eff0",
+        "01e47df1b9b8"
+      ]
+    },
+    {
+      "topic": "Prison Drops and Drug Smuggling",
+      "rationale": "Numerous reports of drone-related smuggling incidents targeting prisons, leading to arrests.",
+      "incident_ids": [
+        "17bbe8ef0f00",
+        "72cc485121bd",
+        "d09ff84a7bb8"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "358c68b35103",
+      "headline": "SpaceX says unauthorized drone use on Starlink in Ukraine was extensive",
+      "one_sentence": "SpaceX raised alarms regarding unauthorized drone activity affecting its Starlink service in Ukraine.",
+      "risk_tags": [
+        "drone security breach"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "27a1b097db10",
+      "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "one_sentence": "SpaceX has implemented measures to slow down Starlink service in response to unauthorized drone interference in Ukraine.",
+      "risk_tags": [
+        "drone security breach"
+      ],
+      "countries": [],
+      "priority_score": 0.75
+    },
+    {
+      "id": "06212ffb8e86",
+      "headline": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+      "one_sentence": "SpaceX is defending its decision to limit Starlink speeds in Ukraine due to significant unauthorized drone activity.",
+      "risk_tags": [
+        "drone security breach"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "af0be9c7e8cd",
+      "headline": "SpaceX reports extensive unauthorized drone use on its Starlink network in Ukraine",
+      "one_sentence": "SpaceX reported extensive unauthorized drone use impacting its network in Ukraine.",
+      "risk_tags": [
+        "drone security breach"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "b1de65cfc80b",
+      "headline": "Pakistan-linked drone arms supply busted in Khanna; 2 arrested",
+      "one_sentence": "Authorities have arrested two individuals for their involvement in a drone arms supply linked to Pakistan.",
+      "risk_tags": [
+        "drone smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.65
+    }
+  ],
+  "draft_social": {
+    "tweet": "Major concerns around unauthorized drone usage in Ukraine and prison smuggling incidents emerge as security risks escalate.",
+    "linkedin": "Drone incidents in Ukraine and prison smuggling activity have raised serious security concerns, highlighting the pressing need for regulatory measures."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-23"
+}
