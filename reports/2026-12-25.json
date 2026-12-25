@@ -1,0 +1,151 @@
+{
+  "narrative_summary": "In the past 48 hours, there's been a notable concentration of drone incidents impacting geopolitical tensions in Eastern Europe, particularly between Ukraine and Russia, where unauthorized drone use has prompted restrictions on Starlink services in Ukraine by SpaceX. Additionally, Finland's military has shot down unidentified drones crossing from Russia, highlighting regional security concerns. In the USA, multiple arrests relate to prison smuggling attempts, with significant drone involvement, as law enforcement agencies tackle drug trafficking and contraband distribution. Meanwhile, there are ongoing discussions about drone legislation, with proposed bills aiming to impose stricter penalties on illegal drone flights near prisons, reflecting an increasing recognition of the security risks posed by drones in criminal activity.",
+  "totals": {
+    "security": 28,
+    "smuggling": 12,
+    "arrest": 11,
+    "other": 14,
+    "crash": 5,
+    "interference": 2,
+    "total_incidents": 106,
+    "by_category": {
+      "arrest": 6,
+      "crash": 4,
+      "interference": 2,
+      "other": 38,
+      "security": 38,
+      "smuggling": 17,
+      "surveillance": 1
+    },
+    "by_query": {
+      "drone airport disruption": 2,
+      "drone arrest": 15,
+      "drone crash": 6,
+      "drone illegal": 1,
+      "drone incident": 20,
+      "drone prison": 9,
+      "drone security breach": 2,
+      "drone smuggling": 7,
+      "drone terrorism": 7,
+      "unauthorized drone": 37
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Unauthorized Drone Use in Ukraine",
+      "rationale": "Multiple incidents detailing the use of drones in unauthorized operations leading to SpaceX's throttling of Starlink services.",
+      "incident_ids": [
+        "80e0fe5e56e2",
+        "203eb5931aff",
+        "6043958fd65d",
+        "b96302db19da",
+        "c60641979ad7",
+        "40dd1459aa95",
+        "8fb11b54940a",
+        "e49998970871",
+        "3e98f727391f"
+      ]
+    },
+    {
+      "topic": "Prison-Related Drone Smuggling",
+      "rationale": "A cluster of incidents focusing on arrests and smuggling attempts involving drones aimed at delivering contraband to prisons.",
+      "incident_ids": [
+        "bbcd9f7fac5f",
+        "a1bac4c2e8ee",
+        "de81b766db11",
+        "d2e874962637",
+        "f9e32f2df9f2",
+        "a42f712380b7"
+      ]
+    },
+    {
+      "topic": "Drone Interception by Law Enforcement",
+      "rationale": "Several incidents highlight police operations successfully intercepting criminal activities involving drones.",
+      "incident_ids": [
+        "8ca2def9261a",
+        "ebbc0f39f70c",
+        "a0ff0ba9d7aa"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "80e0fe5e56e2",
+      "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "one_sentence": "SpaceX implemented restrictions on its Starlink service in Ukraine due to extensive unauthorized drone operations.",
+      "risk_tags": [
+        "security",
+        "policy"
+      ],
+      "countries": [
+        "Ukraine"
+      ],
+      "priority_score": 0.9
+    },
+    {
+      "id": "bbcd9f7fac5f",
+      "headline": "Georgia Speeding Stop Nets Large Drone Allegedly Bound for Prison",
+      "one_sentence": "A large drone intended for smuggling into a prison was intercepted during a speeding stop in Georgia.",
+      "risk_tags": [
+        "smuggling",
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "203eb5931aff",
+      "headline": "2,295 Calls, 23 Arrests And 85 Drone Deployments Highlight November For Newton Police",
+      "one_sentence": "Newton Police report a significant number of drone operations and arrests throughout November.",
+      "risk_tags": [
+        "arrest",
+        "other"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "40dd1459aa95",
+      "headline": "Panic erupts as drone falls at Delhi bus terminal",
+      "one_sentence": "A drone crash at a bus terminal in Delhi caused panic among the public.",
+      "risk_tags": [
+        "other",
+        "security"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    },
+    {
+      "id": "b96302db19da",
+      "headline": "SpaceX Found ‘Extensive’ Unauthorized Drone Use On Starlink Network In Ukraine",
+      "one_sentence": "SpaceX revealed widespread unauthorized drone usage affecting its Starlink services in Ukraine.",
+      "risk_tags": [
+        "security",
+        "policy"
+      ],
+      "countries": [
+        "Ukraine"
+      ],
+      "priority_score": 0.9
+    },
+    {
+      "id": "6043958fd65d",
+      "headline": "UK Bans Unauthorized Drone Flights Over 155 More Defense Sites",
+      "one_sentence": "The UK has imposed a ban on unauthorized drone flights over additional key defense sites.",
+      "risk_tags": [
+        "security",
+        "policy"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "priority_score": 0.8
+    }
+  ],
+  "draft_social": {
+    "tweet_length": "Recent drone incidents highlight extensive unauthorized operations impacting Ukraine and increasing prison smuggling efforts.",
+    "linkedin": "The past 48 hours have seen significant drone-related incidents between conflicts over unauthorized usage in Ukraine and challenges faced by law enforcement in preventing drone smuggling attempts into prisons."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-25"
+}
