@@ -1,6 +1,66 @@
 {
   "incidents": [
     {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDRCbjFKVXoxVlhqZFByNV9GNTd0aTlXZVBFbC04XzlYLXUtMjZyRUVXUVpzYUJXdXlvN1VFRkFmdW1fYS1Rb3JvcDRLdnhia0x4MTRjWU5La3M5OWFwY2Vveml0RzVCRk5hcEZfeTEyUHd2N25sUlBGeEN6N1VFUWtFNmNPTG9iakhFdGJvYUhSZWlxbU5QWGlFUFZHcXpZeVNuVXZIYmg1RVF3?oc=5",
+      "source": "NBC News",
+      "date": "2026-12-23T19:12:19+00:00",
+      "description": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use  NBC News",
+      "query": "unauthorized drone",
+      "detected_at": "2026-12-25T18:32:52.122028+00:00",
+      "location": "Unknown",
+      "category": "security",
+      "id": "80e0fe5e56e2"
+    },
+    {
+      "title": "Georgia Speeding Stop Nets Large Drone Allegedly Bound for Prison - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUZNUFpzMGxBbkpnb1lBVDNwZDFxUkI5aExhTVllYlhaUFdxQnJ5XzlsYk8tZU9JVkI0ODhsTm15a29sNmMwM0xFei1yOXNkaG44aG0zemNYcUM4ZXZYSzVzLTIwM2xQLWM2ZXF6Z1ROZnRKYl94ZzRTMHAwblNsbEF4NA?oc=5",
+      "source": "DroneXL",
+      "date": "2026-12-25T13:43:00+00:00",
+      "description": "Georgia Speeding Stop Nets Large Drone Allegedly Bound for Prison  DroneXL",
+      "query": "drone arrest",
+      "detected_at": "2026-12-25T18:32:47.966771+00:00",
+      "location": "Unknown",
+      "category": "smuggling",
+      "id": "bbcd9f7fac5f"
+    },
+    {
+      "title": "2,295 Calls, 23 Arrests And 85 Drone Deployments Highlight November For Newton Police - TAPinto",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXVEallSSEV0YmtpS29POF9oR1QtV2w1RkotcC1JZGJoUHY1YzR1dEtDV3MxVzdFUTRPdU5QNzUxR3plQ2Znd3hSMUxXSmtMZXYtQXVCT0pid21iNHowdDB5NXZxUXRiNzRwYWNzRVl5TTZteGpCM1NzRl8yeHNfZ2tsYVdjWHFKOHNGNEdZMkR1SlU0NWVuRVg0cVB3MEU2dzk4MjEtMzl3RHNUVFFpTmdjaEtPYnlJRkpyUE9xWTFvbGNxOU9ENzZxaTljR0hFblVDU2E3YWN3N0ZJenJjaDUzd0U?oc=5",
+      "source": "TAPinto",
+      "date": "2026-12-25T18:15:37+00:00",
+      "description": "2,295 Calls, 23 Arrests And 85 Drone Deployments Highlight November For Newton Police  TAPinto",
+      "query": "drone arrest",
+      "detected_at": "2026-12-25T18:32:47.966771+00:00",
+      "location": "Unknown",
+      "category": "arrest",
+      "id": "203eb5931aff"
+    },
+    {
+      "title": "Panic erupts as drone falls at Delhi bus terminal - Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT1FuMXNEV1M5MnZoYmkwNWtvQm1uSnk3VC1yUjZFVjNPdlUyOUhyUk9mMXpybDJqZXZqY0loTmFHZ2hTWDlFZUp3dVFScWM5aFMyWFN4WV9PU0ZUOHc2dWZHa2Y4VTJXVTdQVXRMT09iY1R1RjV3QVNIVF93TjNsUVNWbE1WbGt6QnNXbnBfbUNEQkt5SnNua2VB0gGcAUFVX3lxTE5VTXMtYkhrX0Z1R0lFTlVydTBzN0VqckNUSng5SkkySVEyQ3dTdkdodVlDcnhlLUdCQnVWdWNXcjAtRGpOMGF0YXF0cXJ4UHlJUWpEQTI2eDBqTnBmSmNuUmNzSTViNkdUekdwS3RaeEtaYmVBTkFPdUVzSDN6emZQY0ZuSWxXd0RtZFUzbWRwbHJlN1hMdzlwa3pMVw?oc=5",
+      "source": "Rediff.com",
+      "date": "2026-12-25T15:42:03+00:00",
+      "description": "Panic erupts as drone falls at Delhi bus terminal  Rediff.com",
+      "query": "drone incident",
+      "detected_at": "2026-12-25T18:32:47.382266+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "40dd1459aa95"
+    },
+    {
+      "title": "Finland summons Russian envoy over drone incident - Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObTVXcFdXeTQ0cjBFMmQyQlBXQzZDbTQ5U0hnMm1tQzgxM2tjNVhrNWM1TF93TEgteDR2ODcyV3Z6UVJVOHQ4OHhPUzZWeVhtTmw5M29ncHlLV1VtbmE4Ymw4ZmVCMDRmck55WVUyd0ZNM3J6QnFMdEJkTzdRTTZrV01KazRWb1hGMXZhWEk3b09PZFp6UTkwa093?oc=5",
+      "source": "Breakingthenews.net",
+      "date": "2026-12-25T15:47:00+00:00",
+      "description": "Finland summons Russian envoy over drone incident  Breakingthenews.net",
+      "query": "drone incident",
+      "detected_at": "2026-12-25T18:32:47.382266+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "e2150f544bc2"
+    },
+    {
       "title": "SpaceX Reveals \"Widespread\" Unauthorized Drone Use by Ukraine After Capping Starlink Speeds - نيو ترك بوست",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0dnN0dEendfRXlndEJoVkJ4V0xFak5TTmFyZzBGdXNGb0RnWWxuWFp0aDBVdkJzVGVzZ2c1RGRJY1VZUTZpYlRqSDZPZ2xRQ0REUk1teE5pb25Jcl85VlYwLUdpa0hKbGVyYUFQallCTWxWd0RhNFpaRXFodk9XamNIQzRUYmdENjExb3c5aHRJWEUyaWhXYUN6Z2VNcFVMM1ZJVXVGZjhoSmRzVy03eDU2dkxFa2EzUjRjaXFocFBlNW5H?oc=5",
       "source": "نيو ترك بوست",
@@ -11939,68 +11999,8 @@
       "location": "Unknown",
       "category": "smuggling",
       "id": "3dcd2e4cb867"
-    },
-    {
-      "title": "Raj Police’s crackdown on drone smuggling; identify 28 Pakistani handlers - tennews.in",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHRTd25aeGxEQUtaNU1DejNyNzVwYlUzRGo0TkQtVnJhMHFDbjczLWxxd25oZVBiYjZPQmlmdDYxdTFJT2dDVUp3anFvLVZjZi1oTE5VbEZBTWJxcUs3dDdkRkF4eWNPdnB0RmU3WlVub0otc0JRSzZ2X0VuQkkydXhlcHpzWnZEZHpEVGIxOGNCRllQX1E?oc=5",
-      "source": "tennews.in",
-      "date": "2026-11-18T04:55:56+00:00",
-      "description": "Raj Police’s crackdown on drone smuggling; identify 28 Pakistani handlers  tennews.in",
-      "query": "drone smuggling",
-      "detected_at": "2026-11-18T16:11:53.144494+00:00",
-      "location": "Unknown",
-      "category": "smuggling",
-      "id": "33739ce101b2"
-    },
-    {
-      "title": "3 In 2021, 305 In 2025: Drug Trafficking With Drones Worsens Punjab's Trouble - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRzlib190enNzcGIyM004a2d0WDlDQXVycGNiTklVdkdMUmI0bUc3WHYxNDMtUy1oMUp4NVZLNVdsSjEyTko3R3BJQlAyTWE5d0RWemlJbGQ4YXdrbFdMQ1hzc3ZQUi05amhtdXNQRlNDTDJZOTlGODlYZjlWVDA3NV9mbDhBZEJBbWd3RF8zR3QzQnBxQjdob1p6M0kyNF9xRU5HbG5EaDBfYXRrY25oV0xxTnJmd9IBvgFBVV95cUxOLVlRWTBCQ0ZvYlZ4akVQaVYzaTd3Ri00TmxZQ2tKUkpXQWNBRnBHbkthUjdac01sSjZ6N2V4cnE3VEdhdTJ5WVRVZElqWnBuV0p3WnMydnJ4NmhaLVB4TEU1cENlUUI2M3NsS3lQSVhpWm1kTkJJWDhCNG16THM2T29TYUdTSkdENUR4UGdvZHFHdGJkTXB0NDJXRmxHdWlhRjdaaVVKb2Y0VG5sZUJ6VlhJYkxkYXctSDItWk1B?oc=5",
-      "source": "NDTV",
-      "date": "2026-11-18T15:39:25+00:00",
-      "description": "3 In 2021, 305 In 2025: Drug Trafficking With Drones Worsens Punjab's Trouble  NDTV",
-      "query": "drone smuggling",
-      "detected_at": "2026-11-18T16:11:53.144494+00:00",
-      "location": "Unknown",
-      "category": "smuggling",
-      "id": "cd3701ea80c7"
-    },
-    {
-      "title": "Police stand-off in NKY ends after drone locates suspect in attic - WKRC",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQjBvSkdZbnVyaG12TkhBcnE3ckVBaXllWU9VQmM3S2ZhVjhGMmE0VWI0Y3lybHF5VlZqZmx3OFgwTS1IdzdKWnkxRW5nd29ZUGE3VTdmZWlvQVR5blJOSkVRSE43c0xfd190ZDU3M25tYlQxbWZLV1IwblZUYjZfVGZia21wQmt2Ymg3VVZ0V19vVW5YX3RIRk04eWFnM3lKYmkwbEpWMzd1dUllYlZpUjlYZ0JoMWdSU0xpd28xYlJjQVpZZWw2QUFqREl5akdXZ21aTThaMG9UMEJQdzQyZUdyNU5FeDlYaVFlMEtvbFU5TnkySXpPVnczQ0RwVjFfWUNpZWo5ank1RkxPdE5SSzl2bm5IaVg4RFZoMFM4aUcwUEVDRGk0MGdn?oc=5",
-      "source": "WKRC",
-      "date": "2026-11-17T14:13:05+00:00",
-      "description": "Police stand-off in NKY ends after drone locates suspect in attic  WKRC",
-      "query": "drone arrest",
-      "detected_at": "2026-11-18T16:11:52.742471+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "53c91bf61be0"
-    },
-    {
-      "title": "Conroe Police Arrest Suspect on Aggravated Assault Family Violence Warrant After Drone-Assisted Search - Woodlands Online",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBSHI4TjBORFlEZ2VnZm9CeUhBNHF2WHhmelNuMVdOdGVjQW5qVkQtWjk0blJsTkYyUkhuN1NDR28zazh6OVBPMkIxOGZFX2QyUTBMQ1lLLTVWb3RxQ1BQUDQ1X1d5a2ZxNVEw?oc=5",
-      "source": "Woodlands Online",
-      "date": "2026-11-18T14:45:10+00:00",
-      "description": "Conroe Police Arrest Suspect on Aggravated Assault Family Violence Warrant After Drone-Assisted Search  Woodlands Online",
-      "query": "drone arrest",
-      "detected_at": "2026-11-18T16:11:52.742471+00:00",
-      "location": "Unknown",
-      "category": "arrest",
-      "id": "5df205884ef9"
-    },
-    {
-      "title": "Video of red lights in the sky predates suspected drone incident at RAF Lakenheath - Full Fact",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTakkwT3hHVGM5cG5Majd0aTNJSWp3eGJBckk0MFhoX1M5dlIyM1pTTkRUN0hpUm9ISl9BdDNwRVZOaTViQzdDYUpvR1BTQlNaY194YUpxVWk1RkdDMVNWMTNpNmt3RVpvZllwMlRrcmE3QUg0bWVRNUlrdw?oc=5",
-      "source": "Full Fact",
-      "date": "2026-11-18T16:04:36+00:00",
-      "description": "Video of red lights in the sky predates suspected drone incident at RAF Lakenheath  Full Fact",
-      "query": "drone incident",
-      "detected_at": "2026-11-18T16:11:52.078830+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "559e8aee36c4"
     }
   ],
-  "last_updated": "2026-12-25T11:57:16.259256+00:00",
+  "last_updated": "2026-12-25T18:32:52.557958+00:00",
   "total_count": 1000
 }
