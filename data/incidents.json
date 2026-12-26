@@ -1,6 +1,54 @@
 {
   "incidents": [
     {
+      "title": "Airport authority reminds public of drone restrictions - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hN25TUWlSdDhsRE9DaEE0NGdyTjhEeEEtODVYdk91YWtQbEJ6ODVuUlQwTENTX3RUUzR5V1dpamxneWVFbUZqdUZRU25lZ3ZGWmt0WGt0TmJJa0V1c2x4R1VrbGd0aGxSRTNQVFVLY21LcGZfZGVrM2lR?oc=5",
+      "source": "Taipei Times",
+      "date": "2026-12-26T16:00:00+00:00",
+      "description": "Airport authority reminds public of drone restrictions  Taipei Times",
+      "query": "unauthorized drone",
+      "detected_at": "2026-12-26T21:26:14.511617+00:00",
+      "location": "Unknown",
+      "category": "airport",
+      "id": "666f66ee601a"
+    },
+    {
+      "title": "A Russian drone entered Polish airspace and crashed near Hrubieszów - Наша Ніва",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zd09jbG5PLTUyNGt0c0FTMUtha1J6dnZYN2RxQTM1RENLWFI2V1F4cHFidTR4TGVMWWRYeGR5MGY4eGJSbkHSAUtBVV95cUxPY3hhNGJmUTNtekR3STJKTExnU0FHLXZBeU9CRmN1VHQteXVobFZrdllvc3dSem10bVZnRUtRaU13UlAtblk5XzZXNzg?oc=5",
+      "source": "Наша Ніва",
+      "date": "2026-12-26T16:17:33+00:00",
+      "description": "A Russian drone entered Polish airspace and crashed near Hrubieszów  Наша Ніва",
+      "query": "drone crash",
+      "detected_at": "2026-12-26T21:26:12.210403+00:00",
+      "location": "near Hrubieszów",
+      "category": "crash",
+      "id": "dd8c1ab5a0a7"
+    },
+    {
+      "title": "Poland intercepted a Russian reconnaissance plane, and then a drone crashed near Hrubieszów - LIGA.net",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdTFkTlVDMVo1M0luRl9TSlZqR1Z3cFVyRFFYbFhvUlVHNFNkZzdEdU5BVFZFX2dMdkJES1c0R3lZdlY1RXBKT2tEbk1uZmFpSlR2dEtmRGVMUUJKZUptYUpDamhzMElKcVZrZGVpYWY3T0dUTXQzQzhFWHlEcUlhVUt2SkxSRnMzOUJ2UVEyVTZKbzF6VDU1VFlpS1Z5NmUwTE1tQnI4YWdLaTZkWlUwTEU2d3RaQkszdGNTTTd4OTJMc2pXZ2tJN9IBzgFBVV95cUxQRzhkZG1uR2k4RDkxcE5pX0QtbEExUmtVUFJDNmxpdzBmMnpPM0RmN1VoaVZhZ2trNi1Mamk5RllmckVoUElLUndiZUV2Ylh6TDVpQkVfQWRhVnlvZ2xTQWxfTGVVVThqdXJ3U3NVTmpWelY4VGltN0tXQnF0QkREbXNUTE9PUV8teWVzWThQOTU2UE5BTXIybTBLZV8tVmFZaHcxbXdPMGZTektENHdBVUpCU016d2FVamJDNzhEdjVBeHVKYzJ2a3ZIOVBZdw?oc=5",
+      "source": "LIGA.net",
+      "date": "2026-12-26T20:09:00+00:00",
+      "description": "Poland intercepted a Russian reconnaissance plane, and then a drone crashed near Hrubieszów  LIGA.net",
+      "query": "drone crash",
+      "detected_at": "2026-12-26T21:26:12.210403+00:00",
+      "location": "near Hrubieszów",
+      "category": "crash",
+      "id": "1b56691e6316"
+    },
+    {
+      "title": "Russian drone violates Polish airspace before crashing, officials say - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkp1cFV6bjU3RVNXblp3SUFGTEdtdzhudHd6UjUwaUhrTEZjR3VPd1hPeGRYcXkzdWFPUm81YTBFZE00b3FReFVMVS04YkhrdGZWMHNyOVZCeTNwYVBna2l1SGtqZGotQmZ5WjFpM3hfbUhCNFhFUVdfR3haczYwcGNfalFaUkZB?oc=5",
+      "source": "The Kyiv Independent",
+      "date": "2026-12-26T20:18:39+00:00",
+      "description": "Russian drone violates Polish airspace before crashing, officials say  The Kyiv Independent",
+      "query": "drone incident",
+      "detected_at": "2026-12-26T21:26:09.518838+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "c459f59b6485"
+    },
+    {
       "title": "UPDATE: Four Palestinians killed in Israeli drone strikes across Gaza since dawn - WAFA Agency",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RX3RVb0NibGxmTUZiQWVoVDk3LTJ0dmlyaThfUEw1U1BjUHFEZE5DTEJBWHJUX3pHZ1VmWXlJTUJEVGxPdUlNdWdsTzJwTU94RjBqRmg5RQ?oc=5",
       "source": "WAFA Agency",
@@ -11951,56 +11999,8 @@
       "location": "Unknown",
       "category": "smuggling",
       "id": "57acd8a32a41"
-    },
-    {
-      "title": "Police arrest man in Tin Shui Wai over illegal drone flight during APEC summit - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU2F0TDdtN0g3TnJJQ0x1MHc4ZTd5eEpRSVdqekRjVGl5VVB5X3NXcnVac3VMMU1VLWM1eE84SXZGcVU2bFJsZ2FUME5ZQjBsQmJTUC1XY3hBQk1XZF9meVl5WXE3QW43U1FOQ0szeGViWGtqN3BtdTl0RkdPNjRFS1dMLUdFSUExUXhTOUQ5THVKcDNVZWNHOEtYYkxuV01RdWF0TFluZG8yWFhmNmJaMnMzLXZyQ1ZhYkJnOEdxTUpuaDlWaHlXQg?oc=5",
-      "source": "The Standard (HK)",
-      "date": "2026-11-19T02:26:11+00:00",
-      "description": "Police arrest man in Tin Shui Wai over illegal drone flight during APEC summit  The Standard (HK)",
-      "query": "drone arrest",
-      "detected_at": "2026-11-19T06:08:01.058161+00:00",
-      "location": "Unknown",
-      "category": "arrest",
-      "id": "1a1ef083f15d"
-    },
-    {
-      "title": "Drone Strikes Cut Russia’s November Oil Refining Nearly in Half - Modern Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWVJ0bWl2MjdNWlZod1JtUGVxcWFmYzgwMk1qdmpwaUhOM3V5Uk5jdmdoTjRTSUxOZGZEdUhySEIyLUhJMm9sVkdDS1ZvSThzT2JCN0FBeHFJOFJNSFdtYTFEU3NQb29ndTBfUF9rOFNzZ0hzdDZxeF9fLXdKd1o2NE9fWEVxZDRKYms1Mm5qSlRDMzBGUkRZbll1Ry0teWhLRkRv?oc=5",
-      "source": "Modern Diplomacy",
-      "date": "2026-11-18T19:35:31+00:00",
-      "description": "Drone Strikes Cut Russia’s November Oil Refining Nearly in Half  Modern Diplomacy",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-18T23:16:09.690224+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "0aaa955f639b"
-    },
-    {
-      "title": "Police identified the crashed drone in Băxani as a \"Gerbera-2\" model - Radio Moldova",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDlTS2hHTnR5U3dNSDVlc21qdDdLa0ljZEJQX2dkdHBMYnN2X0ZWdFgzU1BHRFRNZFFNd1JKZjRvMWl5d2RtQ2VQbDBQaHhTM2MySW85eHpQRWZ4UjlEcmFqWVNyZ1pfR1BkdDN1Mi0xeFg1eWJzX05fYmMwN21ycGxjcTVWaHhDS1dhQ0RyWWg2SkQ5aUg0YktxQXpXYUk?oc=5",
-      "source": "Radio Moldova",
-      "date": "2026-11-18T19:58:03+00:00",
-      "description": "Police identified the crashed drone in Băxani as a \"Gerbera-2\" model  Radio Moldova",
-      "query": "drone crash",
-      "detected_at": "2026-11-18T23:16:08.456720+00:00",
-      "location": "Unknown",
-      "category": "crash",
-      "id": "b8bffce5dd49"
-    },
-    {
-      "title": "Ukraine-Russia war latest: Russian military plane crashes in Siberia killing all 19 on board - Yahoo News New Zealand",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12TUhGQ2VPTi1qd0JVdDFUQlRub0dWTko4czNsMkdVWkpyVnowdmlfc0FXTkFPdTFEQ1B6UkhCdm00U1NUc255dW9hbEhjeHBNSmEwMVBCOGVURVIyWi1mcS1BZXBuVXl5RUpuT2IzWmkzczVkNjJVNFA1SjY?oc=5",
-      "source": "Yahoo News New Zealand",
-      "date": "2026-11-18T04:19:00+00:00",
-      "description": "Ukraine-Russia war latest: Russian military plane crashes in Siberia killing all 19 on board  Yahoo News New Zealand",
-      "query": "drone crash",
-      "detected_at": "2026-11-18T23:16:08.456720+00:00",
-      "location": "Unknown",
-      "category": "crash",
-      "id": "a06db85b283f"
     }
   ],
-  "last_updated": "2026-12-26T17:23:27.836623+00:00",
+  "last_updated": "2026-12-26T21:26:15.069599+00:00",
   "total_count": 1000
 }
