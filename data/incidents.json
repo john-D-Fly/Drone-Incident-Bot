@@ -1,6 +1,54 @@
 {
   "incidents": [
     {
+      "title": "Unauthorized drone flights near Taoyuan airport risk NT$1.5 million fine - Focus Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RVVhGcFJuVnktODkwQVNXMGQyZ1k5UzhXQ3dVRVNxRTJWekVidExKS1F6YWdCZTlGcWVlYi0xNTViWGNNU081c3JiUUhhVlh4Tk1BeGFR?oc=5",
+      "source": "Focus Taiwan",
+      "date": "2026-12-26T07:34:00+00:00",
+      "description": "Unauthorized drone flights near Taoyuan airport risk NT$1.5 million fine  Focus Taiwan",
+      "query": "unauthorized drone",
+      "detected_at": "2026-12-26T11:27:37.122892+00:00",
+      "location": "near Taoyuan airport risk NT",
+      "category": "airport",
+      "id": "22be1ea122c4"
+    },
+    {
+      "title": "North Dakota Man Sentenced to Prison, Ordered to Pay $17,139 for Destroying BRINC Lemur 2 - sUAS News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ0o2ZXJwN0J5YkNSd0oxTFJqdlN2ZFVmczdUYmxmWkR1alF6aHdLVEZGZ0xQODZteklBSzNRUEhLODZWMFBjSUd5alZxMTgwQ25TeXZfand0TlNoWXlOdlhGaW9RenNDZ2Z3bFhSQml1S3I0Q0hVOVNoSFVnNkpQLThFU3c5LUpMdkFDdDM5ZVh1RElxT1dMRVJHeGRBM1Jwb1RubVFraXlyX2NHQTFyN2JUam50UHdpSldkSg?oc=5",
+      "source": "sUAS News",
+      "date": "2026-12-26T06:53:05+00:00",
+      "description": "North Dakota Man Sentenced to Prison, Ordered to Pay $17,139 for Destroying BRINC Lemur 2  sUAS News",
+      "query": "drone prison",
+      "detected_at": "2026-12-26T11:27:34.116533+00:00",
+      "location": "Unknown",
+      "category": "smuggling",
+      "id": "3ce96fd5f57e"
+    },
+    {
+      "title": "Finnish defence ministry: downing of Russian missile is more serious than incidents with Ukrainian drones - Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LQVRreUMydUs1RjNSOWZJZ2pVeFlxODg5LUx2WU9tNlBpVTkzNF9CM0hGeUJlZVNVRTd5X01OdndrRzgyTC1uTE1VV25YQVNnMmVta0hLYjJ2cGZkd1RDT1RRTHHSAXBBVV95cUxNOUtZTjhkZkd6M1VaejJWcnBEMVB6RkxoTVlEeHhvaUV5cHlCQy1ZMDBtZzY0ekY4cEVha1YxSUJXaHU0a01Bd0tabDNKdDRZRjRjRm5rYmtxV2JzbWwyUFFKbWJPYzNXcDhCZVhRcXlu?oc=5",
+      "source": "Українська правда",
+      "date": "2026-12-25T16:47:00+00:00",
+      "description": "Finnish defence ministry: downing of Russian missile is more serious than incidents with Ukrainian drones  Українська правда",
+      "query": "drone incident",
+      "detected_at": "2026-12-26T11:27:32.558211+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "afa6fcd70f34"
+    },
+    {
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-25T10:58:00+00:00",
+      "description": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation  Reuters",
+      "query": "drone incident",
+      "detected_at": "2026-12-26T11:27:32.558211+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "79d2e76be228"
+    },
+    {
       "title": "Can You Shoot Down a Drone Over Your Property? What US Law Says - Legal Desire",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wci10RUdpTm5Ba2ZUVHZJYmJ2enlEYmJCWjRveHhJaHZQa0pzbTRJT3V3OGlGbEl6MWF5RThJSW56VlBTQnd1RkVVb0pPZEhsR05Lbk54bHBPMXIyT005bw?oc=5",
       "source": "Legal Desire",
@@ -11951,56 +11999,8 @@
       "location": "Unknown",
       "category": "other",
       "id": "34c4f12ef88e"
-    },
-    {
-      "title": "Authorities warn F1 fans: Leave your drones at home during Las Vegas race weekend - KTNV Las Vegas",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazRGWGRYOUVjSjhiQVRna25iSGdRbjF0b29ITm0wWG5jNGRhZ3VNVkZSNlRhRU5BOU5NaFhoUnBJeFpQbHdoaHl2NW44X2lFbWl4bGtOb1AzUFJBWThzZUstSW5Eb1BXeVFNMUw2cjdCbm9nZTN5NmdVNWFkR29XRVlJYkVVWnpBRVo1MVJtS1d2bzQtS1Z0RFg5RFV5OV9QckhRWUEtSWZ6UQ?oc=5",
-      "source": "KTNV Las Vegas",
-      "date": "2026-11-18T01:22:00+00:00",
-      "description": "Authorities warn F1 fans: Leave your drones at home during Las Vegas race weekend  KTNV Las Vegas",
-      "query": "unauthorized drone",
-      "detected_at": "2026-11-18T16:11:56.555110+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "42b6c3480d52"
-    },
-    {
-      "title": "Russian drone strikes on Kyiv injure 2, spark fires - Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX29mYVl2RlRxcC0tRW5IeDRTM3BMLU9rbFZIazVZWTk0YjR5S2xvU1hObEFib1h4d3cwY2VhN015a3NYckpDYV9zTWMtQlpSd3g0anVwWTlraHV5ZEhoOGk3S1FERURHRDZ1ZVNXSGNxWDZLaDRuR2VxUHJYeUdQOGJteE5CX0lKcm9rbFJRd3JNSWZOZ0txazByWQ?oc=5",
-      "source": "Breakingthenews.net",
-      "date": "2026-11-18T10:12:00+00:00",
-      "description": "Russian drone strikes on Kyiv injure 2, spark fires  Breakingthenews.net",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-18T16:11:56.121241+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "a17ce39eaaae"
-    },
-    {
-      "title": "Ukraine cripples Crimean road bridge in blow to Putin before meeting with Xi and Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaEg3anV0Q2ZiXzRhYjVfZkhyTlM2Q3RnX3ZFUExIQ0xQWjZqbkRmXy1mSVY5N1E2dXI0Q2s5WE5oQmNnLXZia24zNU5nUF9FNnZQMENHcFhYMUlhVklwT1RBczRnWFRiXzl3MHRoTWpPRlZJQUNlSjBHeGl5akprVmlNNnFYNmRiNEFqZUlzbUxnRU9FWGRxRGdUTU93QTQ3S3prbktDSUxQbHM2MjFsWWtpLXNOWWFC?oc=5",
-      "source": "Reuters",
-      "date": "2026-11-17T09:50:00+00:00",
-      "description": "Ukraine cripples Crimean road bridge in blow to Putin before meeting with Xi and Trump  Reuters",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-18T16:11:56.121241+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "26dd32a1602d"
-    },
-    {
-      "title": "U.S. launches strikes on Iran's Qeshm Island in Strait of Hormuz - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbEJURjBQYXVkNTJSWEMyUlRrbFJ3NjJETGptNjYxX1JSS3lob1NOekp3WkZYcDdWVUtEaFRHYlpzUGg5d1FlNDE0QWdhMmtoUzBJb2piaWZFZWF3OFBaNjY1dTJMMldkdTVtNE1lWFJadlhpRFdFeWZYam5zN3RwWmFiSUw?oc=5",
-      "source": "CBS News",
-      "date": "2026-11-17T23:59:00+00:00",
-      "description": "U.S. launches strikes on Iran's Qeshm Island in Strait of Hormuz  CBS News",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-18T16:11:56.121241+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "9e632b952bfb"
     }
   ],
-  "last_updated": "2026-12-26T04:47:15.158233+00:00",
+  "last_updated": "2026-12-26T11:27:37.574854+00:00",
   "total_count": 1000
 }
