@@ -1,0 +1,142 @@
+{
+  "narrative_summary": "Over the past 48 hours, several drone-related incidents have emerged, notably involving Russian drones crashing in Poland, raising significant security concerns. Reports indicate that a Russian drone breached Polish airspace several times, prompting investigations and public alerts about potential risks. Concurrently, drone attacks in Pakistan have resulted in casualties, highlighting ongoing terrorism-related issues. Meanwhile, policy discussions regarding drone regulations are gaining momentum in regions like South Carolina and Kazakhstan. This mix of incidents illustrates the diverse and increasing challenges posed by drones, ranging from security threats to regulatory responses across various jurisdictions.",
+  "totals": {
+    "other": 11,
+    "crash": 14,
+    "terrorism": 3,
+    "security": 4,
+    "airport": 4,
+    "smuggling": 2,
+    "arrest": 3,
+    "total_incidents": 48,
+    "by_category": {
+      "airport": 2,
+      "arrest": 1,
+      "crash": 19,
+      "other": 18,
+      "security": 4,
+      "smuggling": 3,
+      "terrorism": 1
+    },
+    "by_query": {
+      "drone arrest": 3,
+      "drone crash": 13,
+      "drone illegal": 4,
+      "drone incident": 18,
+      "drone prison": 1,
+      "drone smuggling": 1,
+      "drone terrorism": 5,
+      "unauthorized drone": 3
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Russian drone incidents in Poland",
+      "rationale": "Multiple incidents of Russian drone crashes reported near the border with Ukraine demonstrating heightened security risks.",
+      "incident_ids": [
+        "ec73ee622c8f",
+        "8340f74d14dc",
+        "243c19fdae88",
+        "761a8f8226f3",
+        "159d91fdc3fa",
+        "988ffffa8d48",
+        "1e09c5e23675",
+        "f192e3a8b1c7",
+        "0fd803e10442",
+        "c459f59b6485",
+        "066a561adf96",
+        "19e05834ceb8",
+        "3f02c568c091",
+        "1abc3961da92"
+      ]
+    },
+    {
+      "topic": "Drone-related terrorism in Pakistan",
+      "rationale": "Recent attacks resulting in fatalities underscore the ongoing challenges linked to drone use in conflict zones.",
+      "incident_ids": [
+        "1fe2d5f93f68",
+        "0bed40d4d4cb",
+        "30873db91a25"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "8340f74d14dc",
+      "headline": "Russian drone crashes in Poland hours after aircraft intercepted",
+      "one_sentence": "A Russian drone has crashed in Poland shortly after the interception of another aircraft.",
+      "risk_tags": [
+        "crash"
+      ],
+      "countries": [],
+      "priority_score": 0.9
+    },
+    {
+      "id": "1fe2d5f93f68",
+      "headline": "Drone Attacks Kill Two in Pakistan's Khyber Pakhtunkhwa",
+      "one_sentence": "Drone strikes in Pakistan's Khyber Pakhtunkhwa have resulted in two fatalities.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [
+        "Pakistan"
+      ],
+      "priority_score": 0.85
+    },
+    {
+      "id": "ec73ee622c8f",
+      "headline": "Drone that crashed in southeastern Poland was likely Russian",
+      "one_sentence": "Officials have identified a crashed drone in southeastern Poland as likely being Russian.",
+      "risk_tags": [
+        "crash"
+      ],
+      "countries": [
+        "Poland"
+      ],
+      "priority_score": 0.8
+    },
+    {
+      "id": "ff19e1c3ea48",
+      "headline": "Poland finds signs of possible explosion at drone crash site",
+      "one_sentence": "Investigators in Poland have discovered potential signs of an explosion at the site of a crashed drone.",
+      "risk_tags": [
+        "crash"
+      ],
+      "countries": [
+        "Poland"
+      ],
+      "priority_score": 0.75
+    },
+    {
+      "id": "3f02c568c091",
+      "headline": "Finland accuses Russia of new airspace violation",
+      "one_sentence": "Finland has reported another airspace violation by Russian aircraft including drones.",
+      "risk_tags": [
+        "security"
+      ],
+      "countries": [
+        "Finland"
+      ],
+      "priority_score": 0.7
+    },
+    {
+      "id": "5b4fb735825b",
+      "headline": "Second Punjab anti-drone cop arrested in drug smuggling case",
+      "one_sentence": "A second police officer assigned to anti-drone operations has been arrested in connection with drug smuggling.",
+      "risk_tags": [
+        "smuggling",
+        "arrest"
+      ],
+      "countries": [
+        "Pakistan"
+      ],
+      "priority_score": 0.65
+    }
+  ],
+  "draft_social": {
+    "tweet": "Recent drone incidents include a series of Russian drones crashing in Poland, raising security concerns, while attacks in Pakistan highlight ongoing terrorism issues.",
+    "linkedin": "In the past 48 hours, multiple drone-related incidents have been reported, including Russian drones crashing in Poland and terror attacks in Pakistan."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-27"
+}
