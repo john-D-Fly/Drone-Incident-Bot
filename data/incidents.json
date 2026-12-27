@@ -1,6 +1,66 @@
 {
   "incidents": [
     {
+      "title": "Russian drone violates Polish airspace, crashes near Ukraine border - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMk1ILU95bHZQSW53bnhjREh4dTFxNDd0SEh1aG55QXZBODV2M0NnX0cwQ0RNWnJheWw4WHlicUNsck1ZeERkbWhoaFZpYUVJNndHU2tkUGFsMzZ1RmJzQk9wMHdlRVJZVHo1a1VtRE9JZ1BxWHhsLWNpU19LZExCOHVJN0VHTmI2ZUxOUHQ5SktmLUtKUDhkWngxckFJRzlrRjl3b0FBNTA4bWZ5dUdpbUxFWDctbFB4R05FdGJNWTdXMEJMZ2d0dE1SRUhkS19rdmdncFM1WELSAd4BQVVfeXFMUDBRN1lSbVNRNTRvTjlEU0dFQzRyUEg0VFFTOWhhLW1uTHVlX18xWURoWHYtMjVsX3pVWjdMd1Z5WmpTdlE2VW1LdFNXbEhyaHhCSkJ3SnFRMWhyVFBaM21WeE44dUNfTnh1NWlSQmE2SFJWSkRNSkhGbURhRWNJdFZLUmpxbm1KUU1FRnRYbWZnRU9jLTlfd0JpeFJhSEVHMGREOGI5djhnaHYyOHU2cTRTY0RESXhFTkgzbXo3YUV4YndwV1k2US1MT1hkNUN1U3gtUVhwVklmUngxbnlR?oc=5",
+      "source": "The Times of India",
+      "date": "2026-12-27T00:22:00+00:00",
+      "description": "Russian drone violates Polish airspace, crashes near Ukraine border  The Times of India",
+      "query": "drone crash",
+      "detected_at": "2026-12-27T01:12:14.295493+00:00",
+      "location": "near Ukraine border",
+      "category": "crash",
+      "id": "066a561adf96"
+    },
+    {
+      "title": "Suspected Russian drone crashes in southeast Poland - CNA",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNmgwaS1SSXIxWVY0aFg5QWNiNjJzWnZFV0F6b2tZRS1XMldURWVDb1FUVW1NV2hjSUU2MjIxRkZ5YXNjWlVzNV92UGRvb1dJRHQ4QUNNVlhlem9nLXZMYVdHN1BNQ3o1VUNENTBmSmIySG1kWGZMLUJaSEJhOGpmVUtxMmhkbV8zZkE?oc=5",
+      "source": "CNA",
+      "date": "2026-12-26T21:25:23+00:00",
+      "description": "Suspected Russian drone crashes in southeast Poland  CNA",
+      "query": "drone crash",
+      "detected_at": "2026-12-27T01:12:14.295493+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "5b4b8c7a42c4"
+    },
+    {
+      "title": "Did a Russian drone crash in Poland? Yes, near Hrubieszów; no one was hurt, Polish officials say - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnVKcFA1YmV2R2dOak5oQlQzSnlkSS1waTE0UXhNeTZHUG5LVUpxRU9KOV93ZFBqZUZVVmg3RzZIWm5CSnRtaER5Tjk2SFAwMDg3aEVMRjl5bk56ZzdtMFRkSGhrVjdNVVRkZGM3RDZDX3Y3ZmpmSEY5VjM4eElJNVFReWZFVmJZMkVoSzhRRjZMYW1QcGFvM1hpcVFIdWo4Wm9qcjZZQUJHcVE?oc=5",
+      "source": "Nacionale",
+      "date": "2026-12-27T00:32:00+00:00",
+      "description": "Did a Russian drone crash in Poland? Yes, near Hrubieszów; no one was hurt, Polish officials say  Nacionale",
+      "query": "drone crash",
+      "detected_at": "2026-12-27T01:12:14.295493+00:00",
+      "location": "near Hrubieszów",
+      "category": "crash",
+      "id": "187f409feadb"
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5",
+      "source": "BBC",
+      "date": "2026-12-26T16:48:08+00:00",
+      "description": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile  BBC",
+      "query": "drone incident",
+      "detected_at": "2026-12-27T01:12:11.619108+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "3f02c568c091"
+    },
+    {
+      "title": "Russian Drone Crashes in Poland After Breaching NATO Airspace - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWl9PLTNFbmU0Rml1Z2JsV2dMelJULUFDbUY1Nk9KNTQxLXhBT1dTbHhUY014UnlGVGpDdkJ1MDl0WTZxQjJVVmR0WXZMbjRsSEFVN0ZsRjgxYkJSOGVfTFNwSVQ4Q2ZPcGJKMWRaZVJ2Z2Q2NFJXQlFna3RIbV9xQ1lYMktYQWpQVGNHMUpaSEwwT1dLNjNZLVlSRUw1cGJmeVNHbVhuN2ZUMThfMVJpWXdB?oc=5",
+      "source": "ClashReport",
+      "date": "2026-12-27T00:18:00+00:00",
+      "description": "Russian Drone Crashes in Poland After Breaching NATO Airspace  ClashReport",
+      "query": "drone incident",
+      "detected_at": "2026-12-27T01:12:11.619108+00:00",
+      "location": "Unknown",
+      "category": "security",
+      "id": "1abc3961da92"
+    },
+    {
       "title": "Airport authority reminds public of drone restrictions - Taipei Times",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hN25TUWlSdDhsRE9DaEE0NGdyTjhEeEEtODVYdk91YWtQbEJ6ODVuUlQwTENTX3RUUzR5V1dpamxneWVFbUZqdUZRU25lZ3ZGWmt0WGt0TmJJa0V1c2x4R1VrbGd0aGxSRTNQVFVLY21LcGZfZGVrM2lR?oc=5",
       "source": "Taipei Times",
@@ -11939,68 +11999,8 @@
       "location": "Unknown",
       "category": "other",
       "id": "e304696e9bbe"
-    },
-    {
-      "title": "Ukraine Strikes Kerch Bridge Once Again: Crimea Governor - TWZ",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaThNUllkelNOSXFReTkwbHF1UnJpcW1YZ3UxbVphTXFqYmk1Q0pRdmVZQ09MUVJOb2p0dDAtY0lzc19fSkUwaV8zNjN6bTFJbExZTzB5OEdYdEVsNnBCV2piaDBLN0J2VERSdTJ4VU9lVHVyZ0lUci1TdUl4S25URHhobFBlRFNBN1VGS3VfUmZHVVk?oc=5",
-      "source": "TWZ",
-      "date": "2026-11-19T00:49:07+00:00",
-      "description": "Ukraine Strikes Kerch Bridge Once Again: Crimea Governor  TWZ",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-19T06:08:05.051700+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "d804204845d8"
-    },
-    {
-      "title": "Drones Become the Leading Killer of Civilians in Sudan’s Forever War - Vision of Humanity",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFRnWHdCTGd5VENPVWZISWZkRzdYT19aWmFRU256SEZXbnJNNDVHVFprM2JkRzN6VmRWdjlEMU5PdXVBcXFtSGJveW1ILXNhQWhzUEJlMzE0M0lSMXJIcEJpb3ZPeHlfV0JlbllYVzBFOWFEZ1A5TkppQmd6d2gzSGNOdTZyYlE1V0ZRRUZLc002S2dlTm1YbENzUzJMX1FNSnMw?oc=5",
-      "source": "Vision of Humanity",
-      "date": "2026-11-19T03:56:46+00:00",
-      "description": "Drones Become the Leading Killer of Civilians in Sudan’s Forever War  Vision of Humanity",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-19T06:08:05.051700+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "2a2341292f08"
-    },
-    {
-      "title": "Petro Accused of Freezing Purchase of Equipment to Counter Drones Used by Armed Groups - ColombiaOne.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmhGMS0yQS1vRVNiYUZWeUhQbTJScVNuRGIxZGRQN0xmbmxoelZHblE4RF80WVEwNDRVNmN6TEVXQ3diNzQ5Y3Mta0xmOGdmNFhwdDU3WHVmTmRjNmh3MEEzQVlBYVpSbjc2MWZudEtxc0VoeU92REh5TGItLUtpd3A1SDI4LTBfRVNTNWpJcVo3bnNITy0w?oc=5",
-      "source": "ColombiaOne.com",
-      "date": "2026-11-18T21:15:08+00:00",
-      "description": "Petro Accused of Freezing Purchase of Equipment to Counter Drones Used by Armed Groups  ColombiaOne.com",
-      "query": "drone illegal",
-      "detected_at": "2026-11-19T06:08:04.357816+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "226708766bbc"
-    },
-    {
-      "title": "FCC Draft Drone Order Makes 400-Foot Coverage Optional for AURA - DroneXL",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnRKMnk0Rll4ZlE4Y01hRUhkSnhEaTlibWN4Vmp5dVF1OEl3ZENYY0UtOWpra29ELThMV1NydDlMS25UNTIzQ0locmNiOVMtb241UzY3YnZibE4yNmFiRi1Xb3dKOEVhU1VzekhyTEFSM0RYaTE0ckRCeEJ4OEllZjhBZ09EV3RSZUtyeE1R?oc=5",
-      "source": "DroneXL",
-      "date": "2026-11-18T23:05:00+00:00",
-      "description": "FCC Draft Drone Order Makes 400-Foot Coverage Optional for AURA  DroneXL",
-      "query": "drone prison",
-      "detected_at": "2026-11-19T06:08:02.419387+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "cb591e55add5"
-    },
-    {
-      "title": "Rajasthan police identify 28 Pakistani handlers in drone smuggling network - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamU2M05YNE5mRGVjaUZLNFZGOXY1alppeHdSbm5ITlA1RjBqTUItZi1OX013RE1mZFBKbVduOVdvODB0X1lobWpMNWhFYVd4a3hFOTBMV1JfYUFKREI3RVNfbUZSY3RjenF4MmV3XzVBRjNXcG90RWYxY2FRcGVBajByZkFhV2JYcGxhclV4LVUwVU9YU0ZhOEpHS0wxdUJlM0ZnMDQ3b0ZBcC1JUG9zdmpWcnJyYmRxREtheTI5OFhLa09tUloycndUMDRHU0JhNFHSAd8BQVVfeXFMTWtBajNFU2U4cEFVRTluWmZNcnNLd0NrdHUtNDZrUlgtQktic044a3BiOFQzVmp6Z0lwVVQtQV9qeWx0VFJBMTNYUVpfcTFSTm5QTGVhNGFOUmhyRWlyRGJ4X2otTWFEd1IyQWs5UllNWERHY21IX19vanJCWEpPRTVmcFNTN0xTYnptMXlnQzZvU2JfV21kbHoya2psQVVsR0p2RmtRZkwyczZJWVhPVUo1aXRqcmFwOUJjQmlaZnB1b3MyY3ZoTVE1dUNUSUFMUUNlckpvX2poWTdzRk5GZw?oc=5",
-      "source": "The New Indian Express",
-      "date": "2026-11-19T05:07:57+00:00",
-      "description": "Rajasthan police identify 28 Pakistani handlers in drone smuggling network  The New Indian Express",
-      "query": "drone smuggling",
-      "detected_at": "2026-11-19T06:08:02.018283+00:00",
-      "location": "Unknown",
-      "category": "smuggling",
-      "id": "57acd8a32a41"
     }
   ],
-  "last_updated": "2026-12-26T21:26:15.069599+00:00",
+  "last_updated": "2026-12-27T01:12:16.952707+00:00",
   "total_count": 1000
 }
