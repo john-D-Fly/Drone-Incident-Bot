@@ -1,6 +1,78 @@
 {
   "incidents": [
     {
+      "title": "Russia strikes Ukraine with 197 drones overnight - Air defense's work reported - RBC-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEx3YmlyT0ItZ1RDNG8tQ3JGM3E3QkhHLXJMTFZkamZFbTRiek9rWjJaMWdSdGl6cm9mTnJXVmlBU21OVXl6ZnRCLWRvUDltSzFvT1NpWW5qSmtNV0NYMmVBOUo4Z2VCa3Y0dmpaZzlFeDFZSlpwbnFZdnExM1N3Y19MUm42SEJJNFdST2p6aktpRmpLdTU4ZG1nX04?oc=5",
+      "source": "RBC-Ukraine",
+      "date": "2026-12-28T07:10:00+00:00",
+      "description": "Russia strikes Ukraine with 197 drones overnight - Air defense's work reported  RBC-Ukraine",
+      "query": "drone terrorism",
+      "detected_at": "2026-12-28T07:45:33.186939+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "1bb718c0b4ad"
+    },
+    {
+      "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions - WYFF",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZDEwZUF4SEtoMFh3VEtybzJEVHNaSy1rek1mdV8tR2FRODNKMWJxc21CX2Y3TzJ6WU1kdWkybjRzaGdHTGVwdnJSTDZrb1dzU3lqSkVQVFN1ZWE1TGZQS3BDR0NOTDgyYkFteUhPYXY0ZGxmYjFSN0xJS1BPWGd6b19saw?oc=5",
+      "source": "WYFF",
+      "date": "2026-12-27T16:25:29+00:00",
+      "description": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions  WYFF",
+      "query": "drone crash",
+      "detected_at": "2026-12-28T07:45:31.656020+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "6513427ee6f9"
+    },
+    {
+      "title": "Suspected Russian Geran-type drone crashes, explodes in northern Moldova - SeeNews",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVmtpekxERVRuSnhPenhURjdINW01R2ZwRHNQOGJxU3hDb1lUVlhSOG1idG1oa0RxTWtlOTJhYUhDcHZJTDVNRDFidHlVeDNUUGpqeW9KNGhKcEwtUlVxMHZBRDdaNVEwSVhacDZmUXZuMFExbEU2UWx3Q2gwTE9aUXlsNVdueGhBYjVfRjhaOTZRY0JUdXhOTGpWOEJWblJRQ3Rtc2kwVQ?oc=5",
+      "source": "SeeNews",
+      "date": "2026-12-28T07:21:37+00:00",
+      "description": "Suspected Russian Geran-type drone crashes, explodes in northern Moldova  SeeNews",
+      "query": "drone crash",
+      "detected_at": "2026-12-28T07:45:31.656020+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "36f6e6b78de0"
+    },
+    {
+      "title": "Russian drone crashes in Poland, while Moldova reports two more airspace violations - Рубрика",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNjRzMklmTE4yYndjUERWRmRVY2xubUxDanhSZW95Z1l6aGJsYXY3bTk2QjlqSUg3cmllbEQ5el8wN1JQWXRrZVE1aUJxdEJkeFVjUWY4X2pyWGw3alVOZ2J2WmpOU1g1al9RNmU5Unh0R19VVklMcEZn?oc=5",
+      "source": "Рубрика",
+      "date": "2026-12-28T02:42:00+00:00",
+      "description": "Russian drone crashes in Poland, while Moldova reports two more airspace violations  Рубрика",
+      "query": "drone crash",
+      "detected_at": "2026-12-28T07:45:31.656020+00:00",
+      "location": "in Poland, wh",
+      "category": "crash",
+      "id": "cd44075fc118"
+    },
+    {
+      "title": "Drone Targets Iranian Kurdish Opposition Camp in Northern Iraq - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVVaa3NkUGh3MVlGM0Z6Sl81OVdrYXFCcm5lOFVTcWwxcjRaM21YM05waWh5TzB3cUhzSE4yZDJaR3lHZDRlNGlyZ1F4cF95X184VThkZUZkUzVnNGRqVUF2MGtyNUVoVU9BMHhuUmM3cXdlOEd2UGNqZHVrVFQ5OUVvUy00amZScHNpYjNaLW55djJTVzNwVzdVcXdUWWR0VXQ0dTAxWi1uZ2h5dUNtbmJXMA?oc=5",
+      "source": "ClashReport",
+      "date": "2026-12-28T01:25:00+00:00",
+      "description": "Drone Targets Iranian Kurdish Opposition Camp in Northern Iraq  ClashReport",
+      "query": "drone incident",
+      "detected_at": "2026-12-28T07:45:28.882544+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "1369735c6ed2"
+    },
+    {
+      "title": "Polish foreign minister on Russian drone incident: This will not go unanswered - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2cwM01HRzhRWTNqOXdOZXpzRVpWcThmNXFrMXdwQ3BUU2VtMjF2UUhpS216VjktdDVFcVRHR243dnVrNWR3dEFGamlRSFNJY1Z0aE1LeERkdGUxUkhZdENsTllUMjI5WW1vUGxNU01vaTlMY2g1dmZzN1RTUUJYZmlhUzBQcC1jV3pCVlNXekk4cUpnamlfYXpB?oc=5",
+      "source": "Yahoo",
+      "date": "2026-12-28T06:12:00+00:00",
+      "description": "Polish foreign minister on Russian drone incident: This will not go unanswered  Yahoo",
+      "query": "drone incident",
+      "detected_at": "2026-12-28T07:45:28.882544+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "6ede3db5c28c"
+    },
+    {
       "title": "Urgent need for new drone laws - Trinidad Guardian",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEZFc1oxR0ZpNFVjV0lkR3JLTjZYTWtMNnFOWEFIWllyMjJSdTNFeUNyR2NsS1lBMTM4MjRZb3RqM1duVkpILTgtc2dpRG9ibnVzcFl5UFBxQ3F6cGQxdy1Jdk5VVnQ0TVJ2bGM5NXdjUlg2M3A5WVpzUHBhSmJCZ1NZcEYxQksxYmtaMy1BaFg?oc=5",
       "source": "Trinidad Guardian",
@@ -11927,80 +11999,8 @@
       "location": "Unknown",
       "category": "security",
       "id": "ec20bec2ad03"
-    },
-    {
-      "title": "Manchester United suffer security breach as drone films Pochettino training session - About Manchester",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM09OYlRyaG5pUEZKNFNMMDNIcy1WdzVELWtOcGJQYWtCeFBqUWQzSVJ4QVgyVktscUhVNjFibTV2Q2VmTnN0bWdyS21SakxKOElTLTNlX08wRVFMMklyU0VydklrdzFmWGhWU1p1T2J0VUlvRFplbUhsUzFnbGhrRFRPWlJpaWFtYW5WdU5KeDAwRHVCendpd0Y2R09hbEFhQkJCRndjb0Ryelpjd1R3Y0RYak0?oc=5",
-      "source": "About Manchester",
-      "date": "2026-11-19T20:10:02+00:00",
-      "description": "Manchester United suffer security breach as drone films Pochettino training session  About Manchester",
-      "query": "drone security breach",
-      "detected_at": "2026-11-20T05:55:15.118641+00:00",
-      "location": "Unknown",
-      "category": "security",
-      "id": "77597918249f"
-    },
-    {
-      "title": "Manchester United: Drone footage of Mauricio Pochettino's first training session leaked online - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONHkwYzhrUHVMTzdoMDFGbERhVDBNOGx6OGoxNnJCcW4tdFZZV3J4MXpjVUM2NmhwRlVuaS1va0VlcmhfTEdOSVM3LUtRYXlIdXN2c2tCY0V4akg2MWtHTXBBRl9zSGZEWUlqSU9xaVlhTlJOVi1HRVdkYzg3eVR1QmFXaG54STFUOEM0UFY0UVprbU80ejd6cTA3VHg1Q0t2SzMwaUJZMWFkU245NC1Ock5va2dwMjZhcVduY3pfMENnSy1oZ21GRXoxRmFiQ1ZISFJzM2MzUUY?oc=5",
-      "source": "Sky Sports",
-      "date": "2026-11-19T21:57:39+00:00",
-      "description": "Manchester United: Drone footage of Mauricio Pochettino's first training session leaked online  Sky Sports",
-      "query": "drone security breach",
-      "detected_at": "2026-11-20T05:55:15.118641+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "6dee8955e73d"
-    },
-    {
-      "title": "Pochettino’s first Man Utd training session hit by security breach - London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVDlPa2VfNG4tUm5wX1luYXFwSGlNNmZGQTVraTlzUnlkTG1QamZkazJlcUF2ODZ0SHpoWldwSTg5dFBWRE5oQXFXbTFzLV9tNm52NEpKQXFkSXR3UG8wem5FX2FNTkthWm5pdHVPZWtNLTFWeVU1T0RBX2F4TnlUbnNYb0RYZjl1RjlUMzVndHByQ00?oc=5",
-      "source": "London Evening Standard",
-      "date": "2026-11-19T19:37:49+00:00",
-      "description": "Pochettino’s first Man Utd training session hit by security breach  London Evening Standard",
-      "query": "drone security breach",
-      "detected_at": "2026-11-20T05:55:15.118641+00:00",
-      "location": "Unknown",
-      "category": "security",
-      "id": "acbc7e9c9371"
-    },
-    {
-      "title": "Drone Filming Exposes Manchester United Security Flaw - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmN5WnV1SDV3NURndXp2QWJ1VmJFc3pSaG9ZZ1lpSW5TZFRyR1YyTllna2JmZFhjcnVVc0JXQkFmcllHeFFMN1lCZUsyRDVPbWVHbC02ODJBRXQ3Q2RGTUJhMWU0VkMyaEptZXJoU00tY1RJd3R2S2t2cG1ZSFhDTGN3ZlpSQQ?oc=5",
-      "source": "조선일보",
-      "date": "2026-11-20T01:47:24+00:00",
-      "description": "Drone Filming Exposes Manchester United Security Flaw  조선일보",
-      "query": "drone security breach",
-      "detected_at": "2026-11-20T05:55:15.118641+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "900947aedcf1"
-    },
-    {
-      "title": "Bangor police use drone to find driver who allegedly fled from crash - Bangor Daily News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZnY2NzhLdXNfNzdROWtFa1Z5V0EzdnhoTExVX2szeEJxRlZHZ1gtWko5el9IMTJqR01qak85cS1VNkgtd3V4ZEdqcDZ5eVRlUHM4eDRtWU9GdGZ0QTh2R2prdmp0NXdWSk9xSDJHcXZPYTRQSVMzRHpfbWt6WldjbTFpbDVJYlloMEtISlJMcEFGc3AtaDA1b0dQVENIbGlIZHV4Z1EyRE5DbTZZQzdROVBxVDYtQQ?oc=5",
-      "source": "Bangor Daily News",
-      "date": "2026-11-19T15:24:34+00:00",
-      "description": "Bangor police use drone to find driver who allegedly fled from crash  Bangor Daily News",
-      "query": "drone crash",
-      "detected_at": "2026-11-20T05:55:14.470704+00:00",
-      "location": "Unknown",
-      "category": "crash",
-      "id": "794fe0f800cc"
-    },
-    {
-      "title": "Drone used in attempt to deliver gun to convicted killer of Greek Australian John Macris - Neos Kosmos",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeHV5NEFYS2ZUTi14NDFGTGhzRmVVYW9vS3E0TFNraVQ2ZjNyU1JVbkJIM1dwYmx4bllsQVhhaWIwZ096Q05DSURTMXlDcWRZV0FrSEgxcVhhRVR3R056Q1FwaDNrX1dsaURGdFl2N1JvQW1iU1g5UEVYRFhiT1RxZlB0NVUyTGh6NDZFN3BHdVlvWkE3eTF3MmtFdmhOaVVGNHN2RlVwWmJBOElVdmgzUWhnZ0FsMXRyQmZxNVdpbDhFZVVxV3NObHRWYVpmSkJWd3RvaGd0TWY?oc=5",
-      "source": "Neos Kosmos",
-      "date": "2026-11-20T05:22:08+00:00",
-      "description": "Drone used in attempt to deliver gun to convicted killer of Greek Australian John Macris  Neos Kosmos",
-      "query": "drone prison",
-      "detected_at": "2026-11-20T05:55:13.065674+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "ba4b3d6d92a0"
     }
   ],
-  "last_updated": "2026-12-28T00:37:34.291787+00:00",
+  "last_updated": "2026-12-28T07:45:34.220679+00:00",
   "total_count": 1000
 }
