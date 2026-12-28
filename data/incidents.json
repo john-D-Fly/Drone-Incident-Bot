@@ -1,6 +1,66 @@
 {
   "incidents": [
     {
+      "title": "Urgent need for new drone laws - Trinidad Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEZFc1oxR0ZpNFVjV0lkR3JLTjZYTWtMNnFOWEFIWllyMjJSdTNFeUNyR2NsS1lBMTM4MjRZb3RqM1duVkpILTgtc2dpRG9ibnVzcFl5UFBxQ3F6cGQxdy1Jdk5VVnQ0TVJ2bGM5NXdjUlg2M3A5WVpzUHBhSmJCZ1NZcEYxQksxYmtaMy1BaFg?oc=5",
+      "source": "Trinidad Guardian",
+      "date": "2026-12-27T18:10:40+00:00",
+      "description": "Urgent need for new drone laws  Trinidad Guardian",
+      "query": "drone illegal",
+      "detected_at": "2026-12-28T00:37:32.185582+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "35d4a5fd6c07"
+    },
+    {
+      "title": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWhHblUxSUkzVnRzbnlRRHRtZVZ3VXpfMVRsS2ZsRnpEZXA4Zmw1REFHdVdKcFBXaGFHTDRhNGF4ZGV0OThnR1liWVdXYzEtdEY4VGNMenpteGZNeGlzVkxySEVSYndkaGo4VXVlbUpSZmxOdE8yZnZfYmROTkJOVGVRcWE3RzNLNzJjZHVMWDRrUmhrVXBFazVRR1FOQW5UUlM4V1VBMDMtcENZZE5WNDZJZ1B4MDlLTU1KajRvRVNRaXNtSGc?oc=5",
+      "source": "The Kyiv Independent",
+      "date": "2026-12-27T12:52:49+00:00",
+      "description": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack  The Kyiv Independent",
+      "query": "drone crash",
+      "detected_at": "2026-12-28T00:37:31.683374+00:00",
+      "location": "near border with Ukraine amid overnight attack",
+      "category": "crash",
+      "id": "5e18f09d939f"
+    },
+    {
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNE1Lc1FrRmIyZ1BmZ1Q1VjdDQXNHb01WWjJBVWxWQU9mZ0NqaDMzMTFMMk9HazFxRVhiR1h5Wm15cEtkVU52WjBxZGFRaUVhZ1JoYTBrb0JqS01wUXlDenhEMjRLT2k1V21YU2tLZjlOaFR5RHlpbGJuQWNMZWRISVJ3VHNqd1R1OVlJVC13TjVYeTRYNmhaN0todW5qRmxRdm1GZU9HemJ4M3h5eUtTWC1BYTVyQzg1NUJDeXBCODE0M3hYdmM2VF9xUzVpZjh1T0RjcVljSnFxYlJKMV9UNlVubk1kWFHSAecBQVVfeXFMUF9wVVF5VDI1Z2MxU2ZKeV9nYTVYY0lZVVF6RnRKbGp4WmMzTW5TazZmWnAtSHhvY2dHNVN1X2Jud1RKS1FfTjB3cWNwa0FCNUpOeVdJMkwzLVVHWC1TLXRPNE40eEd1SktwNHRHcC1TSTJIUzJvWDJLQnQ5QUNVNFNXNl9GQkRqY2ZkdklQT2R1TU5nQUEyYzNsczNHTkVNZDhRQW5vZXdwLXpMMl9NUTFuOC1RT1N4OF9QYUpDZXhzQTZPdUFmUExtdzM2YUpzdjJjM0VMZTJWMDIxeVdOY1drUG9mcU9r?oc=5",
+      "source": "South China Morning Post",
+      "date": "2026-12-27T16:50:39+00:00",
+      "description": "Russian attacks kill 12 in Ukraine as European nations report drone crashes  South China Morning Post",
+      "query": "drone crash",
+      "detected_at": "2026-12-28T00:37:31.683374+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "dffa7274a171"
+    },
+    {
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-26T14:57:00+00:00",
+      "description": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation  Reuters",
+      "query": "drone incident",
+      "detected_at": "2026-12-28T00:37:29.251787+00:00",
+      "location": "Unknown",
+      "category": "other",
+      "id": "2acf65174d0e"
+    },
+    {
+      "title": "Poland says Russian drone crashed on its territory - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTN4QUhSOWN5aWZ1TTFlbHRXVkR5ZjdpVjhBMGE4ckMzRG5lcXI5ZlY4WGJOR2c4clRjSHRHQzduc21ZVkZRT3IyelMyODRabzJqeS11Y2Q1cXVkTDFsLXZ0aGUxa0RnRkN1QzhPelVCRmVNNlYtMmU1anNKX2VIV2lCcksxODlwVG8ySlZMWHI4VGxkVmp4cTVpcWtwZEo5c1V3VHBxVUZhWWFUenRDc1BJblVjUdIBtgFBVV95cUxQRTRPRzFCazFtQUZQUUJqaldUQ3VjTXNTU0UxWGpqNkNpcWNuNjRXeUVkNlhIWXlTaDZHbUpsQV9zVGtvY202LW1WU0VWSkhzUE5PeE5temxvVmU0bUxFVUNFRlplcEw1WXlWeGY1T0RTLVdGcGRWaElRdk9Gc0w0MlpSS3ZMUnRGWEVyRi10a25uc0lCWjBicUMzckpBS0FrQWo1WjdUZzY0VGthM1hHV2FqUWRaQQ?oc=5",
+      "source": "South China Morning Post",
+      "date": "2026-12-26T22:15:27+00:00",
+      "description": "Poland says Russian drone crashed on its territory  South China Morning Post",
+      "query": "drone incident",
+      "detected_at": "2026-12-28T00:37:29.251787+00:00",
+      "location": "Unknown",
+      "category": "crash",
+      "id": "e0b67f03032b"
+    },
+    {
       "title": "Two Killed in Drone Attacks Amid Rising Violence in Pakistan - Khaama Press",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTbjZSV1VSeGF3UmFraENQYlZNS1JPQU9ETmdXNWdCekxydm83UFFIemk3V0dLZDFPTDNjYzJnNGtGQk9aUWhZVW5MMUdsRnMtLXRVTkxzbm4xZl9DZXVhRkFpYkZ5ZzZMLVAyeVc4ZHB2b00?oc=5",
       "source": "Khaama Press",
@@ -11939,68 +11999,8 @@
       "location": "Unknown",
       "category": "other",
       "id": "ba4b3d6d92a0"
-    },
-    {
-      "title": "COMMENTARY: Cyber and drone incidents point to a more unstable world - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3lnUUpBc0p0bU51UjRSN2Rfd0diUjh1enlQZDg3UzdFYWFKY1pXRlJFX1Q3Sm85NmxYcGNoVC1LM19sc0tLRXFnNGFNLXVnRGZhd21XMmZMakswR0xENGR2eWt6Y3h1d1gwNzFUYXVKOVFwLUVKcjNneE1pZHcxbXNYMTZMaVdMOHFCSVd3VGdMTHZRdDlsVHh3?oc=5",
-      "source": "Reuters",
-      "date": "2026-11-19T23:50:00+00:00",
-      "description": "COMMENTARY: Cyber and drone incidents point to a more unstable world  Reuters",
-      "query": "drone incident",
-      "detected_at": "2026-11-20T05:55:11.748773+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "92227ad642fc"
-    },
-    {
-      "title": "Authorities warn F1 fans: Leave your drones at home during Las Vegas race weekend - KTNV Las Vegas",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazRGWGRYOUVjSjhiQVRna25iSGdRbjF0b29ITm0wWG5jNGRhZ3VNVkZSNlRhRU5BOU5NaFhoUnBJeFpQbHdoaHl2NW44X2lFbWl4bGtOb1AzUFJBWThzZUstSW5Eb1BXeVFNMUw2cjdCbm9nZTN5NmdVNWFkR29XRVlJYkVVWnpBRVo1MVJtS1d2bzQtS1Z0RFg5RFV5OV9QckhRWUEtSWZ6UQ?oc=5",
-      "source": "KTNV Las Vegas",
-      "date": "2026-11-19T21:56:02+00:00",
-      "description": "Authorities warn F1 fans: Leave your drones at home during Las Vegas race weekend  KTNV Las Vegas",
-      "query": "unauthorized drone",
-      "detected_at": "2026-11-19T23:24:34.818180+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "05aeee6a7e2a"
-    },
-    {
-      "title": "Kyiv’s partners should prioritize Ukraine’s domestic drone production - Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNVlOcUdBSG41MWJKQkFCYjN6Z0FhX3g0QzJPUGk0bWJoeG5JMG5DSlhqcng3MXlrdk5ZMGIyRnFqVVZCbFpTV210ZFU1cXJiMnZuNlNhMXk2NTdRVVo3WFVDVW5Id0tPdjQ5bm90ektDam1HTHY3RWh1dDZsZ3VZR0tqMC1hTFlmUVlnQjJTUlFwREUzUU5MbHhLd1NiZHNWbWZvZjduZ1E0dnBLUWg1WTFoS0pkZlMxQW1n?oc=5",
-      "source": "Atlantic Council",
-      "date": "2026-11-19T20:39:00+00:00",
-      "description": "Kyiv’s partners should prioritize Ukraine’s domestic drone production  Atlantic Council",
-      "query": "drone terrorism",
-      "detected_at": "2026-11-19T23:24:34.190495+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "855644a277be"
-    },
-    {
-      "title": "Four Man Utd targets in January, drone captures first Pochettino session - Paper Round - TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNT0hfREVUS1pBNFJnNFlnZmR0UXVzeVBTNFVfZnllRTBxcElsSnV4VUN1X244R3dZSGVFcC1hcFZCRXloR3J4eldVTnRXdE9OX1RISUNzX25lODNVZVpqWHBiOHV1bTZ6ck9faUotVFZnVWtqUElhV04tak05c2FpLXZpMWp1QjBQMmxHdDl0YjcydTNDeFNpWER2bjQ4cDVic2Z5VW5kNEFMVnR5R18yWjNpRTRHUmRkZFIzNTN3b2JkWDd6MWhBOS1zM3pfRHhrNEtPVjctVWtTTUpFMFNqSXpPMTlYaDlmbTdpdU1TYm5sdm5hRXlxU3MzQktET1FsTGN0QWZBQy14dU5PakNlWXFiRFpCZ21SakQ2Tnd1cl82bWM2ODB5WDRyR0sycUdGOEJhdTM2QndLMEJYMWlNblF1V0ZsVGM?oc=5",
-      "source": "TNT Sports",
-      "date": "2026-11-19T22:19:00+00:00",
-      "description": "Four Man Utd targets in January, drone captures first Pochettino session - Paper Round  TNT Sports",
-      "query": "drone security breach",
-      "detected_at": "2026-11-19T23:24:30.443557+00:00",
-      "location": "in January, dr",
-      "category": "other",
-      "id": "0700374c4eb1"
-    },
-    {
-      "title": "Man Utd left red-faced on Pochettino's first day as DRONE films training session - The Sun",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2xuemp5b0NLWHlCTjZrRG5vUFM5dEFIQ180Y2RXU3JuTFg3ZXhnX01VdFZCRUhGUkNWakJYX0NqM2dCa1lTLUJLU3h3S1IxVllLNXNOSjV0RENNMFFkb0pWWHRyOS1ZUUtwSFFjOVBScnpDUlhLX0JWOUU3TGNaSzV2dDVabk5xZUp5Vlk5a05MVXVGYVE?oc=5",
-      "source": "The Sun",
-      "date": "2026-11-19T17:45:00+00:00",
-      "description": "Man Utd left red-faced on Pochettino's first day as DRONE films training session  The Sun",
-      "query": "drone security breach",
-      "detected_at": "2026-11-19T23:24:30.443557+00:00",
-      "location": "Unknown",
-      "category": "other",
-      "id": "e892759b00a7"
     }
   ],
-  "last_updated": "2026-12-27T20:23:43.813347+00:00",
+  "last_updated": "2026-12-28T00:37:34.291787+00:00",
   "total_count": 1000
 }
