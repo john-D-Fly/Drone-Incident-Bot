@@ -1,0 +1,154 @@
+{
+  "narrative_summary": "In the past 48 hours, several notable drone incidents have emerged, particularly around terrorism and security concerns. A surge in militant drone activity in Pakistan was highlighted, with multiple reports referencing increased attacks, indicating a troubling trend. Tensions surrounding drone use have also been observed in connection with geopolitical conflicts involving Russia, particularly with incidents of drone crashes reported in both Poland and Moldova. In the U.S., drones played a crucial role in recent arrests, including locating suspects after vehicular crashes. Additionally, regulatory changes regarding drone operations were reported in South Carolina, aimed at enhancing safety and compliance.",
+  "totals": {
+    "drone terrorism": 13,
+    "drone arrest": 8,
+    "drone crash": 8,
+    "drone incident": 17,
+    "drone illegal": 7,
+    "drone smuggling": 2,
+    "drone airport disruption": 1,
+    "drone security breach": 1,
+    "drone interference": 1,
+    "total_incidents": 63,
+    "by_category": {
+      "airport": 1,
+      "arrest": 7,
+      "crash": 15,
+      "interference": 1,
+      "other": 37,
+      "terrorism": 2
+    },
+    "by_query": {
+      "drone airport disruption": 1,
+      "drone arrest": 9,
+      "drone crash": 8,
+      "drone illegal": 9,
+      "drone incident": 15,
+      "drone security breach": 1,
+      "drone smuggling": 2,
+      "drone terrorism": 18
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Terrorism with drones",
+      "rationale": "The rise in drone use for militant attacks poses a significant security threat.",
+      "incident_ids": [
+        "93509cd1a080",
+        "94e5cf740e31",
+        "50c2c0d1008e",
+        "b05a85b6a023",
+        "912bc3775c8b",
+        "bc86bdb27f5a",
+        "2f67d32d2d28",
+        "36f6e6b78de0",
+        "dffa7274a171"
+      ]
+    },
+    {
+      "topic": "Drone interactions with law enforcement",
+      "rationale": "Drones have been increasingly used to aid in law enforcement operations, including arrests.",
+      "incident_ids": [
+        "50c20f064008",
+        "c208b684471a",
+        "b1758afb41c6",
+        "e25c86064ee3",
+        "8781d908e61d"
+      ]
+    },
+    {
+      "topic": "Geopolitical tensions involving drones",
+      "rationale": "Notable drone incidents involve geopolitical disputes, particularly in Europe.",
+      "incident_ids": [
+        "bc86bdb27f5a",
+        "9fe262fb2191",
+        "2aab21c6f32c",
+        "d62462f65a3f"
+      ]
+    },
+    {
+      "topic": "Regulatory developments regarding drones",
+      "rationale": "New laws are being established to manage drone operations and improve safety standards.",
+      "incident_ids": [
+        "366b2c16855c",
+        "fced0ade78da"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "93509cd1a080",
+      "headline": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply.",
+      "one_sentence": "The rise in drone use has coincided with increased militant attacks in Pakistan, raising security concerns.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [
+        "Pakistan"
+      ],
+      "priority_score": 0.9
+    },
+    {
+      "id": "94e5cf740e31",
+      "headline": "Militant drone attacks in Pakistan noted with alarm.",
+      "one_sentence": "Reports indicate a significant surge in drone-related militant activity across Pakistan.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [
+        "Pakistan"
+      ],
+      "priority_score": 0.85
+    },
+    {
+      "id": "7096f3d68514",
+      "headline": "Artificial intelligence risks associated with drone usage discussed.",
+      "one_sentence": "Concerns were raised about the implications of AI-integrated drones making autonomous decisions.",
+      "risk_tags": [
+        "policy"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "50c20f064008",
+      "headline": "Bowling Green man arrested using drone after rollover crash.",
+      "one_sentence": "A man was located and arrested thanks to drone aerial support following a vehicle rollover.",
+      "risk_tags": [
+        "law enforcement"
+      ],
+      "countries": [],
+      "priority_score": 0.75
+    },
+    {
+      "id": "bc86bdb27f5a",
+      "headline": "CENTCOM strikes Iranian sea drone in Hormuz.",
+      "one_sentence": "The U.S. military has conducted strikes against Iranian drones in the strategic Hormuz area.",
+      "risk_tags": [
+        "military",
+        "international tension"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "d62462f65a3f",
+      "headline": "Poland reports a Russian drone crashed on its territory.",
+      "one_sentence": "A Russian drone crash in Poland has added to the ongoing tension between EU states and Russia.",
+      "risk_tags": [
+        "geopolitical"
+      ],
+      "countries": [
+        "Poland"
+      ],
+      "priority_score": 0.75
+    }
+  ],
+  "draft_social": {
+    "tweet": "Recent drone activity highlights alarming trends in terrorism, security, and law enforcement use in the past 48 hours.",
+    "linkedin": "The latest incidents involving drones show a significant rise in militant activities, regulatory changes, and law enforcement applications, marking a complex landscape for drone usage."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-29"
+}
