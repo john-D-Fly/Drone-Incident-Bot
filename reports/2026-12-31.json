@@ -1,0 +1,135 @@
+{
+  "narrative_summary": "In the past 48 hours, a significant number of drone-related incidents were reported across various categories, highlighting a mix of law enforcement, illegal activities, and policies related to drone use. Notably, police effectively utilized drones to track suspects in multiple vehicle theft cases, while incidents of drone smuggling and drug-related activities were declining in places like Punjab. Additionally, themes of increased scrutiny and regulation emerged with the new South Carolina drone laws and airport disruption concerns. Meanwhile, international tensions continued, especially regarding Russian threats over drone strikes. This situation represents a complex interplay of policing, smuggling challenges, and evolving regulatory environments.",
+  "totals": {
+    "airport": 1,
+    "arrest": 14,
+    "other": 22,
+    "smuggling": 5,
+    "terrorism": 4,
+    "interference": 1,
+    "illegal": 5,
+    "crash": 1,
+    "total_incidents": 46,
+    "by_category": {
+      "airport": 1,
+      "arrest": 11,
+      "crash": 1,
+      "interference": 1,
+      "other": 24,
+      "smuggling": 6,
+      "terrorism": 2
+    },
+    "by_query": {
+      "drone airport disruption": 2,
+      "drone arrest": 17,
+      "drone crash": 1,
+      "drone illegal": 6,
+      "drone incident": 5,
+      "drone prison": 1,
+      "drone security breach": 1,
+      "drone smuggling": 5,
+      "drone terrorism": 8
+    }
+  },
+  "clusters": [
+    {
+      "topic": "drone arrests",
+      "rationale": "High incidence of arrests linked to drone utilization",
+      "incident_ids": [
+        "80a3865fc66b",
+        "0c651c9b88ab",
+        "233d415f06f0",
+        "e8e072d8db51",
+        "0bba554b78aa",
+        "bca55dccd8fa",
+        "c9370c38f95c",
+        "ff1557a4ef95",
+        "3717a6105ff6",
+        "ef00131fb350",
+        "b397f358b1e2",
+        "9500a34b99c1",
+        "0c079d737276",
+        "0bbab5b3f165"
+      ]
+    },
+    {
+      "topic": "drone smuggling",
+      "rationale": "Significant reporting on smuggling incidents",
+      "incident_ids": [
+        "0c079d737276",
+        "0e3c2a308e76",
+        "71f9b55b93d2",
+        "848c81b58547",
+        "e1d4cb3be6ab"
+      ]
+    },
+    {
+      "topic": "new drone laws",
+      "rationale": "Emerging regulations and policies addressing drone issues",
+      "incident_ids": [
+        "b397f358b1e2",
+        "9500a34b99c1",
+        "acc45e582bcf",
+        "b90973cc56c7"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "80a3865fc66b",
+      "headline": "Drone helps Anne Arundel County Police locate, arrest 3 car thief suspects",
+      "one_sentence": "Police used a drone to successfully track down and apprehend three suspects involved in car thefts in Anne Arundel County.",
+      "risk_tags": [
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.8
+    },
+    {
+      "id": "0c651c9b88ab",
+      "headline": "Driver tracked by drone and arrested after reckless evasion: CSPD",
+      "one_sentence": "A driver was arrested by CSPD following a chase monitored by drone technology.",
+      "risk_tags": [
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "e8e072d8db51",
+      "headline": "Drone footage helps stop human smuggling attempt in Terrell County",
+      "one_sentence": "Drone surveillance played a crucial role in thwarting a human smuggling attempt, leading to arrests.",
+      "risk_tags": [
+        "smuggling"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    },
+    {
+      "id": "0c079d737276",
+      "headline": "Cuba rejects US drone claims; Iran reports Hormuz tanker attacks",
+      "one_sentence": "Cuba has dismissed recent US drone claims amidst rising tensions in the region.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    },
+    {
+      "id": "bca55dccd8fa",
+      "headline": "Police drone helps officers track, arrest teen after Cincinnati pursuit",
+      "one_sentence": "A police drone successfully assisted in tracking and apprehending a teenager following a pursuit in Cincinnati.",
+      "risk_tags": [
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    }
+  ],
+  "draft_social": {
+    "tweet": "Drones continue to play pivotal roles in law enforcement and regulatory discussions, while challenges such as smuggling and terrorism persist.",
+    "linkedin": "Recent drone incidents reveal an ongoing transformation in law enforcement practices, regulatory frameworks, and the complexities surrounding drone use in illicit activities."
+  },
+  "window_hours": 48,
+  "date_utc": "2026-12-31"
+}
