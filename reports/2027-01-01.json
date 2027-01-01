@@ -1,0 +1,128 @@
+{
+  "narrative_summary": "In the past 48 hours, several significant drone-related incidents have occurred, highlighting both safety concerns and law enforcement actions. Incidents reported include illegal fireworks surveillance in Hawaii, a dangerous crash involving a thermal drone used for rescuing a lost puppy, and the apprehension of vehicle theft suspects in Maryland using drone technology. Notably, there has been a surge in smuggling and drug-related activities, as seen in reported cases across various states. Additionally, new drone laws were introduced in states like California and South Carolina, reflecting ongoing efforts to adapt regulatory frameworks to address drone operations in sensitive areas such as prisons. Overall, these events signal an increasing intersection of drone technology with crime prevention and community safety.",
+  "totals": {
+    "smuggling": 4,
+    "terrorism": 3,
+    "crash": 3,
+    "arrest": 7,
+    "other": 8,
+    "total_incidents": 27,
+    "by_category": {
+      "airport": 1,
+      "arrest": 5,
+      "crash": 2,
+      "other": 13,
+      "smuggling": 4,
+      "terrorism": 2
+    },
+    "by_query": {
+      "drone airport disruption": 1,
+      "drone arrest": 6,
+      "drone crash": 2,
+      "drone illegal": 4,
+      "drone incident": 3,
+      "drone prison": 1,
+      "drone smuggling": 4,
+      "drone terrorism": 6
+    }
+  },
+  "clusters": [
+    {
+      "topic": "Drone Arrests",
+      "rationale": "Multiple incidents involved drone technology aiding law enforcement in arrests.",
+      "incident_ids": [
+        "80a3865fc66b",
+        "e8e072d8db51",
+        "0c651c9b88ab",
+        "driver tracked by drone and arrested after reckless evasion: CSPD",
+        "3737f358b1e2",
+        "renos police use drones to track stolen car",
+        "Anne Arundel Police drone finds 3 suspects in thefts"
+      ]
+    },
+    {
+      "topic": "Drone Smuggling",
+      "rationale": "Several incidents report drone activities related to smuggling and illegal operations.",
+      "incident_ids": [
+        "caa9c1565d4f",
+        "feef3323a823f",
+        "49a10363308c",
+        "8dd6dcdbfb47"
+      ]
+    },
+    {
+      "topic": "Drone Regulations",
+      "rationale": "Emerging policies and laws regarding drone use highlight ongoing developments in regulation.",
+      "incident_ids": [
+        "13ddb3258ee0",
+        "b397f358b1e2"
+      ]
+    },
+    {
+      "topic": "Drone Crashes",
+      "rationale": "Incidents involving drones crashing or being used in emergencies showcase varied risk levels.",
+      "incident_ids": [
+        "f2b4f66bb0c1",
+        "b252983d7b23"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "id": "e22374cb374e",
+      "headline": "Illegal fireworks threaten Hawaii homes as police ramp up drone patrols.",
+      "one_sentence": "Hawaii police have escalated drone patrols to combat illegal fireworks threatening homes.",
+      "risk_tags": [
+        "terrorism"
+      ],
+      "countries": [],
+      "priority_score": 0.6
+    },
+    {
+      "id": "f2b4f66bb0c1",
+      "headline": "Lost puppy saved from highway after escaping crash with a thermal drone.",
+      "one_sentence": "A lost puppy was rescued from a highway after a crash was identified using a thermal drone.",
+      "risk_tags": [
+        "crash"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    },
+    {
+      "id": "b252983d7b23",
+      "headline": "Lost puppy saved from highway after escaping crash with a thermal drone.",
+      "one_sentence": "A lost puppy was located and saved from danger thanks to drone technology.",
+      "risk_tags": [
+        "crash"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    },
+    {
+      "id": "f2b4f66bb0c1",
+      "headline": "Drone helps Anne Arundel County Police locate, arrest 3 car thief suspects.",
+      "one_sentence": "Anne Arundel police utilized drones to successfully apprehend three car theft suspects.",
+      "risk_tags": [
+        "arrest"
+      ],
+      "countries": [],
+      "priority_score": 0.7
+    },
+    {
+      "id": "13ddb3258ee0",
+      "headline": "New Drone Laws in California, Washington and SC.",
+      "one_sentence": "New regulations set to be implemented in California, Washington, and South Carolina target drone usage around sensitive areas.",
+      "risk_tags": [
+        "other"
+      ],
+      "countries": [],
+      "priority_score": 0.5
+    }
+  ],
+  "draft_social": {
+    "tweet": "Recent drone incidents underline a rise in law enforcement applications and regulatory changes, as safety efforts ramp up amid emerging risks.",
+    "linkedIn": "In the last 48 hours, various significant drone incidents revealed a growing impact on law enforcement and the need for updated regulations across multiple states."
+  },
+  "window_hours": 48,
+  "date_utc": "2027-01-01"
+}
